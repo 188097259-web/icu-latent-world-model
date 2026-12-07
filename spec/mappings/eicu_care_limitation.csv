@@ -1,0 +1,12 @@
+cplitemvalue,care_limit_level,note,rows,stays,hospitals
+Full therapy,0,resets the running maximum,177589,172656,207
+Do not resuscitate,1,,35679,27058,203
+No CPR,1,,8627,5960,174
+No intubation,1,,8168,6179,188
+Comfort measures only,2,,4848,4418,180
+No cardioversion,1,,4315,2915,120
+No vasopressors/inotropes,1,,1800,1348,93
+No augmentation of care,1,,1688,1468,143
+No blood products,1,,265,208,59
+No blood draws,1,,137,117,33
+Advance directives,,ignored (not a limitation by itself),118,90,26

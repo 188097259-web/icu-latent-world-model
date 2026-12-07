@@ -1,0 +1,57 @@
+comorbidity,pasthistorypath,rows,stays,hospitals
+chf,notes/Progress Notes/Past History/Organ Systems/Cardiovascular (R)/Congestive Heart Failure/CHF,36086,21755,204
+chf,notes/Progress Notes/Past History/Organ Systems/Cardiovascular (R)/Congestive Heart Failure/CHF - severity unknown,6381,3477,178
+chf,notes/Progress Notes/Past History/Organ Systems/Cardiovascular (R)/Congestive Heart Failure/CHF - class IV,1363,688,112
+chf,notes/Progress Notes/Past History/Organ Systems/Cardiovascular (R)/Congestive Heart Failure/CHF - class III,1744,672,111
+chf,notes/Progress Notes/Past History/Organ Systems/Cardiovascular (R)/Congestive Heart Failure/CHF - class II,1278,501,97
+chf,notes/Progress Notes/Past History/Organ Systems/Cardiovascular (R)/Congestive Heart Failure/CHF - class I,682,295,90
+chronic_dialysis,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Failure/renal failure - hemodialysis,12043,6961,161
+chronic_dialysis,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Failure/renal failure - peritoneal dialysis,1195,587,106
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/clinical diagnosis,6911,3686,177
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/varices,3013,1359,145
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/UGI bleeding,2669,1316,155
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/ascites,3022,1229,151
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/encephalopathy,2617,1158,148
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/jaundice,1197,427,108
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/biopsy proven,863,304,87
+cirrhosis,notes/Progress Notes/Past History/Organ Systems/Gastrointestinal (R)/Cirrhosis/coma,64,34,21
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Failure/renal failure - hemodialysis,12043,6961,161
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Insufficiency/renal insufficiency - baseline creatinine unknown,7416,5500,184
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Insufficiency/renal insufficiency - creatinine 1-2,10263,4381,183
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Failure/renal failure- not currently dialyzed,6712,3492,182
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Insufficiency/renal insufficiency - creatinine 2-3,3584,1576,167
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Failure/renal failure - peritoneal dialysis,1195,587,106
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Insufficiency/renal insufficiency - creatinine 3-4,1181,577,130
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Insufficiency/renal insufficiency - creatinine > 5,438,236,79
+ckd,notes/Progress Notes/Past History/Organ Systems/Renal  (R)/Renal Insufficiency/renal insufficiency - creatinine 4-5,436,223,84
+copd,notes/Progress Notes/Past History/Organ Systems/Pulmonary/COPD/COPD  - moderate,22622,13227,200
+copd,notes/Progress Notes/Past History/Organ Systems/Pulmonary/COPD/COPD  - no limitations,13373,7638,190
+copd,notes/Progress Notes/Past History/Organ Systems/Pulmonary/COPD/COPD  - severe,11596,6362,192
+diabetes,notes/Progress Notes/Past History/Organ Systems/Endocrine (R)/Insulin Dependent Diabetes/insulin dependent diabetes,42150,25480,205
+diabetes,notes/Progress Notes/Past History/Organ Systems/Endocrine (R)/Non-Insulin Dependent Diabetes/medication dependent,37174,22450,199
+diabetes,notes/Progress Notes/Past History/Organ Systems/Endocrine (R)/Non-Insulin Dependent Diabetes/non-medication dependent,10516,5931,192
+hiv,notes/Progress Notes/Past History/Organ Systems/Infectious Disease (R)/HIV (only)/HIV positive,1720,926,134
+hiv,notes/Progress Notes/Past History/Organ Systems/Infectious Disease (R)/AIDS/AIDS,509,230,78
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Chemotherapy/chemotherapy within past mo.,4523,2616,176
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Chemotherapy/chemotherapy within past 6 mos.,1867,939,139
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/primary site,1680,909,144
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Infectious Disease (R)/Immunosuppression within past 6 months/>= 20 mg prednisone per day or equivalent,1221,855,117
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Infectious Disease (R)/Immunosuppression within past 6 months/other immunosuppressive medications,1537,711,110
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Endocrine (R)/Recent Steroid Use (for > 10 days)/recent steroid use for > 10 days,1204,409,101
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Infectious Disease (R)/Immunosuppression within past 6 months/both prednisone and other immunosuppressive medications,525,301,75
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/lung,615,288,105
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/other,353,151,59
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/brain,280,120,64
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/bone,147,71,43
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/liver,53,40,31
+immunosupp,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer Therapy/Radiation Therapy within past 6 months/nodes,32,14,13
+leukemia,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Hematologic Malignancy/leukemia - other,316,203,90
+lymphoma,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Hematologic Malignancy/non-Hodgkins lymphoma,1577,942,139
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/other,1971,1201,151
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/lung,1890,1034,151
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/liver,1673,986,148
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/bone,1556,934,145
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/brain,1269,831,133
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/nodes,1070,506,99
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/intra-abdominal,816,416,104
+metastatic_cancer,notes/Progress Notes/Past History/Organ Systems/Hematology/Oncology (R)/Cancer/Metastases/carcinomatosis,146,73,37

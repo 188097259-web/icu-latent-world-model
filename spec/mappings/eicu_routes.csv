@@ -1,0 +1,717 @@
+routeadmin_lower_trimmed,route_class,orders,stays,hospitals
+iv,iv,2304457,130369,142
+po,enteral,1276421,95031,102
+oral,enteral,837763,58602,54
+intravenous,iv,379856,15479,25
+iv push,iv,205809,29699,25
+ivpb,iv,199303,32304,37
+intravenou,iv,159742,4931,2
+misc,unknown,132975,5364,27
+subq,subcutaneous,112439,36384,49
+sc,subcutaneous,110158,31269,41
+device,unknown,98875,12848,14
+im,im,71536,45397,136
+subcut,subcutaneous,71150,22651,35
+.route,unknown,69071,8388,15
+nebulization,local,57304,20791,55
+subcutaneous,subcutaneous,45074,12213,24
+zpyxvend,unknown,39113,3590,2
+inhalation,local,38353,13466,39
+rectal,local,33727,19542,55
+subcutan,subcutaneous,32851,7736,8
+ivp,iv,32501,5871,31
+intraven,iv,32315,2314,2
+per ng tube,enteral,31345,10272,43
+sl,enteral,28909,22827,118
+pr,local,25924,14670,44
+inh,local,25406,11005,54
+re,local,23238,13851,30
+topical,local,21578,12917,49
+tp,local,19770,12784,53
+td,local,18590,13078,79
+top,local,17877,11692,75
+svn,unknown,16631,8300,17
+neb,local,16306,7040,38
+ngt,enteral,15310,2221,6
+tube,enteral,15254,3522,21
+central iv,iv,15193,2290,5
+in,unknown,14692,7578,36
+swish,local,14393,7182,50
+ik,unknown,13834,6090,39
+rect,local,13689,6639,18
+gastric tu,unknown,13681,1790,2
+inhl,unknown,12102,5615,21
+both eyes,local,11948,8800,102
+ng,enteral,10738,5494,62
+nebulizer,local,8862,3268,9
+transdermal,local,8810,7034,53
+ng tube,enteral,8628,2242,18
+intradermal,unknown,8112,3934,44
+sublingual,enteral,7495,5710,37
+per g tube,enteral,7372,1636,37
+flush,unknown,7197,2796,9
+inj,iv,6838,4064,56
+feeding tube,enteral,6738,3515,13
+intramuscular,im,6700,4315,21
+inhale,local,6589,2107,5
+per tube,enteral,6263,1138,3
+nasal,local,5855,4409,55
+cosig iv,unknown,5807,2939,2
+sub-q,subcutaneous,5743,2014,10
+oral mucosa,enteral,5473,2628,5
+each nare,unknown,5464,4053,49
+other,unknown,5344,2674,43
+po (oral),enteral,5178,2677,24
+oral swab,enteral,5117,4567,14
+rec,unknown,5098,2789,8
+rtl,unknown,5078,2537,6
+periph iv,iv,4941,2015,5
+nasogastric tube,enteral,4937,741,3
+tf,unknown,4809,1798,10
+ft,unknown,4596,1548,22
+mt,unknown,4573,3736,50
+see instruct,unknown,4387,3432,12
+mouth/throat,enteral,4088,3529,31
+mouth rinse,enteral,3922,2042,4
+imv,im,3360,2347,6
+peg tube,enteral,3350,546,23
+idrm,unknown,3345,2882,12
+both nostril,unknown,3072,2237,15
+catheter,unknown,2962,1404,13
+pegtube,enteral,2676,394,10
+peg,enteral,2659,673,33
+id,unknown,2632,2124,53
+oral gastr,enteral,2617,766,2
+ir,unknown,2593,1529,43
+na,unknown,2517,2076,37
+infiltration,unknown,2473,2081,65
+dialysis,unknown,2451,755,27
+g tube,enteral,2429,626,16
+gtube,enteral,2428,742,31
+ng- nasogast,enteral,2411,500,3
+transderma,local,2275,1154,4
+injection,iv,2218,1216,15
+iv flush,iv,2184,564,2
+miscellaneou,unknown,2147,1222,3
+mis,unknown,2114,1697,6
+crrt,unknown,2099,747,18
+oral rinse,enteral,2095,1010,3
+g-tube,enteral,2015,445,16
+intralumin,unknown,1981,649,2
+intercatheter,unknown,1951,463,5
+topl,unknown,1947,1251,13
+proc ivp,unknown,1942,459,1
+mucous mem,unknown,1872,1256,5
+chewed,unknown,1834,1652,24
+inh/neb,local,1815,549,1
+iv cont,iv,1775,423,2
+irr,unknown,1738,775,29
+dwell,unknown,1720,713,11
+po or ng,enteral,1677,1088,4
+iv sedation,iv,1643,855,12
+iv (intravenous),iv,1580,795,29
+sq,subcutaneous,1547,936,16
+irrigation,local,1491,915,30
+pca,unknown,1480,768,7
+left eye,local,1460,937,97
+arterial,unknown,1454,1419,13
+ophthalmic,local,1448,754,25
+oph,unknown,1424,1006,9
+right eye,local,1412,870,90
+oral/tube,enteral,1380,662,2
+ia,unknown,1351,870,27
+nasl,unknown,1312,1062,22
+gastric tube (peg),enteral,1299,148,1
+nd,unknown,1280,850,5
+epidural,local,1278,597,41
+miscellaneous,unknown,1278,1016,8
+dobhoff tube,enteral,1277,267,1
+iv piggyback,iv,1255,201,1
+intra-arterial,unknown,1242,691,9
+ou,unknown,1223,958,10
+ng-tube,enteral,1178,578,12
+xx,unknown,1157,788,23
+intramuscu,im,1088,746,2
+ij,unknown,1067,843,26
+mucous membrane,unknown,1060,754,11
+each nostril,unknown,1048,807,8
+eyes (both),local,1039,810,5
+intra-cathet,unknown,1034,484,4
+per j tube,enteral,1029,177,22
+ivdrip,iv,1028,269,5
+intra-arteri,unknown,984,733,10
+mthw,unknown,968,891,1
+nas,unknown,929,636,10
+int,unknown,910,400,1
+both nares,unknown,856,691,6
+nebu,local,840,484,5
+transderm,local,811,587,11
+intracatheter,unknown,801,380,8
+tu,unknown,774,730,12
+jtube,enteral,772,168,21
+epid,unknown,765,284,20
+via_tube,enteral,731,213,1
+intraderma,unknown,729,511,2
+swish/spit,local,721,661,8
+iv catheter,iv,713,232,1
+intravenous continuous,iv,700,133,1
+og,enteral,670,348,6
+radiv,unknown,651,477,3
+ip,unknown,625,97,21
+,unknown,616,192,12
+trnd,unknown,604,476,2
+po/ng,enteral,575,234,8
+iv (injection),iv,564,164,17
+intracathete,unknown,550,269,2
+ep,unknown,548,268,19
+peg-tube,enteral,548,189,9
+j-tube(jeju),enteral,529,98,2
+intravenous piggy back,iv,515,110,1
+idermal,unknown,513,431,5
+og- oralgast,enteral,505,180,3
+j-tube,enteral,504,129,12
+route,unknown,503,137,1
+g-tube (gast,enteral,472,106,3
+j tube,enteral,471,82,12
+nb,unknown,462,177,1
+access site,unknown,450,331,1
+gt,enteral,444,125,12
+ic dwell,unknown,437,136,4
+pb,unknown,435,70,1
+intraarterial,unknown,433,358,5
+subcutaneous (subcutane),subcutaneous,432,293,12
+lvf,unknown,430,74,1
+inhaled,local,421,143,6
+hemodialysis,unknown,420,111,7
+mm,unknown,415,322,21
+tlc,unknown,414,112,1
+urethral,unknown,411,336,23
+swab,unknown,408,374,10
+on tongue,unknown,405,293,5
+aerosol,unknown,405,157,1
+each eye,local,402,319,6
+picc,iv,402,126,2
+nasogastri,unknown,400,191,2
+ngtube,enteral,390,135,5
+oral gastric tube,enteral,378,85,1
+dialysis cat,unknown,376,141,4
+jejunostomy tube,enteral,356,37,2
+"eye, both",local,350,261,4
+epidur,unknown,349,89,4
+rc,unknown,340,229,6
+peritoneal catheter,unknown,<10,<10,<10
+per og tube,enteral,315,132,4
+inf,unknown,309,150,2
+irrigate,local,309,215,6
+urth,unknown,306,257,4
+apply externally,unknown,305,296,3
+gtub,enteral,305,102,6
+subcutaneous (injection),subcutaneous,301,276,12
+iv bolus,iv,300,248,1
+intraperitoneal,unknown,299,85,17
+eyes (each),local,291,195,1
+local infiltration,unknown,287,244,2
+nebs,local,283,178,1
+ftube,enteral,274,107,1
+ifil,unknown,271,236,12
+intraven.,iv,262,108,1
+central line,unknown,260,122,8
+ng or og,enteral,256,157,4
+irrg,unknown,256,222,1
+it,unknown,256,92,19
+inhaled (inhalation),local,248,140,10
+iart,unknown,242,116,4
+endotracheal,unknown,232,169,19
+tdermal,unknown,231,187,3
+ogt,enteral,231,135,6
+intranasal,local,230,201,5
+per_tube,enteral,229,51,2
+va,unknown,217,182,29
+nostril (each),unknown,209,183,1
+g/j tube,enteral,209,57,2
+opht,unknown,207,142,14
+op,unknown,203,157,18
+n/a,unknown,199,168,12
+ih,unknown,198,96,7
+inpl,unknown,197,36,3
+machine prim,unknown,192,81,1
+intraperit,unknown,191,48,9
+po_ng,enteral,190,106,3
+intratracheal,unknown,184,116,15
+iv - continuous infusion (intravenous),iv,181,156,20
+eye both,local,177,144,1
+feeding,enteral,174,68,5
+"nostrils, each",unknown,173,158,12
+lok,unknown,172,146,3
+ed,unknown,171,49,1
+per enteric tube (oral),enteral,166,142,13
+intracoronar,unknown,162,139,3
+intrapleural,unknown,160,75,21
+ns,unknown,158,132,7
+muc_memb,unknown,155,119,5
+opth,unknown,154,134,16
+both ears,local,154,143,51
+pmx,unknown,151,52,1
+intraderm,unknown,150,140,6
+im vacc,im,150,138,1
+pl,unknown,146,51,14
+vaginal,local,145,118,28
+endo,unknown,144,93,11
+buccal,enteral,141,124,34
+oratop,unknown,139,130,5
+intrathecal,local,138,67,18
+ex,unknown,138,100,20
+ora,unknown,137,125,5
+swish/swallo,local,135,127,5
+co,unknown,135,125,3
+cvc,iv,134,98,1
+chest tube,enteral,132,51,18
+swish and spit,local,130,113,5
+eyes_both,local,127,95,2
+topical (top),local,126,107,4
+intracardiac,unknown,126,100,8
+catheter lock,unknown,125,44,2
+deepsubcut,subcutaneous,125,84,1
+rt eye,local,124,68,6
+pej,unknown,120,36,4
+each affected nostril,unknown,120,109,13
+ext,unknown,117,101,7
+left ear,local,116,102,49
+im/iv,im,115,87,11
+right ear,local,114,100,43
+swish/swllw,local,114,96,4
+ix,unknown,114,58,16
+nare both,unknown,113,104,1
+eye (left),local,111,71,6
+primary iv,unknown,109,21,1
+radpo,unknown,106,94,3
+sc abdomen,unknown,105,68,1
+subcut/im,subcutaneous,105,98,1
+nasogastric,unknown,104,75,7
+og-tube,enteral,103,73,6
+ur,unknown,103,84,17
+regional,unknown,101,78,6
+radinj,unknown,100,82,2
+inline,unknown,100,44,1
+po/sl,enteral,99,44,2
+eye (right),local,98,66,6
+jpeg,unknown,98,61,11
+nar_both,unknown,96,82,2
+intrapleur,unknown,92,39,6
+none,unknown,91,80,1
+ophth,local,91,59,2
+sub q,unknown,90,55,3
+intralumenal,unknown,90,64,5
+irrig,local,90,59,8
+gtt,enteral,89,23,9
+iv - brief infusion (intravenous),iv,87,63,10
+vag,unknown,86,66,25
+iv lock,iv,82,58,4
+each affected eye,local,82,75,12
+chew/swall,unknown,80,80,1
+jtub,unknown,77,23,3
+po or sl,enteral,75,56,4
+intravenous bolus,iv,75,38,1
+iv - continuous infusion (injection),iv,73,67,15
+intramusc,im,72,51,2
+chew,unknown,72,67,6
+radoral,enteral,71,23,2
+epidural injection,local,71,24,2
+icor,unknown,70,67,3
+ea nostril,unknown,69,63,3
+miscellaneous (medical supplies non-drugs) (miscellaneous),unknown,69,60,6
+ic,unknown,65,14,2
+eye affect,local,65,62,1
+epidural infusion,local,64,29,2
+ipl,unknown,63,23,4
+.see order,unknown,63,43,4
+intr,unknown,62,46,3
+linf,unknown,60,24,2
+otic,local,59,44,21
+opth both,unknown,58,42,1
+iperitnl,unknown,<10,<10,<10
+inhal,local,56,38,1
+dophoff tube,enteral,55,30,5
+rta,unknown,54,51,2
+ippb,unknown,53,43,4
+x,unknown,53,21,1
+transmucosal,unknown,53,50,9
+po or g-tube,enteral,52,41,4
+if,unknown,52,48,2
+epi,unknown,52,25,4
+im (injection),im,51,39,7
+pgtube,enteral,51,10,1
+peritoneal c,unknown,49,19,6
+cath,unknown,48,35,5
+hd flush,unknown,48,20,1
+stk,unknown,48,30,2
+tracheal tube,enteral,47,43,5
+"eye, left",local,47,29,4
+gastrostomy tube,enteral,47,16,2
+topical (topical),local,47,36,6
+instill,unknown,46,36,4
+perfusion,unknown,45,37,3
+intra-catheter,unknown,45,31,7
+alt nares,unknown,45,42,19
+intraperiton,unknown,<10,<10,<10
+i-peritoneal,unknown,44,13,3
+"eye, right",local,44,26,3
+intra-articular,unknown,43,26,13
+intracoronary,unknown,42,34,3
+perineural,unknown,41,19,9
+dialysate,unknown,41,30,1
+ot,unknown,41,34,8
+itd,unknown,40,38,2
+po or peg,enteral,39,25,4
+pg,unknown,<10,<10,<10
+transdermal (transdermal),local,37,34,7
+intratheca,local,<10,<10,<10
+iv - brief infusion (injection),iv,36,30,7
+zz,unknown,36,23,4
+vagl,unknown,35,33,7
+cosig inh,unknown,35,16,1
+iv/im,iv,35,32,4
+bucl,unknown,35,29,4
+per rectum (rectal),local,34,25,6
+sq continuou,subcutaneous,33,11,1
+intraarticular,unknown,33,17,4
+po or og,enteral,32,15,3
+sw_spit,unknown,32,31,3
+iatc,unknown,31,18,5
+ci,unknown,31,19,4
+suck,unknown,30,28,1
+cath lumen,unknown,30,22,1
+ezpap,unknown,30,22,2
+swish+spit,local,30,26,3
+both nostr,unknown,28,25,1
+tracheal tub,unknown,28,26,11
+jt,unknown,27,14,6
+lavage,unknown,27,21,1
+lvp,unknown,<10,<10,<10
+im deltoid,im,26,15,3
+miscell,unknown,<10,<10,<10
+intrathecl,local,<10,<10,<10
+intra-muscular,unknown,25,13,1
+i-dermal,unknown,25,23,5
+transderm.,local,25,12,1
+eye_right,local,24,14,1
+opthalmic (opthalmic),unknown,24,19,8
+tpn,unknown,<10,<10,<10
+iu,unknown,23,21,1
+et,unknown,23,20,7
+inject,iv,23,20,1
+bu,unknown,23,22,6
+ivadd,iv,23,15,1
+see chart,unknown,23,21,1
+im-v,im,22,19,1
+ettube,enteral,22,15,1
+percutaneous,unknown,22,20,5
+face mask,unknown,22,15,2
+j tube bolus,enteral,<10,<10,<10
+intralesion,unknown,21,17,2
+infiltrate,unknown,21,11,1
+ear (left),local,21,17,3
+bronchial wa,unknown,20,14,1
+botheyes,local,20,16,1
+deep im,unknown,20,16,1
+os,unknown,<10,<10,<10
+iperitoneal,unknown,<10,<10,<10
+lumens,unknown,18,17,1
+injectable,iv,18,14,1
+sw_swall,unknown,18,17,2
+iv/im/sc,iv,<10,<10,<10
+imp,im,18,15,6
+urogen,unknown,18,14,1
+duodenal,unknown,17,10,1
+bc,unknown,17,16,2
+aur,unknown,17,14,5
+i-ocular,unknown,<10,<10,<10
+i-peri,unknown,<10,<10,<10
+iderm,unknown,16,15,1
+trdrm,unknown,16,10,1
+soak,unknown,16,16,6
+pnb,unknown,<10,<10,<10
+ng_tube,enteral,16,14,5
+opth right,unknown,<10,<10,<10
+left nare,unknown,15,12,6
+alt nostril,unknown,15,10,6
+infil,unknown,15,15,4
+port,enteral,15,12,1
+cellsaver,unknown,15,15,1
+note,unknown,15,12,2
+eye_both,local,15,10,4
+peripheral nerve,iv,<10,<10,<10
+pegt,enteral,14,12,7
+buccal/sublingual (sublingual),enteral,14,12,3
+intra-urethral,unknown,14,12,4
+eye left,local,14,10,1
+intranasal (nasal),local,13,13,5
+is,unknown,13,10,3
+tl,unknown,<10,<10,<10
+both nostrils,unknown,<10,<10,<10
+subcutv,subcutaneous,13,12,5
+urogenital,unknown,13,11,3
+ears (each),local,<10,<10,<10
+muc_membrane,unknown,13,11,2
+infiltrati,unknown,12,10,1
+no route,unknown,<10,<10,<10
+bladder inst,unknown,12,12,7
+ud,unknown,<10,<10,<10
+apheresis,unknown,<10,<10,<10
+pic/picc,unknown,12,11,1
+ppn,unknown,<10,<10,<10
+intrabiliary,unknown,<10,<10,<10
+bn,unknown,<10,<10,<10
+pca continuous,unknown,<10,<10,<10
+mouthpiece,enteral,11,11,2
+antibio lck,unknown,<10,<10,<10
+iv drip,iv,11,11,1
+cbi,unknown,11,10,1
+percutaneous feeding tube,enteral,<10,<10,<10
+"nostrils, alternating",unknown,11,11,4
+zim,unknown,<10,<10,<10
+o2 aerosolization,unknown,11,11,5
+inth,unknown,<10,<10,<10
+eye_left,local,<10,<10,<10
+ivcosign,iv,<10,<10,<10
+dial,unknown,10,10,3
+i-thecal,unknown,<10,<10,<10
+kidiv,unknown,<10,<10,<10
+left nostril,unknown,<10,<10,<10
+intraocular,unknown,<10,<10,<10
+buc,unknown,<10,<10,<10
+intrabladder,unknown,<10,<10,<10
+incision,unknown,<10,<10,<10
+ivb,iv,<10,<10,<10
+dental,unknown,<10,<10,<10
+miscell.,unknown,<10,<10,<10
+ear (right),local,<10,<10,<10
+ostomy,unknown,<10,<10,<10
+eye right,local,<10,<10,<10
+sp,unknown,<10,<10,<10
+operative ey,unknown,<10,<10,<10
+pediv,unknown,<10,<10,<10
+ng/po,enteral,<10,<10,<10
+opth left,unknown,<10,<10,<10
+subq vacc,subcutaneous,<10,<10,<10
+intravitreal,unknown,<10,<10,<10
+mouthwash,enteral,<10,<10,<10
+i-pleural,unknown,<10,<10,<10
+intraoperative,unknown,<10,<10,<10
+intralesional,unknown,<10,<10,<10
+swish and swallow,local,<10,<10,<10
+intravesical,unknown,<10,<10,<10
+nerve block,unknown,<10,<10,<10
+intratrachea,unknown,<10,<10,<10
+right nostri,unknown,<10,<10,<10
+intraductal,unknown,<10,<10,<10
+iv infuse,iv,<10,<10,<10
+dt,unknown,<10,<10,<10
+od,unknown,<10,<10,<10
+ears (both),local,<10,<10,<10
+articular,unknown,<10,<10,<10
+swish/swal,local,<10,<10,<10
+transurethral,unknown,<10,<10,<10
+io,unknown,<10,<10,<10
+mucous membrane (topical mouth and throat) (mucous membrane),enteral,<10,<10,<10
+nebulizat,local,<10,<10,<10
+alternating nares,unknown,<10,<10,<10
+intraspinal,unknown,<10,<10,<10
+ve,unknown,<10,<10,<10
+picc flush,iv,<10,<10,<10
+pedcbi,unknown,<10,<10,<10
+intraosseous,unknown,<10,<10,<10
+intracavitary,unknown,<10,<10,<10
+joint,unknown,<10,<10,<10
+nostril (left),unknown,<10,<10,<10
+a/line,unknown,<10,<10,<10
+intrauterine,unknown,<10,<10,<10
+pd fluid,unknown,<10,<10,<10
+swish+swal,local,<10,<10,<10
+cosig po,unknown,<10,<10,<10
+each ear,local,<10,<10,<10
+de,unknown,<10,<10,<10
+orogastric,unknown,<10,<10,<10
+cosig il,unknown,<10,<10,<10
+irrigatn,local,<10,<10,<10
+nerve_block,unknown,<10,<10,<10
+chest,unknown,<10,<10,<10
+cosig epid,unknown,<10,<10,<10
+intra-articu,unknown,<10,<10,<10
+oral inhalation,enteral,<10,<10,<10
+lozenge,unknown,<10,<10,<10
+pedpo,unknown,<10,<10,<10
+g_tube,enteral,<10,<10,<10
+ao,unknown,<10,<10,<10
+right nare,unknown,<10,<10,<10
+ear both,local,<10,<10,<10
+nasojejunum tube,enteral,<10,<10,<10
+swab mouth,enteral,<10,<10,<10
+po/im,enteral,<10,<10,<10
+buccal/sublingual (buccal),enteral,<10,<10,<10
+rt ear,local,<10,<10,<10
+intraventricular,iv,<10,<10,<10
+in vitro,unknown,<10,<10,<10
+"ear, left",local,<10,<10,<10
+au,unknown,<10,<10,<10
+cosig subq,subcutaneous,<10,<10,<10
+lefteye,local,<10,<10,<10
+oti,unknown,<10,<10,<10
+i-dermally,unknown,<10,<10,<10
+pedinh,unknown,<10,<10,<10
+intraocula,unknown,<10,<10,<10
+ioss,unknown,<10,<10,<10
+intra-arte,unknown,<10,<10,<10
+each affected ear,local,<10,<10,<10
+per g-tube,enteral,<10,<10,<10
+nerveblock,unknown,<10,<10,<10
+transling.,unknown,<10,<10,<10
+po/ngt,enteral,<10,<10,<10
+i-artic,unknown,<10,<10,<10
+im (intramuscular),im,<10,<10,<10
+intravesic,unknown,<10,<10,<10
+does not apply,unknown,<10,<10,<10
+peritoneal d,unknown,<10,<10,<10
+kidsubq,subcutaneous,<10,<10,<10
+right femora,unknown,<10,<10,<10
+av graft/fis,unknown,<10,<10,<10
+per nj tube,enteral,<10,<10,<10
+mc,unknown,<10,<10,<10
+i-arter,unknown,<10,<10,<10
+left femoral,enteral,<10,<10,<10
+pd,unknown,<10,<10,<10
+submucosal,unknown,<10,<10,<10
+hickman,unknown,<10,<10,<10
+operative eye,local,<10,<10,<10
+shunt,unknown,<10,<10,<10
+oropharyngeal,unknown,<10,<10,<10
+iv/subcut,iv,<10,<10,<10
+induced sput,unknown,<10,<10,<10
+hhn,unknown,<10,<10,<10
+1nostril,unknown,<10,<10,<10
+intradermal (intraderm),unknown,<10,<10,<10
+i-vesical,unknown,<10,<10,<10
+gastric tube,enteral,<10,<10,<10
+"ear, both",local,<10,<10,<10
+peripheral n,iv,<10,<10,<10
+rt,unknown,<10,<10,<10
+nj,unknown,<10,<10,<10
+intracavernosal,unknown,<10,<10,<10
+intrauteral,unknown,<10,<10,<10
+implant,im,<10,<10,<10
+bladder irri,unknown,<10,<10,<10
+i-uteral,unknown,<10,<10,<10
+intraventric,iv,<10,<10,<10
+ivs,iv,<10,<10,<10
+tube feed,enteral,<10,<10,<10
+intraosseo,unknown,<10,<10,<10
+caudal,unknown,<10,<10,<10
+otic both,local,<10,<10,<10
+gums,unknown,<10,<10,<10
+cosig im,unknown,<10,<10,<10
+ileostomy,unknown,<10,<10,<10
+cervical,unknown,<10,<10,<10
+v sheath,unknown,<10,<10,<10
+ivdp,iv,<10,<10,<10
+intraureteral,unknown,<10,<10,<10
+ea eye,local,<10,<10,<10
+dobhoff,enteral,<10,<10,<10
+i-mucosal,unknown,<10,<10,<10
+gargle,unknown,<10,<10,<10
+eye,local,<10,<10,<10
+lt eye,local,<10,<10,<10
+adm,unknown,<10,<10,<10
+i-tracheal,unknown,<10,<10,<10
+sw,unknown,<10,<10,<10
+pedogt,unknown,<10,<10,<10
+ia-sheath-l,unknown,<10,<10,<10
+pedoratop,unknown,<10,<10,<10
+i-articular,unknown,<10,<10,<10
+peri-articul,unknown,<10,<10,<10
+radrec,unknown,<10,<10,<10
+il,unknown,<10,<10,<10
+nostril (alt),unknown,<10,<10,<10
+ett,unknown,<10,<10,<10
+icardiac,unknown,<10,<10,<10
+eye_rt,local,<10,<10,<10
+ss,unknown,<10,<10,<10
+pedtop,unknown,<10,<10,<10
+blad,unknown,<10,<10,<10
+instillation,unknown,<10,<10,<10
+kidcbi,unknown,<10,<10,<10
+epidurl,unknown,<10,<10,<10
+intraocular right eye,local,<10,<10,<10
+pacemaker,unknown,<10,<10,<10
+nerve cath,unknown,<10,<10,<10
+sub,unknown,<10,<10,<10
+nare affec,unknown,<10,<10,<10
+intralesio,unknown,<10,<10,<10
+fic,unknown,<10,<10,<10
+vi,unknown,<10,<10,<10
+otic left,local,<10,<10,<10
+im/sq,im,<10,<10,<10
+intravenous push,iv,<10,<10,<10
+nar1,unknown,<10,<10,<10
+loc,unknown,<10,<10,<10
+per ngt,enteral,<10,<10,<10
+iv or im,iv,<10,<10,<10
+ithecal,unknown,<10,<10,<10
+insufflation,unknown,<10,<10,<10
+catheter flu,unknown,<10,<10,<10
+endoscopy tu,unknown,<10,<10,<10
+swish spit,local,<10,<10,<10
+im or iv,im,<10,<10,<10
+icar,unknown,<10,<10,<10
+ia-sheath-r,unknown,<10,<10,<10
+kit-combo,unknown,<10,<10,<10
+ici,unknown,<10,<10,<10
+via sheath,unknown,<10,<10,<10
+caudal block,unknown,<10,<10,<10
+mucm,unknown,<10,<10,<10
+spinal,unknown,<10,<10,<10
+swish & swallow,local,<10,<10,<10
+"ear, right",local,<10,<10,<10
+ear_right,local,<10,<10,<10
+per jg tube,enteral,<10,<10,<10
+rectally,local,<10,<10,<10
+intra-catheter (arterial),unknown,<10,<10,<10
+100 mg,unknown,<10,<10,<10
+by mouth,enteral,<10,<10,<10
+ear right,local,<10,<10,<10
+change to po,unknown,<10,<10,<10
+intravascula,unknown,<10,<10,<10
+pedaur,unknown,<10,<10,<10
+subconjuncti,unknown,<10,<10,<10
+ipt,unknown,<10,<10,<10
+i-osseus,unknown,<10,<10,<10
+oinj,unknown,<10,<10,<10
+sc/im,unknown,<10,<10,<10
+nares_both,unknown,<10,<10,<10
+iocular,unknown,<10,<10,<10
+ivpush,iv,<10,<10,<10
+iv112,iv,<10,<10,<10
+cv,unknown,<10,<10,<10
+esophageal,unknown,<10,<10,<10
+kidogt,unknown,<10,<10,<10
+intraarter,unknown,<10,<10,<10
+post-pyloric,enteral,<10,<10,<10
+nostril (right),unknown,<10,<10,<10
+cosig td,unknown,<10,<10,<10
+sc/iv,unknown,<10,<10,<10
+right inters,unknown,<10,<10,<10
+seeadmin,unknown,<10,<10,<10
+ivd,iv,<10,<10,<10
+transpyloric,unknown,<10,<10,<10
+edtr,unknown,<10,<10,<10
+per,unknown,<10,<10,<10
+unknown,unknown,<10,<10,<10
+eye_lt,local,<10,<10,<10
+proc im,unknown,<10,<10,<10
+subl,unknown,<10,<10,<10
+altnostril,unknown,<10,<10,<10
+n/g tube,enteral,<10,<10,<10
+oirr,unknown,<10,<10,<10
+subtenons,unknown,<10,<10,<10
+otic right,local,<10,<10,<10
+intra-lesion,unknown,<10,<10,<10
+block,unknown,<10,<10,<10

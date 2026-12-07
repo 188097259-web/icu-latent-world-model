@@ -1,0 +1,35 @@
+next_eventtype,next_careunit,icu_disch_to,stays,icu_deaths
+transfer,Medicine,ward_or_other_unit,12149,11
+discharge,UNKNOWN,left_hospital (death if icu_death = 1),8500,4622
+transfer,Cardiac Surgery,ward_or_other_unit,6014,0
+transfer,Neurology,ward_or_other_unit,5606,<10
+transfer,Medicine/Cardiology,ward_or_other_unit,4438,<10
+transfer,Cardiology Surgery Intermediate,stepdown,3639,0
+transfer,Med/Surg,ward_or_other_unit,3433,0
+transfer,Transplant,ward_or_other_unit,2260,<10
+transfer,Med/Surg/Trauma,ward_or_other_unit,2195,<10
+transfer,Surgery/Trauma,ward_or_other_unit,2029,<10
+transfer,Hematology/Oncology,ward_or_other_unit,1556,0
+transfer,Vascular,ward_or_other_unit,1304,0
+transfer,Med/Surg/GYN,ward_or_other_unit,1266,<10
+transfer,Medicine/Cardiology Intermediate,stepdown,1208,0
+transfer,PACU,ward_or_other_unit,1154,91
+transfer,Hematology/Oncology Intermediate,stepdown,673,0
+transfer,Surgery,ward_or_other_unit,545,<10
+transfer,Surgery/Vascular/Intermediate,stepdown,474,0
+transfer,Surgery/Pancreatic/Biliary/Bariatric,ward_or_other_unit,455,0
+transfer,Medical/Surgical (Gynecology),ward_or_other_unit,313,0
+transfer,Discharge Lounge,ward_or_other_unit,244,14
+transfer,Surgical Intermediate,stepdown,135,0
+transfer,Obstetrics (Postpartum & Antepartum),ward_or_other_unit,124,0
+transfer,Thoracic Surgery,ward_or_other_unit,112,0
+transfer,Obstetrics Antepartum,ward_or_other_unit,61,0
+transfer,Obstetrics Postpartum,ward_or_other_unit,51,0
+transfer,Nursery,ward_or_other_unit,39,<10
+transfer,Emergency Department Observation,ward_or_other_unit,29,<10
+transfer,Oncology,ward_or_other_unit,23,0
+transfer,Labor & Delivery,ward_or_other_unit,20,0
+transfer,Unknown,ward_or_other_unit,13,<10
+transfer,UNKNOWN,ward_or_other_unit,<10,<10
+transfer,Cardiology,ward_or_other_unit,<10,<10
+transfer,Observation,ward_or_other_unit,<10,<10

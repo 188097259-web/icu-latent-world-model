@@ -1,0 +1,181 @@
+drug_lower,route,systemic_steroid,rows,admissions
+prednisone,PO/NG,1,70743,35813
+methylprednisolone sodium succ,IV,1,30767,12940
+prednisone,PO,1,28524,10832
+dexamethasone,IV,1,22171,12219
+dexamethasone,PO/NG,1,16871,8801
+hydrocortisone na succ.,IV,1,15507,7927
+dexamethasone,PO,1,15120,4821
+hydrocortisone,PO/NG,1,5514,1668
+methylprednisolone,PO,1,3229,1159
+dexamethasone sod phosphate,IV,1,2616,1926
+hydrocortisone (rectal) 2.5% cream,PR,0,2480,2335
+prednisolone acetate 1% ophth. susp.,BOTH EYES,0,2336,1989
+methylprednisolone na suc,IV,1,1901,1155
+hydrocortisone cream 1%,TP,0,1865,1728
+dexamethasone sod phos,IV,1,1835,1241
+prednisolone acetate 1% ophth. susp.,RIGHT EYE,0,1144,951
+prednisolone acetate 1% ophth. susp.,LEFT EYE,0,1093,891
+hydrocortisone cream 2.5%,TP,0,1090,1012
+hydrocortisone cream 0.5%,TP,0,928,875
+hydrocortisone acetate suppository,PR,0,672,587
+hydrocortisone na succ.,IT,0,585,297
+hydrocortisone,IT,0,513,306
+hydrocortisone,PO,1,464,205
+hydrocortisone na succ,IV,1,408,150
+hydrocortisone oint 2.5%,TP,0,304,271
+dexamethasone oral soln (0.1mg/1ml),ORAL,1,297,229
+hydrocortisone enema,PR,0,293,229
+methylprednisolone sod succ ,IV,1,289,176
+hydrocortisone na succinate,IT,0,288,133
+hydrocortisone acetate 10%  foam,PR,0,264,229
+hydrocortisone acetate ointment 1%,PR,0,218,199
+prednisolone acetate 0.12% ophth. susp.,BOTH EYES,0,169,146
+hydrocortisone oint 1%,TP,0,138,132
+tobramycin-dexamethasone ophth oint,BOTH EYES,0,125,95
+tobramycin-dexamethasone ophth susp,BOTH EYES,0,124,101
+prednisolone oral solution,PO,1,118,80
+hydrocortisone val. cream 0.2%,TP,0,115,102
+prednisolone,ORAL,1,113,63
+inv-hydrocortisone,IV,1,99,78
+prednisone,NG,1,92,56
+prednisolone acetate 0.12% ophth. susp.,RIGHT EYE,0,91,76
+tobramycin-dexamethasone ophth oint,LEFT EYE,0,83,72
+prednisone,ORAL,1,81,28
+hydrocortisone,IV,1,74,60
+tobramycin-dexamethasone ophth oint,RIGHT EYE,0,70,66
+hydrocortisone oint 0.5%,TP,0,68,61
+prednisolone acetate 0.12% ophth. susp.,LEFT EYE,0,65,62
+methylprednisolone sodium succ,IV DRIP,1,64,33
+methylprednisolone acetate,IM,1,62,53
+dexamethasone ophthalmic susp 0.1%,LEFT EAR,0,56,43
+dexamethasone ophthalmic soln 0.1%,LEFT EAR,0,54,47
+dexamethasone ophthalmic soln 0.1%,RIGHT EAR,0,50,37
+dexamethasone ophthalmic soln 0.1%,BOTH EARS,0,48,42
+dexamethasone ophthalmic soln 0.1%,BOTH EYES,0,48,43
+tobramycin-dexamethasone ophth susp,LEFT EYE,0,44,42
+tobramycin-dexamethasone ophth susp,RIGHT EYE,0,42,36
+dexamethasone ophthalmic susp 0.1%,RIGHT EAR,0,42,35
+dexamethasone,ORAL,1,39,33
+dexamethasone ophthalmic susp 0.1%,BOTH EARS,0,31,27
+dexamethasone,NG,1,27,16
+methylprednisolone na succ,IV,1,26,22
+dexamethasone ,ORAL,1,24,20
+sulfacetamide-prednisolone ophth. susp.,BOTH EYES,0,23,23
+methylprednisolone na suc,IV DRIP,1,<10,<10
+prednisolone acetate 1% ophth. susp.,OU,0,20,19
+dexamethasone ophthalmic susp 0.1%,BOTH EYES,0,19,16
+methylprednisolone acetate,INTERSPACE,0,19,15
+prednisolone acetate,LEFT EYE,0,16,12
+dexamethasone,IM,1,11,11
+inv-prednisone,PO,1,<10,<10
+prednisolone acetate,OD,0,<10,<10
+prednisone 40 mg/0mg,PO,1,<10,<10
+prednisolone sodium phosphate,ORAL,1,<10,<10
+tobramycin-dexamethasone ophth susp,LEFT EAR,0,<10,<10
+hydrocortisone na succ.,IM,1,<10,<10
+methylprednisolone,ORAL,1,<10,<10
+sulfacetamide-prednisolone ophth. oint.,BOTH EYES,0,<10,<10
+methylprednisolone sodium succ,PB,0,<10,<10
+prednisolone acetate,OS,0,<10,<10
+prednisolone oral solution,NG,1,<10,<10
+dexamethasone ophthalmic soln 0.1%,RIGHT EYE,0,<10,<10
+hydrocortisone,TP,0,<10,<10
+dexamethasone sod phosphate,PB,0,<10,<10
+methylprednisolone,IV,1,<10,<10
+prednisolone acetate,RIGHT EYE,0,<10,<10
+prednisolone acetate,OU,0,<10,<10
+hydrocortisone na succinate,(null),0,<10,<10
+methylprednisolone na succ,PB,0,<10,<10
+dexamethasone oral soln,ORAL,1,<10,<10
+prednisolone acetate,BOTH EYES,0,<10,<10
+prednisone,G TUBE,0,<10,<10
+tobramycin-dexamethasone ophth susp,RIGHT EAR,0,<10,<10
+prednisolone,PO,1,<10,<10
+tobramycin-dexamethasone ophth susp,BOTH EARS,0,<10,<10
+prednisolone acetate 1% ophth. susp.,OS,0,<10,<10
+prednisone 40 mg/0mg ,PO,1,<10,<10
+hydrocortisone-acetic acid,BOTH EARS,0,<10,<10
+sulfacetamide-prednisolone ophth. susp.,RIGHT EYE,0,<10,<10
+dexamethasone ophthalmic susp 0.1%,LEFT EYE,0,<10,<10
+dexamethasone ophthalmic soln 0.1%,LEFT EYE,0,<10,<10
+lidocaine-hydrocortisone ac,PR,0,<10,<10
+prednisone (self med),PO,1,<10,<10
+hydrocortisone acetate,PR,0,<10,<10
+hydrocortisone ,TP,0,<10,<10
+prednisone intensol,ORAL,1,<10,<10
+hydrocortisone,PR,0,<10,<10
+sulfacetamide-prednisolone ophth. susp.,LEFT EYE,0,<10,<10
+prednisone ,PO,1,<10,<10
+hydrocortisone/lidocaine suppository,PR,0,<10,<10
+prednisone,PO OR ENTERAL TUBE,0,<10,<10
+hydrocortisone acetate suppository,VG,0,<10,<10
+hydrocortisone-pramoxine,TP,0,<10,<10
+dexamethasone,IA,0,<10,<10
+dexamethasone ophthalmic susp 0.1%,AS,0,<10,<10
+dexamethasone,RIGHT EAR,0,<10,<10
+methylprednisolone acetate,INTRA-ARTERIALLY,0,<10,<10
+prednisolone acetate 1% ophth. susp.,OD,0,<10,<10
+tobramycin-dexamethasone,OU,0,<10,<10
+dexamethasone oral soln (0.1mg/1ml),PO,1,<10,<10
+dexamethasone,TP,0,<10,<10
+ciprofloxacin-dexamethasone,AD,0,<10,<10
+hydrocortisone na succ,IT,0,<10,<10
+prednisolone acetate,ORAL,1,<10,<10
+prednisolone (prelone),ORAL,1,<10,<10
+dexamethasone susp 0.1%,INTRATRACHEAL,0,<10,<10
+methylprednisolone sodium succ,IV BOLUS,1,<10,<10
+tobramycin-dexamethasone ophth oint,OD,0,<10,<10
+inv-dexamethasone,PO,1,<10,<10
+predforte (prednisolone) 1%,OU,0,<10,<10
+dexamethasone ophthalmic soln 0.1%,AD,0,<10,<10
+hydrocortisone lotion 1%,TP,0,<10,<10
+prednisolone acetate ,BOTH EYES,0,<10,<10
+dexamethasone ophthalmic susp 0.1%,AU,0,<10,<10
+sulfacetamide-prednisolone ophth. susp.,OS,0,<10,<10
+inv-prednisolone acetate 1% ophth,OU,0,<10,<10
+prednisolone sodium phosphate,OS,0,<10,<10
+prednisolone,PO/NG,1,<10,<10
+methylprednisolone acetate,SC,0,<10,<10
+dexamethasone ophthalmic soln 0.1%,ET,0,<10,<10
+inv-prednisolone acetate 1% ophth. susp.,BOTH EYES,0,<10,<10
+cortisone (hydrocortisone),TP,0,<10,<10
+sulfacetamide-prednisolone ophth. oint.,LEFT EYE,0,<10,<10
+hydrocortisone na succinate,IV,1,<10,<10
+hydrocortisone na succ,IR,0,<10,<10
+hydrocortisone cream,TP,0,<10,<10
+dexamethasone,AD,0,<10,<10
+ciprofloxacin-dexamethasone 0.3-0.1%,AS,0,<10,<10
+hydrocortisone ,PR,0,<10,<10
+hydrocortisone sod succinate,IV,1,<10,<10
+hydrocortisone-iodoquinl-aloe2,TP,0,<10,<10
+dexamethasone,INHALATION,0,<10,<10
+methylprednisolone acetate,IA,0,<10,<10
+dexamethasone sod phosphate,IV BOLUS,1,<10,<10
+inv-prednisolone,PO,1,<10,<10
+prednisolone-moxiflo-nepafenac,RIGHT EYE,0,<10,<10
+prednisolone ,ORAL,1,<10,<10
+prednisolone-moxiflo-nepafenac,OD,0,<10,<10
+dexamethasone ,RIGHT EAR,0,<10,<10
+dexamethasone ophthalmic susp 0.1%,RIGHT EYE,0,<10,<10
+tobramycin-dexamethasone ophth susp,OU,0,<10,<10
+prednisolone acetate (pf),RIGHT EYE,0,<10,<10
+dexamethasone 10mg/1ml 1ml vial,(null),0,<10,<10
+hydrocortisone sod succ (pf),IT,0,<10,<10
+hydrocortisone sr,PO/NG,1,<10,<10
+lidocaine 3% - hydrocortisone 0.5%,TP,0,<10,<10
+hydrocortisone-pramoxine,PR,0,<10,<10
+prednisolone acetate ,ORAL,1,<10,<10
+predforte (prednisolone acetate) 1%,OU,0,<10,<10
+sulfacetamide-prednisolone ophth. susp.,LEFT EAR,0,<10,<10
+dexamethasone intensol,ORAL,1,<10,<10
+prednisone 20mg,ORAL,1,<10,<10
+inv-prednisolone ophthalmic 1%,OU,0,<10,<10
+prednisolone,G TUBE,0,<10,<10
+dexamethasone oral ,ORAL,1,<10,<10
+hydrocortisone na succ,TP,0,<10,<10
+methylprednisolone na succ,IV DRIP,1,<10,<10
+dexamethasone,IV BOLUS,1,<10,<10
+tobramycin-dexamethasone,RIGHT EYE,0,<10,<10
+methylprednisolone sodium succ,PO,1,<10,<10
+ciprofloxacin-dexamethasone,BOTH EARS,0,<10,<10

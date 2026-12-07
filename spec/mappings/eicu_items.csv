@@ -1,0 +1,85 @@
+table,label,value_name,variable,note,rows,stays,hospitals
+vitalperiodic,heartrate,,hr,,,,
+vitalperiodic,respiration,,rr,,,,
+vitalperiodic,sao2,,spo2,,,,
+vitalperiodic,temperature,,temp,celsius,,,
+vitalperiodic,systemicsystolic,,sbp,invasive,,,
+vitalperiodic,systemicdiastolic,,dbp,invasive,,,
+vitalperiodic,systemicmean,,map,invasive,,,
+vitalaperiodic,noninvasivesystolic,,sbp,noninvasive,,,
+vitalaperiodic,noninvasivediastolic,,dbp,noninvasive,,,
+vitalaperiodic,noninvasivemean,,map,noninvasive,,,
+nursecharting,Heart Rate,Heart Rate,hr,,17565063,184562,204
+nursecharting,Pulse,Value,hr,,993709,9513,12
+nursecharting,Respiratory Rate,Respiratory Rate,rr,,16180404,177583,201
+nursecharting,O2 Saturation,O2 Saturation,spo2,,14661045,166113,202
+nursecharting,SpO2,Value,spo2,,258549,3463,23
+nursecharting,Temperature,Temperature (C),temp,celsius,6267541,187371,205
+nursecharting,Non-Invasive BP,Non-Invasive BP Systolic,sbp,noninvasive,13759074,181767,204
+nursecharting,Non-Invasive BP,Non-Invasive BP Diastolic,dbp,noninvasive,13759225,181776,204
+nursecharting,Non-Invasive BP,Non-Invasive BP Mean,map,noninvasive,11526381,172684,204
+nursecharting,Invasive BP,Invasive BP Systolic,sbp,invasive,3331016,43671,180
+nursecharting,Invasive BP,Invasive BP Diastolic,dbp,invasive,3331630,43646,180
+nursecharting,Invasive BP,Invasive BP Mean,map,invasive,2819084,39383,177
+nursecharting,MAP (mmHg),Value,map,invasive,626628,8771,18
+nursecharting,Arterial Line MAP (mmHg),Value,map,invasive,535908,6030,34
+nursecharting,Glasgow coma score,GCS Total,gcs,value -> score or flag: eicu_gcs_values.csv,3248821,144556,201
+nursecharting,Score (Glasgow Coma Scale),Value,gcs,value -> score: eicu_gcs_values.csv,250560,7427,22
+nursecharting,Glasgow coma score,Eyes,gcs_eye,eicu_gcs_values.csv,2753109,125343,199
+nursecharting,Best Eye Response,Value,gcs_eye,eicu_gcs_values.csv,366553,10352,26
+nursecharting,Eye Opening,Value,gcs_eye,eicu_gcs_values.csv,250077,13361,17
+nursecharting,Glasgow coma score,Verbal,gcs_verbal,eicu_gcs_values.csv,2745419,125237,199
+nursecharting,Best Verbal Response,Value,gcs_verbal,eicu_gcs_values.csv,419834,14837,35
+nursecharting,Verbal Response,Value,gcs_verbal,eicu_gcs_values.csv,213293,11136,12
+nursecharting,Glasgow coma score,Motor,gcs_motor,eicu_gcs_values.csv,2750386,125330,199
+nursecharting,Best Motor Response,Value,gcs_motor,eicu_gcs_values.csv,420119,14839,35
+nursecharting,Motor Response,Value,gcs_motor,eicu_gcs_values.csv,213325,11137,12
+nursecharting,Sedation Scale/Score/Goal,Sedation Score,rass,only when the Sedation Scale entry at the same offset is RASS,1450629,46159,72
+nursecharting,Sedation Scale/Score/Goal,Sedation Scale,rass_scale_name,value rass (case-insensitive) qualifies the score at the same offset,1471276,46877,73
+nursecharting,RASS,Value,rass,,344272,6195,6
+nursecharting,Bedside Glucose,Bedside Glucose,glucose,fingerstick; source rank 3,1212065,54407,108
+nursecharting,O2 L/%,O2 L/%,o2_flow,only values <= 15 (larger values are percentages),1984890,71466,152
+nursecharting,O2 Admin Device,O2 Admin Device,o2_device,value -> level: eicu_o2_device.csv,1296498,35259,128
+respiratorycharting,FiO2,,fio2,,3075308,75234,177
+respiratorycharting,FIO2 (%),,fio2,,144478,2057,6
+respiratorycharting,O2 Percentage,,fio2,,116672,1831,3
+respiratorycharting,Set Fraction of Inspired Oxygen (FIO2),,fio2,,7579,353,1
+respiratorycharting,PEEP,,peep,,1464808,45541,166
+respiratorycharting,LPM O2,,o2_flow,,1018832,54561,113
+respiratorycharting,Tidal Volume (set),,vent_setting,numeric value > 0 = invasive ventilation (level 3),1034549,37448,167
+respiratorycharting,Vent Rate,,vent_setting,numeric value > 0 = invasive ventilation (level 3),1128156,39057,168
+respiratorycharting,"Set Vt (Servo,LTV)",,vent_setting,numeric value > 0 = invasive ventilation (level 3),49825,343,3
+respiratorycharting,Set Vt (Drager),,vent_setting,numeric value > 0 = invasive ventilation (level 3),17069,289,2
+respiratorycharting,Adult Con Setting Set Vt,,vent_setting,numeric value > 0 = invasive ventilation (level 3),61323,794,2
+respiratorycharting,Adult Con Setting Set RR,,vent_setting,numeric value > 0 = invasive ventilation (level 3),64578,801,2
+respiratorycharting,RT Vent On/Off,,vent_onoff,Start / Continued = level 3; Off / Suspended = not invasively ventilated,60101,2741,12
+respiratorycharting,O2 Device,,o2_device,value -> level: eicu_o2_device.csv,482085,6254,6
+respiratorycharting,Oxygen Delivery Method,,o2_device,value -> level: eicu_o2_device.csv,46062,920,1
+lab,lactate,,lactate,source rank 1,205591,71794,197
+lab,creatinine,,creat,source rank 1,1277760,190455,206
+lab,BUN,,bun,source rank 1,1270484,190215,206
+lab,sodium,,na,source rank 1,1393205,190426,206
+lab,potassium,,k,source rank 1,1493261,190184,206
+lab,chloride,,cl,source rank 1,1283839,189513,206
+lab,bicarbonate,,hco3,source rank 1,1199866,180057,199
+lab,Total CO2,,hco3,source rank 1; only in hospitals without any bicarbonate row,185611,35404,91
+lab,HCO3,,hco3,source rank 2 (blood gas),390863,80812,200
+lab,glucose,,glucose,source rank 1,1319496,189702,206
+lab,bedside glucose,,glucose,source rank 3 (fingerstick),3175835,130639,182
+lab,Hgb,,hgb,source rank 1,1298708,189016,206
+lab,WBC x 1000,,wbc,source rank 1,1134952,189169,206
+lab,platelets x 1000,,plt,source rank 1,1149488,188498,206
+lab,PT - INR,,inr,source rank 1,402092,124046,204
+lab,total bilirubin,,bili,source rank 1,427307,135715,202
+lab,albumin,,alb,source rank 1,506025,143251,205
+lab,magnesium,,mg,source rank 1; x 1.215 when labmeasurenameinterface is meq/l,648642,136652,204
+lab,phosphate,,phos,source rank 1,425439,92543,201
+lab,AST (SGOT),,ast,source rank 1,437311,139707,205
+lab,ALT (SGPT),,alt,source rank 1,434605,139008,205
+lab,pH,,ph,source rank 2 (blood gas),413071,84164,203
+lab,paO2,,pao2,source rank 2 (blood gas),420762,85769,203
+lab,paCO2,,paco2,source rank 2 (blood gas),416467,84997,203
+lab,Base Excess,,be,source rank 2 (blood gas); only in hospitals without any Base Deficit row,328813,69071,194
+lab,Base Deficit,,(not extracted),its presence in a hospital disables be for that hospital,66496,18090,69
+lab,ionized calcium,,ica,source rank 1; unit decided per hospital,149138,38790,144
+lab,FiO2,,fio2,supplement to respiratorycharting,360107,86745,198

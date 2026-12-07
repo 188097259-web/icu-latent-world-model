@@ -1,0 +1,36 @@
+[project]
+name = "icu-world-model"
+version = "0.1.0"
+description = "ICU 世界模型（研究 1）训练环境"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch",
+    "einops",
+    "torchmetrics",
+    "tensorboard",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "duckdb",
+    "polars",
+    "scipy",
+    "scikit-learn",
+    "lightgbm",
+    "xgboost",
+    "statsmodels",
+    "optuna",
+    "shap",
+    "lifelines",
+    "matplotlib",
+    "seaborn",
+    "tqdm",
+    "pyyaml",
+    "joblib",
+    "psutil",
+    "pytest",
+    "ipykernel",
+    "jupyterlab",
+]
+
+[tool.uv]
+package = false

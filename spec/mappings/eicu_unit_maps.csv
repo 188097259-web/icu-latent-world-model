@@ -1,0 +1,43 @@
+column,value,class,unit_stays,hospitals
+unittype,Med-Surg ICU,mixed,113222,177
+unittype,MICU,medical,17465,23
+unittype,CCU-CTICU,cardiac,15290,17
+unittype,Neuro ICU,neuro,14451,17
+unittype,Cardiac ICU,cardiac,12467,21
+unittype,SICU,surgical,12181,17
+unittype,CSICU,cardiac,9625,8
+unittype,CTICU,cardiac,6158,11
+unitadmitsource,Emergency Department,emergency,89594,206
+unitadmitsource,Floor,ward_or_other_unit,24368,202
+unitadmitsource,Operating Room,operating_room,24305,197
+unitadmitsource,ICU to SDU,ward_or_other_unit,13827,114
+unitadmitsource,Direct Admit,direct,12672,188
+unitadmitsource,Recovery Room,operating_room,7844,133
+unitadmitsource,Acute Care/Floor,ward_or_other_unit,5604,70
+unitadmitsource,Step-Down Unit (SDU),ward_or_other_unit,5450,149
+unitadmitsource,ICU,ward_or_other_unit,5439,50
+unitadmitsource,Other Hospital,direct,4323,142
+unitadmitsource,Other ICU,ward_or_other_unit,4264,99
+unitadmitsource,PACU,operating_room,1714,50
+unitadmitsource,,,1090,148
+unitadmitsource,Chest Pain Center,emergency,336,20
+unitadmitsource,Observation,emergency,19,15
+unitadmitsource,Other,,10,8
+unitdischargelocation,Floor,ward_or_other_unit,93121,206
+unitdischargelocation,Step-Down Unit (SDU),stepdown,26945,155
+unitdischargelocation,Acute Care/Floor,ward_or_other_unit,20279,74
+unitdischargelocation,Home,left_hospital,18880,195
+unitdischargelocation,Telemetry,ward_or_other_unit,10995,111
+unitdischargelocation,Death,death,10907,194
+unitdischargelocation,Other ICU,other_icu,6208,143
+unitdischargelocation,Other Hospital,left_hospital,4164,198
+unitdischargelocation,Other External,left_hospital,2789,164
+unitdischargelocation,Skilled Nursing Facility,left_hospital,2025,158
+unitdischargelocation,Other,,1548,163
+unitdischargelocation,ICU,other_icu,1274,47
+unitdischargelocation,Rehabilitation,left_hospital,769,107
+unitdischargelocation,,,334,109
+unitdischargelocation,Nursing Home,left_hospital,301,85
+unitdischargelocation,Other Internal,,301,58
+unitdischargelocation,Operating Room,,13,9
+unitdischargelocation,Other ICU (CABG),other_icu,<10,<10

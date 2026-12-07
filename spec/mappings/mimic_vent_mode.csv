@@ -1,0 +1,58 @@
+itemid,value,class,rows,stays
+223849,CPAP/PSV,invasive,203473,19583
+223849,CMV/ASSIST/AutoFlow,invasive,184695,19109
+229314,APV (cmv),invasive,173267,15488
+229314,SPONT,unmapped,167105,13289
+229314,ASV,invasive,32469,3580
+223849,CMV/ASSIST,invasive,19652,7311
+223849,MMV/PSV/AutoFlow,invasive,13344,2357
+223849,Standby,unmapped,11997,7575
+223849,PSV/SBT,invasive,11357,7213
+229314,P-CMV,invasive,8771,741
+223849,PRVC/AC,invasive,5342,408
+223849,PCV+Assist,invasive,4336,400
+223849,CPAP/PSV+ApnVol,invasive,3583,958
+229314,VS,invasive,3478,446
+229314,Ambient,invasive,2132,1590
+223849,SIMV/PSV/AutoFlow,invasive,2033,540
+223849,MMV/PSV,invasive,1981,1175
+229314,NIV,noninvasive,1968,681
+223849,CPAP,unmapped,1380,741
+229314,(S) CMV,invasive,1224,287
+223849,CMV/AutoFlow,invasive,1109,603
+223849,APRV,invasive,1077,133
+223849,CMV,invasive,1033,433
+223849,CPAP/PPS,invasive,998,883
+223849,VOL/AC,invasive,933,464
+229314,APRV,invasive,839,89
+223849,CPAP/PSV+ApnPres,invasive,815,617
+223849,APV (cmv),invasive,692,429
+223849,SPONT,unmapped,633,354
+223849,PCV+,invasive,476,164
+223849,PCV+/PSV,invasive,417,97
+223849,SIMV/PSV,invasive,413,208
+229314,NIV-ST,noninvasive,355,78
+223849,PRES/AC,invasive,329,30
+229314,APV (simv),invasive,221,137
+223849,MMV,invasive,211,163
+223849,Apnea Ventilation,invasive,135,121
+223849,APRV/Biphasic+ApnVol,invasive,106,12
+223849,MMV/AutoFlow,invasive,68,35
+229314,SIMV,invasive,65,22
+229314,P-SIMV,invasive,46,18
+223849,SIMV,invasive,40,25
+223849,SIMV/PRES,invasive,<10,<10
+223849,Ambient,invasive,38,36
+223849,APRV/Biphasic+ApnPress,invasive,<10,<10
+223849,PRVC/SIMV,invasive,27,15
+223849,P-CMV,invasive,20,10
+223849,SIMV/AutoFlow,invasive,16,15
+223849,SYNCHRON MASTER,invasive,<10,<10
+223849,CPAP/PSV+Apn TCPL,invasive,15,15
+223849,SIMV/VOL,invasive,<10,<10
+223849,DuoPaP,unmapped,<10,<10
+229314,DuoPaP,noninvasive,<10,<10
+223849,SYNCHRON SLAVE,invasive,<10,<10
+229314,nCPAP-PS,unmapped,<10,<10
+223849,(S) CMV,invasive,<10,<10
+223849,P-SIMV,unmapped,<10,<10

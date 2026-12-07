@@ -1,0 +1,20 @@
+value_trimmed,o2_support_level,note,rows,stays
+Endotracheal tube,3,,633302,35879
+Nasal cannula,1,,530952,63684
+None,0,,398249,57738
+Tracheostomy tube,1,tracheostomy: level 3 only with an invasive ventilator mode at the same time,127611,3672
+Aerosol-cool,1,,79148,20196
+Face tent,1,,70771,21818
+Trach mask,1,,66480,3487
+High flow nasal cannula,2,,48003,4056
+Bipap mask,2,,25845,5762
+High flow neb,1,,18878,3200
+Oxymizer,1,,17495,2262
+Non-rebreather,1,,14250,6047
+CPAP mask,2,,10787,2993
+T-piece,1,,10432,826
+Venti mask,1,,6719,2774
+Other,,,5376,2012
+Medium conc mask,1,,5330,2769
+Ultrasonic neb,1,,34,29
+Vapomist,1,,21,18

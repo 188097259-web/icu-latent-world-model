@@ -1,0 +1,184 @@
+table,position,column,dtype,kind,unit,range_lo,range_hi,mimic,eicu,comparability,rule_section,meaning
+static,1,stay_id,int64,key,,,,yes,yes,,2,ICU 住院编号。MIMIC 的 stay_id，eICU 的 patientunitstayid。不为空，唯一
+static,2,patient_id,string,key,,,,yes,yes,,2,患者编号（字符串）。MIMIC 的 subject_id，eICU 的 uniquepid。不为空，唯一
+static,3,db,string,meta,,,,yes,yes,,3,数据库：'mimic' 或 'eicu'。不为空
+static,4,hospital_id,int32,meta,,,,null,yes,,3.2,医院编号（patient.hospitalid）
+static,5,region,string,meta,,,,null,yes,,3.2,医院所在地区（hospital.region 原值；空串记空）
+static,6,teaching,int8,meta,,,,null,yes,,3.2,教学医院 1 / 否 0（hospital.teachingstatus）
+static,7,bed_size,string,meta,,,,null,yes,,3.2,床位规模（hospital.numbedscategory 原值；空串记空）
+static,8,stay_year_lo,int16,meta,,,,yes,yes,,3.1,这次住院真实年份的下界
+static,9,stay_year_hi,int16,meta,,,,yes,yes,,3.1,这次住院真实年份的上界（eICU 上下界相同）
+static,10,first_stay_certain,int8,meta,,,,yes,yes,,2,能证明取的是首次住院记 1，不能证明记 0。MIMIC 恒为 1。不为空
+static,11,first_hr_min,float32,meta,min,0,1440,yes,yes,,3.1,t0 到 t0 之后首条心率记录的分钟数。不为空（人群第 ⑦ 步保证）
+static,12,input_reliable,int8,meta,,,,yes,null,,3.1,用药和输液记录（inputevents）可用记 1，否则 0
+static,13,proc_reliable,int8,meta,,,,yes,null,,3.1,操作记录（procedureevents）可用记 1，否则 0
+static,14,input_last_h,float32,meta,h,,,yes,null,,3.1,该住院 inputevents 最晚的 endtime 距 t0 的小时数；没有记录记空
+static,15,split,string,meta,,,,yes,yes,,8,数据划分。MIMIC：'train' / 'val' / 'test'；eICU：'external'。不为空
+static,16,split_time,string,meta,,,,yes,null,,8,按年份的划分：'train' / 'test' / 'straddle'
+static,17,race,string,meta,,,,yes,yes,,3,种族原值（MIMIC admissions.race，eICU patient.ethnicity；空串记空）。只用于亚组
+static,18,service_at_admit,string,meta,,,,yes,null,,3.1,入 ICU 时所在科室（services 表中 transfertime ≤ t0 的最后一行）；没有记空
+static,19,admit_dx_raw,string,meta,,,,null,yes,,3.2,APACHE 入科诊断原值（patient.apacheadmissiondx；空串记空）
+static,20,age,int16,value,岁,18,90,yes,yes,A,3,入 ICU 时的年龄，封顶 90。不为空
+static,21,sex,string,category,,,,yes,yes,A,3,'M' / 'F'；其他取值记空
+static,22,weight_kg,float32,value,kg,30,300,yes,yes,A,3,入科体重；没有合格记录记空。MIMIC 取入科前 24 小时到入科后 24 小时内的记录（v0.7）
+static,23,weight_h,float32,meta,h,-24,24,yes,null,,3.1,体重这条记录距 t0 的小时数（−24 到 24 之间；负数表示记在入科之前，v0.7）
+static,24,height_cm,float32,value,cm,120,220,yes,yes,B,3,身高；没有合格记录记空。MIMIC 取入科前 24 小时到入科后 24 小时内的记录（v0.7）
+static,25,unit_type,string,category,,,,yes,yes,A,3,ICU 类型：'medical' / 'surgical' / 'cardiac' / 'neuro' / 'mixed'。不为空
+static,26,admit_source,string,category,,,,yes,yes,B,3,入 ICU 前在哪：'emergency' / 'operating_room' / 'ward_or_other_unit' / 'direct'；eICU 来源不明的记空
+static,27,surgical,int8,flag,,,,yes,yes,B,3,术后入科 1 / 否 0；admit_source 为空且没有其他依据时记空
+static,28,elective_surgery,int8,flag,,,,yes,yes,C,3,择期手术 1 / 否 0；eICU 术后入科但没有 APACHE 记录的记空
+static,29,pre_icu_hours,float32,value,h,0,,yes,yes,A,3,入 ICU 前已住院的小时数；ICU 早于入院的记 0。不为空
+static,30,admit_clock_hour,int8,value,,0,23,yes,yes,C,3,入科的钟点。MIMIC 是当地时间；eICU 不是当地时间
+static,31,diabetes,int8,flag,,,,yes,yes,B,3,糖尿病：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,32,hiv,int8,flag,,,,yes,yes,B,3,HIV/AIDS：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,33,copd,int8,flag,,,,yes,yes,B,3,慢阻肺：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,34,chronic_dialysis,int8,flag,,,,yes,yes,B,3,长期透析：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,35,chf,int8,flag,,,,yes,yes,C,3,心力衰竭：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,36,ckd,int8,flag,,,,yes,yes,C,3,慢性肾病：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,37,cirrhosis,int8,flag,,,,yes,yes,C,3,肝硬化：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,38,metastatic_cancer,int8,flag,,,,yes,yes,C,3,转移癌：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,39,lymphoma,int8,flag,,,,yes,yes,C,3,淋巴瘤：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,40,leukemia,int8,flag,,,,yes,yes,C,3,白血病：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,41,immunosupp,int8,flag,,,,yes,yes,C,3,免疫抑制：有 1 / 确认没有 0 / 没有可用来源记空。MIMIC 来自本次住院的出院编码（默认不作模型输入）；eICU 来自入科 24 小时内的既往史和 APACHE 标志
+static,42,diabetes_prior,int8,flag,,,,yes,null,B,3.1,糖尿病：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,43,hiv_prior,int8,flag,,,,yes,null,B,3.1,HIV/AIDS：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,44,copd_prior,int8,flag,,,,yes,null,B,3.1,慢阻肺：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,45,chronic_dialysis_prior,int8,flag,,,,yes,null,B,3.1,长期透析：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,46,chf_prior,int8,flag,,,,yes,null,C,3.1,心力衰竭：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,47,ckd_prior,int8,flag,,,,yes,null,C,3.1,慢性肾病：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,48,cirrhosis_prior,int8,flag,,,,yes,null,C,3.1,肝硬化：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,49,metastatic_cancer_prior,int8,flag,,,,yes,null,C,3.1,转移癌：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,50,lymphoma_prior,int8,flag,,,,yes,null,C,3.1,淋巴瘤：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,51,leukemia_prior,int8,flag,,,,yes,null,C,3.1,白血病：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+static,52,immunosupp_prior,int8,flag,,,,yes,null,C,3.1,免疫抑制：只看本次入 ICU 之前已出院的住院编码。有 1 / 没有 0 / 没有更早的住院记空
+state_hourly,1,stay_id,int64,key,,,,yes,yes,,1,ICU 住院编号。不为空
+state_hourly,2,hour,int16,key,,0,167,yes,yes,,1,小时编号 h，从 0 到 obs_hours − 1，连续不缺。不为空
+state_hourly,3,hr,float32,value,次/分,20,250,yes,yes,A,4.1,心率：该小时内合格读数的中位数；没有读数记空
+state_hourly,4,sbp,float32,value,mmHg,40,300,yes,yes,A,4.1,收缩压：该小时内合格读数的中位数；没有读数记空
+state_hourly,5,dbp,float32,value,mmHg,10,200,yes,yes,A,4.1,舒张压：该小时内合格读数的中位数；没有读数记空
+state_hourly,6,map,float32,value,mmHg,20,250,yes,yes,A,4.1,平均动脉压：该小时内合格读数的中位数；没有读数记空
+state_hourly,7,rr,float32,value,次/分,3,70,yes,yes,A,4.1,呼吸频率：该小时内合格读数的中位数；没有读数记空
+state_hourly,8,spo2,float32,value,%,50,100,yes,yes,A,4.1,脉搏氧饱和度：该小时内合格读数的中位数；没有读数记空
+state_hourly,9,temp,float32,value,℃,30,43,yes,yes,A,4.1,体温：该小时内合格读数的中位数；没有读数记空
+state_hourly,10,gcs_eye,int8,value,,1,4,yes,yes,B,4.2,GCS 睁眼分；该小时没有评分记空
+state_hourly,11,gcs_verbal,int8,value,,1,5,yes,yes,B,4.2,GCS 言语分（插管病人按原始记法，多为 1）；没有记空
+state_hourly,12,gcs_motor,int8,value,,1,6,yes,yes,B,4.2,GCS 运动分；没有记空
+state_hourly,13,gcs,int8,value,,3,15,yes,yes,B,4.2,GCS 总分：该小时内总分最低的那一次；没有完整评分记空
+state_hourly,14,rass,int8,value,,-5,4,yes,yes,B,4.2,RASS：该小时内最后一次；没有记空
+state_hourly,15,urine,float32,value,mL,0,,yes,yes,B,4.3,该小时记录的尿量之和。没有记录记空；有记录且合计为 0 记 0；有膀胱冲洗的小时记空
+state_hourly,16,urine_n,int16,value,,0,,yes,yes,B,4.3,该小时合格的尿量记录条数；没有记 0。不为空
+state_hourly,17,lactate,float32,value,mmol/L,0.1,30,yes,yes,A,4.4,乳酸：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,18,creat,float32,value,mg/dL,0.1,25,yes,yes,A,4.4,肌酐：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,19,bun,float32,value,mg/dL,1,300,yes,yes,A,4.4,尿素氮：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,20,na,float32,value,mmol/L,100,190,yes,yes,A,4.4,钠：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,21,k,float32,value,mmol/L,1.5,10,yes,yes,A,4.4,钾：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,22,cl,float32,value,mmol/L,60,150,yes,yes,A,4.4,氯：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,23,hco3,float32,value,mmol/L,2,60,yes,yes,A,4.4,碳酸氢根：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,24,glucose,float32,value,mg/dL,20,1500,yes,yes,A,4.4,血糖：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,25,hgb,float32,value,g/dL,2,25,yes,yes,A,4.4,血红蛋白：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,26,wbc,float32,value,K/µL,0.1,200,yes,yes,A,4.4,白细胞：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,27,plt,float32,value,K/µL,1,2000,yes,yes,A,4.4,血小板：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,28,inr,float32,value,,0.5,20,yes,yes,A,4.4,INR：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,29,bili,float32,value,mg/dL,0.1,70,yes,yes,A,4.4,总胆红素：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,30,alb,float32,value,g/dL,0.5,7,yes,yes,A,4.4,白蛋白：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,31,mg,float32,value,mg/dL,0.3,10,yes,yes,B,4.4,镁：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,32,phos,float32,value,mg/dL,0.3,20,yes,yes,A,4.4,磷：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,33,ast,float32,value,U/L,1,20000,yes,yes,A,4.4,AST：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,34,alt,float32,value,U/L,1,20000,yes,yes,A,4.4,ALT：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,35,ph,float32,value,,6.5,8.0,yes,yes,B,4.4,动脉血 pH：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,36,pao2,float32,value,mmHg,20,700,yes,yes,B,4.4,动脉血氧分压：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,37,paco2,float32,value,mmHg,5,200,yes,yes,B,4.4,动脉血二氧化碳分压：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,38,be,float32,value,mmol/L,-40,40,yes,yes,B,4.4,碱剩余：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,39,ica,float32,value,mmol/L,0.3,3,yes,yes,B,4.4,离子钙：该小时内抽血时间最晚的一个合格结果；没有记空
+state_hourly,40,bp_invasive,int8,flag,,,,yes,yes,A,4.1,该小时的 map 来自有创读数记 1，来自无创记 0；map 为空时记空
+state_hourly,41,gcs_verbal_untestable,int8,flag,,,,yes,yes,C,4.2,该小时有“言语项因插管不可评”的记录记 1；有 GCS 记录但没有这种记录记 0；没有 GCS 记录记空
+state_hourly,42,gcs_unable,int8,flag,,,,null,yes,C,4.2,该小时有“因用药无法评分”的记录记 1；有 GCS 记录但没有这种记录记 0；没有 GCS 记录记空
+state_hourly,43,bg_specimen_unknown,int8,flag,,,,yes,yes,B,4.4,ph、pao2、paco2、be 四项中有取值来自“没有标本类型记录”的结果记 1；四项有值且都确认是动脉记 0；四项全空记空。eICU 有值时恒为 1
+state_hourly,44,urine_irrig,int8,flag,,,,yes,null,C,4.3,该小时有膀胱冲洗记录记 1，否则 0
+action_hourly,1,stay_id,int64,key,,,,yes,yes,,1,ICU 住院编号。不为空
+action_hourly,2,hour,int16,key,,0,167,yes,yes,,1,小时编号，同 state_hourly。不为空
+action_hourly,3,norepi_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,去甲肾上腺素：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,4,norepi_rate,float32,value,µg/kg/min,0,5,yes,yes,C,5.1 / 6.2,去甲肾上腺素该小时的平均剂量。_on 为 0 时记 0；_on 为空时记空；_on 为 1 但剂量算不出或超过上限时记空
+action_hourly,5,epi_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,肾上腺素：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,6,epi_rate,float32,value,µg/kg/min,0,5,yes,yes,C,5.1 / 6.2,肾上腺素该小时的平均剂量。_on 为 0 时记 0；_on 为空时记空；_on 为 1 但剂量算不出或超过上限时记空
+action_hourly,7,phenyl_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,去氧肾上腺素：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,8,phenyl_rate,float32,value,µg/kg/min,0,20,yes,yes,C,5.1 / 6.2,去氧肾上腺素该小时的平均剂量。_on 为 0 时记 0；_on 为空时记空；_on 为 1 但剂量算不出或超过上限时记空
+action_hourly,9,dopa_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,多巴胺：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,10,dopa_rate,float32,value,µg/kg/min,0,50,yes,yes,C,5.1 / 6.2,多巴胺该小时的平均剂量。_on 为 0 时记 0；_on 为空时记空；_on 为 1 但剂量算不出或超过上限时记空
+action_hourly,11,vasopressin_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,血管加压素：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,12,vasopressin_rate,float32,value,U/min,0,0.2,yes,yes,C,5.1 / 6.2,血管加压素该小时的平均剂量。_on 为 0 时记 0；_on 为空时记空；_on 为 1 但剂量算不出或超过上限时记空
+action_hourly,13,dobutamine_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,多巴酚丁胺持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,14,milrinone_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,米力农持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,15,antihtn_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,降压或扩血管药持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,16,vent_on,int8,flag,,,,yes,yes,B,5.4 / 6.4,有创机械通气：在用 1 / 确认没有 0 / 不知道记空
+action_hourly,17,o2_support,int8,category,,0,3,yes,yes,C,5.4 / 6.4,呼吸支持级别：0 不吸氧 / 1 普通氧疗 / 2 高流量或无创 / 3 有创通气；最近 14 小时内没有记录记空
+action_hourly,18,fio2,float32,value,%,21,100,yes,yes,B,5.5 / 6.5,吸入氧浓度设定值：该小时中位数；没有记录记空（不向后延续）
+action_hourly,19,peep,float32,value,cmH2O,0,30,yes,yes,B,5.5 / 6.5,PEEP 设定值：该小时中位数；没有记录记空
+action_hourly,20,o2_flow,float32,value,L/min,0,80,yes,yes,B,5.5 / 6.5,吸氧流量：该小时中位数；没有记录记空
+action_hourly,21,rrt_on,int8,flag,,,,yes,yes,C,5.6 / 6.6,肾替代治疗：在做 1 / 确认没有 0 / 不知道记空
+action_hourly,22,fluid_ml,float32,value,mL,0,,yes,yes,C,5.2 / 6.7,该小时静脉晶体和胶体入量。MIMIC：可靠住院没有记录记 0，不可靠记空；eICU：该小时有这类记录才有值，否则记空
+action_hourly,23,fluid_known,int8,flag,,,,yes,yes,C,5.2 / 6.7,fluid_ml 有值记 1，为空记 0。不为空
+action_hourly,24,diuretic_on,int8,flag,,,,yes,yes,C,5.1 / 6.3,袢利尿剂（泵入或推注）：该小时给了 1 / 确认没有 0 / 不知道记空
+action_hourly,25,blood_on,int8,flag,,,,yes,yes,C,5.1 / 6.7,输红细胞、血浆、血小板或冷沉淀：该小时在输 1 / 确认没有 0 / 不知道记空
+action_hourly,26,sedative_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,镇静药持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,27,opioid_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,阿片类持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,28,nmb_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,肌松药持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,29,insulin_on,int8,flag,,,,yes,yes,B,5.1 / 6.2,胰岛素持续泵入：该小时在泵入记 1；有可靠来源且确认没有记 0；不知道记空
+action_hourly,30,steroid_on,int8,flag,,,,yes,yes,B,5.3 / 6.3,全身激素医嘱有效期内记 1；没有记 0。MIMIC 不为空；eICU 医院不上报激素医嘱时记空
+action_hourly,31,abx_start,int8,flag,,,,yes,yes,C,5.3 / 6.3,该小时新开始一种静脉抗感染药记 1；没有记 0；来源不可用记空
+action_hourly,32,k_repl_on,int8,flag,,,,yes,yes,C,5.1 / 6.3,静脉补钾：该小时在给 1 / 确认没有 0 / 不知道记空
+action_hourly,33,mg_repl_on,int8,flag,,,,yes,yes,C,5.1 / 6.3,静脉补镁：该小时在给 1 / 确认没有 0 / 不知道记空
+action_hourly,34,bicarb_on,int8,flag,,,,yes,yes,C,5.1 / 6.3,碳酸氢钠：该小时在给 1 / 确认没有 0 / 不知道记空
+action_hourly,35,care_limit,int8,category,,0,2,yes,yes,C,5.7 / 6.8,治疗限制：0 全力救治 / 1 限制部分治疗 / 2 仅舒适治疗；首条记录之前记空
+action_hourly,36,vt_set,float32,value,mL,100,2000,yes,yes,B,v0.7 补充规格 2,呼吸机设定潮气量：该小时中位数；没有记录记空（不向后延续）。v0.7 新增
+action_hourly,37,rr_set,float32,value,次/分,1,60,yes,yes,B,v0.7 补充规格 2,呼吸机设定呼吸频率：该小时中位数；没有记录记空（不向后延续）。v0.7 新增
+outcome,1,stay_id,int64,key,,,,yes,yes,,7,ICU 住院编号。不为空，唯一
+outcome,2,icu_death,int8,outcome,,,,yes,yes,,7,ICU 内死亡 1 / 否 0；eICU 出科状态为空时记空
+outcome,3,hosp_death,int8,outcome,,,,yes,yes,,7,住院死亡 1 / 否 0；eICU 出院状态为空时记空
+outcome,4,icu_los_h,float32,outcome,h,0,,yes,yes,,7,ICU 停留小时数。不为空
+outcome,5,death_hour,float32,outcome,h,0,,yes,yes,,7,ICU 内死亡距 t0 的小时数；icu_death 不为 1 时记空
+outcome,6,hosp_death_hour,float32,outcome,h,0,,yes,yes,,7,住院死亡距 t0 的小时数；hosp_death 不为 1 时记空；eICU 出院时间早于出科时间的记空
+outcome,7,obs_end_h,float32,outcome,h,0,168,yes,yes,,1,"窗口终点距 t0 的小时数 = min(出 ICU, ICU 内死亡, 168)。不为空"
+outcome,8,obs_hours,int16,outcome,,1,168,yes,yes,,1,每小时表里这次住院的行数 = obs_end_h 向上取整。不为空
+outcome,9,end_reason,string,outcome,,,,yes,yes,,7,序列怎么结束：'truncated_168h' / 'death' / 'transfer_icu'（仅 eICU）/ 'discharge'。不为空
+outcome,10,icu_disch_to,string,outcome,,,,yes,yes,,7,出 ICU 后去哪：'death' / 'ward_or_other_unit' / 'stepdown' / 'other_icu'（仅 eICU）/ 'left_hospital'；去向不明记空
+outcome,11,icu_readmit_gap_h,float32,outcome,h,,,yes,yes,,7,同一次住院内距下一次入 ICU 的小时数；没有下一次记空
+outcome,12,death_conflict,int8,outcome,,,,null,yes,,7,ICU 内死亡但出院状态为存活记 1，否则 0
+outcome,13,vent_sparse_only,int8,outcome,,,,null,yes,,7,只有稀疏的有创通气证据（治疗记录或照护计划）、没有密集记录记 1，否则 0
+lab_events,1,stay_id,int64,key,,,,yes,yes,,4.5,ICU 住院编号。不为空
+lab_events,2,variable,string,key,,,,yes,yes,,4.5,变量名，23 个化验列名之一。不为空
+lab_events,3,source,string,meta,,,,yes,yes,,4.5,来源：MIMIC 写项目编号（如 '50912'），eICU 写化验名称；床旁血糖写 'chart:225664' 或 'nurse:Bedside Glucose'。不为空
+lab_events,4,draw_min,float32,value,min,,,yes,yes,,4.5,抽血时间距 t0 的分钟数（可为负，最早到 −10080）。不为空
+lab_events,5,avail_min,float32,value,min,,,yes,yes,,4.5,结果可得时间距 t0 的分钟数；缺失或早于抽血时间记空
+lab_events,6,value,float32,value,,,,yes,yes,,4.5,换算单位并通过范围过滤后的数值。不为空
+lab_events,7,arterial,int8,flag,,,,yes,yes,,4.5,血气仪结果的标本：动脉 1 / 非动脉 0 / 没有标本类型记录或不是血气仪结果记空。eICU 恒为空
+lab_hourly_avail,1,stay_id,int64,key,,,,yes,yes,,4.6,ICU 住院编号。不为空
+lab_hourly_avail,2,hour,int16,key,,0,167,yes,yes,,4.6,小时编号，同 state_hourly（每次住院每小时一行）。不为空
+lab_hourly_avail,3,lactate,float32,value,mmol/L,0.1,30,yes,yes,A,4.6,乳酸：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,4,creat,float32,value,mg/dL,0.1,25,yes,yes,A,4.6,肌酐：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,5,bun,float32,value,mg/dL,1,300,yes,yes,A,4.6,尿素氮：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,6,na,float32,value,mmol/L,100,190,yes,yes,A,4.6,钠：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,7,k,float32,value,mmol/L,1.5,10,yes,yes,A,4.6,钾：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,8,cl,float32,value,mmol/L,60,150,yes,yes,A,4.6,氯：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,9,hco3,float32,value,mmol/L,2,60,yes,yes,A,4.6,碳酸氢根：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,10,glucose,float32,value,mg/dL,20,1500,yes,yes,A,4.6,血糖：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,11,hgb,float32,value,g/dL,2,25,yes,yes,A,4.6,血红蛋白：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,12,wbc,float32,value,K/µL,0.1,200,yes,yes,A,4.6,白细胞：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,13,plt,float32,value,K/µL,1,2000,yes,yes,A,4.6,血小板：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,14,inr,float32,value,,0.5,20,yes,yes,A,4.6,INR：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,15,bili,float32,value,mg/dL,0.1,70,yes,yes,A,4.6,总胆红素：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,16,alb,float32,value,g/dL,0.5,7,yes,yes,A,4.6,白蛋白：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,17,mg,float32,value,mg/dL,0.3,10,yes,yes,B,4.6,镁：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,18,phos,float32,value,mg/dL,0.3,20,yes,yes,A,4.6,磷：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,19,ast,float32,value,U/L,1,20000,yes,yes,A,4.6,AST：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,20,alt,float32,value,U/L,1,20000,yes,yes,A,4.6,ALT：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,21,ph,float32,value,,6.5,8.0,yes,yes,B,4.6,动脉血 pH：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,22,pao2,float32,value,mmHg,20,700,yes,yes,B,4.6,动脉血氧分压：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,23,paco2,float32,value,mmHg,5,200,yes,yes,B,4.6,动脉血二氧化碳分压：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,24,be,float32,value,mmol/L,-40,40,yes,yes,B,4.6,碱剩余：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+lab_hourly_avail,25,ica,float32,value,mmol/L,0.3,3,yes,yes,B,4.6,离子钙：在该小时“变得可得”的结果里抽血时间最晚的一个；没有记空
+hospital_items,1,hospital_id,int32,key,,,,no file,yes,,6.1,医院编号。不为空
+hospital_items,2,item,string,key,,,,no file,yes,,6.1,项目名，见实现细则 6.1 的清单。不为空
+hospital_items,3,n_stays,int32,value,,,,no file,yes,,6.1,这家医院在最终人群里的住院数。不为空
+hospital_items,4,n_with_item,int32,value,,,,no file,yes,,6.1,其中出现过该项目的住院数。不为空
+hospital_items,5,reported,int8,flag,,,,no file,yes,,6.1,n_with_item ≥ 5 记 1，否则 0。不为空

@@ -1,0 +1,243 @@
+class,drugname_lower,rows,stays,hospitals
+antibiotic,vancomycin hcl 1000 mg iv solr,12311,6554,38
+antibiotic,vancomycin,11035,5217,43
+antibiotic,cefepime,7717,1518,22
+antibiotic,levaquin,7172,4765,35
+antibiotic,ceftriaxone,6023,2550,24
+antibiotic,zosyn,5967,3912,25
+antibiotic,vancocin,5914,3465,17
+antibiotic,piperacillin-tazobactam,5601,1326,17
+antibiotic,piperacillin sod-tazobactam so 3-0.375 g iv solr,4935,3237,32
+antibiotic,vancomycin hcl in dextrose 1 gm/200ml iv soln,4512,2912,11
+antibiotic,ancef,4113,2357,14
+antibiotic,vancomycin hcl 10 g iv solr,4022,2859,23
+antibiotic,vancomycin 1 gm in ns 250 ml ivpb,3972,2899,14
+antibiotic,cefazolin,3637,2175,29
+antibiotic,levofloxacin 750 mg in d5w 150ml,3480,2740,16
+antibiotic,cefazolin 2 gm in ns 100 ml ivpb (repackage),3454,2347,12
+antibiotic,levofloxacin in d5w 750 mg/150ml iv soln,3274,2319,17
+antibiotic,zosyn 3.375 gram in ns 100 ml ivpb,3166,2650,15
+antibiotic,vancomycin hcl 1 gm vial,3003,1496,6
+antibiotic,azithromycin,2936,1640,47
+antibiotic,vancomycin hcl,2934,1478,23
+antibiotic,flagyl,2684,2001,33
+antibiotic,meropenem,2596,363,11
+antibiotic,rocephin,2576,2007,14
+antibiotic,vancomycin 1 g/200 ml d5w,2425,1345,2
+antibiotic,vancomycin 1.25 gm in ns 250 ml ivpb (repackage),2380,1544,12
+antibiotic,cefazolin (ancef) in dextrose ivpb 2 g,2190,1288,5
+antibiotic,20 ml syringe : cefazolin 2 g in sterile water 20 ml syringe iv,2127,1156,3
+antibiotic,piperacillin/tazobactam,2081,1040,5
+antibiotic,vancomycin consult to pharmacy,2056,1836,7
+antibiotic,"vancomycin 1,000 mg iv solution : 1 each vial",2047,972,7
+antibiotic,vancomycin 1.25 gm in ns 500ml ivpb,2043,1617,14
+antibiotic,ceftriaxone 1 gram in ns 50 ml ivpb,2034,1735,15
+antibiotic,vancomycin 1.5 gm in ns 500ml ivpb,1991,1641,14
+antibiotic,piperacillin/tazobactam sod 3.375 gm  vial,1968,1289,6
+antibiotic,metronidazole 500 mg in 100ml rtu-pb,1932,1615,16
+antibiotic,piperacillin-tazobactam 3.375 g mini-bag plus,1870,1260,8
+antibiotic,vancomycin 1 g mini-bag plus (vial mate),1856,1133,6
+antibiotic,vancomycin 1.5 gm in ns 250 ml ivpb (repackage),1749,1285,12
+antibiotic,1 each vial : cefepime hcl 1 gm ij solr,1740,1118,12
+antibiotic,150 ml : levofloxacin in d5w 750 mg/150ml iv soln,1720,1141,6
+antibiotic,vancomycin 750 mg in ns 250 ml ivpb,1706,1351,14
+antibiotic,"vancomycin inj 1,000 mg vial.",1563,679,5
+antibiotic,azithromycin 500 mg iv solr,1526,1163,31
+antibiotic,meropenem 1 g iv solr,1514,1019,33
+antibiotic,levofloxacin 500mg in d5w 100ml rt,1506,1345,16
+antibiotic,cefazolin 1 g powder for inj,1476,789,5
+antibiotic,meropenem 500 mg iv solr,1464,943,27
+antibiotic,ceftriaxone sodium 1 g ij solr,1380,1055,28
+antibiotic,levofloxacin in d5w 500 mg/100ml iv soln,1361,1125,17
+antibiotic,vancomycin 1.25 g/250 ml ns,1327,785,1
+antibiotic,azithromycin 500 mg in ns 250 ml iv,1318,1099,15
+antibiotic,1 each vial : ceftriaxone sodium 1 g ij solr,1317,964,12
+antibiotic,cefazolin 2 g/100 ml ns,1302,665,2
+antibiotic,metronidazole,1289,951,32
+antibiotic,nafcillin,1282,43,10
+antibiotic,levofloxacin 750 mg po tabs,1265,1156,27
+antibiotic,metronidazole 500 mg/100 ml,1261,749,2
+antibiotic,levofloxacin,1249,965,37
+antibiotic,cefepime in d5w (maxipime) ivpb 1 g,1168,715,4
+antibiotic,clindamycin,1144,326,16
+antibiotic,cefepime hcl 2 g ij solr,1140,804,25
+antibiotic,vancomycin 1.5 g/500 ml ns,1137,666,1
+antibiotic,150 ml flex cont : levofloxacin in d5w 5 mg/ml iv soln,1130,818,6
+antibiotic,ceftriaxone in d5w (rocephin) ivpb 1 g,1119,826,5
+antibiotic,cefazolin 2gm syr,1095,938,3
+antibiotic,metronidazole 500 mg po tabs,1090,961,29
+antibiotic,ciprofloxacin in d5w 400 mg/200ml iv soln,1082,797,17
+antibiotic,zosyn 3.375 gram inj,1066,884,15
+antibiotic,vancomycin in d5w (vancocin) ivpb 1 g,1062,718,5
+antibiotic,merrem,1059,714,14
+antibiotic,100 ml  -  metronidazole in nacl 5-0.79 mg/ml-% iv soln,1044,728,12
+antibiotic,levofloxacin 500 mg po tabs,1014,888,30
+antibiotic,piperacillin-tazobactam 3.375 g ivpb,1005,797,4
+antibiotic,cefazolin 2 gm in ns 100 ml ivpb,934,841,12
+bicarbonate,sodium bicarbonate,3616,1741,19
+bicarbonate,sodium bicarbonate 8.4%,3498,1825,16
+bicarbonate,sodium bicarbonate 8.4% 50 ml inj,2247,1391,15
+bicarbonate,50 ml vial : sodium bicarbonate 8.4 % iv soln,2138,1300,26
+bicarbonate,sodium bicarbonate 8.4 % iv soln,2110,1035,12
+bicarbonate,sodium bicarbonate 8.4% (adult) syr,1763,1040,16
+bicarbonate,50 ml syringe : sodium bicarbonate 8.4 % iv soln,1447,861,17
+bicarbonate,sodium bicarbonate 8.4 % (1 meq/ml) iv syringe : 50 ml syringe,1282,711,11
+loop_diuretic,furosemide,35628,12275,66
+loop_diuretic,lasix,27389,10805,37
+loop_diuretic,4 ml  -  furosemide 10 mg/ml ij soln,9006,3748,12
+loop_diuretic,4 ml vial : furosemide 10 mg/ml ij soln,7315,2858,11
+loop_diuretic,furosemide 10 mg/1 ml 2ml sdv inj,6896,4191,15
+loop_diuretic,furosemide 40 mg po tabs,6734,4927,35
+loop_diuretic,furosemide 10 mg/1 ml 4ml sdv inj,6517,3774,16
+loop_diuretic,bumex,4263,1875,28
+loop_diuretic,furosemide 20 mg po tabs,3950,3194,35
+loop_diuretic,2 ml vial: furosemide 10 mg/ml ij soln,3848,1733,6
+loop_diuretic,furosemide (lasix) inj 40 mg,3511,1558,5
+loop_diuretic,4 ml : furosemide 10 mg/ml ij soln,3360,1496,4
+loop_diuretic,furosemide inj,3159,1095,9
+loop_diuretic,furosemide 10 mg/ml ij soln,3009,966,3
+loop_diuretic,4 ml vial: furosemide 10 mg/ml ij soln,2974,1367,6
+loop_diuretic,furosemide 20 mg/2ml inj soln,2558,1215,3
+loop_diuretic,furosemide 10 mg/ml inj soln,2372,619,1
+loop_diuretic,4 ml vial : furosemide 10 mg/ml inj soln,2124,824,5
+loop_diuretic,2 ml  -  furosemide 10 mg/ml ij soln,2030,1269,11
+loop_diuretic,furosemide 40 mg tab,1770,1482,17
+loop_diuretic,furosemide (lasix) injection 40 mg,1682,881,3
+loop_diuretic,bumetanide,1610,668,36
+loop_diuretic,furosemide (lasix) inj 20 mg,1535,881,5
+loop_diuretic,furosemide 20 mg tab,1448,1253,16
+loop_diuretic,furosemide 10mg/ml sso,1386,344,1
+loop_diuretic,bumetanide 0.25 mg/1ml 4ml sdv inj,1280,732,15
+loop_diuretic,furosemide (lasix) tablet 40 mg,1213,970,5
+loop_diuretic,2 ml : furosemide 10 mg/ml ij soln,1188,797,4
+loop_diuretic,furosemide 40 mg/4ml inj soln,1168,633,3
+loop_diuretic,furosemide (lasix) tab 40 mg,1085,785,5
+loop_diuretic,furosemide 80 mg po tabs,1079,765,26
+loop_diuretic,furosemide (lasix) 10 mg/ml injection 40 mg,1033,483,2
+loop_diuretic,furosemide (lasix) injection 20 mg,1009,644,3
+magnesium,magnesium sulfate 2 gm/50 ml ivpb,13059,7386,15
+magnesium,magnesium sulf 2 g/50 ml ns,10616,3332,2
+magnesium,magnesium sulfate 2 g in ns premix,8551,4150,12
+magnesium,magnesium sulfate,8244,3642,38
+magnesium,100 ml  -  magnesium sulfate in d5w 10-5 mg/ml-% iv soln,7367,6412,12
+magnesium,50 ml flex cont : magnesium sulfate 4% ij soln,5373,2695,12
+magnesium,magnesium sulfate 1 g in d5w 100ml **locked dose,4923,2134,5
+magnesium,100 ml flex cont : magnesium sulfate in d5w 10-5 mg/ml-% iv soln,4671,2581,11
+magnesium,50 ml flex cont: magnesium sulfate 40 mg/ml ij soln,4424,2256,6
+magnesium,magnesium sulfate 50 % (4 meq/ml) inj,3102,1279,2
+magnesium,magnesium sulfate ivpb,2950,1110,2
+magnesium,magnesium sulfate 50 % ij soln,2867,1362,6
+magnesium,magnesium sulfate 2 gram/50 ml iv piggy back 50 ml flex cont,2768,1245,4
+magnesium,magnesium sulfate in d5w 1 gram/100 ml iv piggy back : 100 ml,2678,2043,9
+magnesium,magnesium sulfate 2g/sodium chloride 0.9% 100ml stock bag,2541,1058,1
+magnesium,magnesium sulfate ivpb.,2337,944,2
+magnesium,10 ml  -  magnesium sulfate 50 % ij soln,2324,1021,4
+magnesium,magnesium sulfate 4 gram/100 ml iv piggy back : 100 ml flex cont,2244,1883,10
+magnesium,magnesium sulfate 4 meq/ml (50 %) inj soln,1873,863,3
+magnesium,magnesium sulf 2 gm/sw 50 ml bag,1751,1205,6
+magnesium,magnesium sulf 2 g in d5w 50ml premix,1566,954,3
+magnesium,magnesium sulfate 2 gram/50 ml iv piggy back : 50 ml flex cont,1537,1013,5
+magnesium,magnesium sulfate ivpb d5w 1 g 100 ml,1521,765,1
+magnesium,magnesium sulfate 2gm/50ml,1478,827,3
+magnesium,50 ml flex cont : magnesium sulfate 2 gram/50 ml (4 %) iv pgbk,1303,980,5
+magnesium,magnesium sulfate in d5w,1246,931,7
+magnesium,50 ml flex cont : magnesium sulfate 40 mg/ml ij soln,1172,827,8
+magnesium,magnesium sulfate 2g/50ml sso,1068,473,1
+magnesium,magnesium sulfate 50 % ij soln 2ml,1008,281,5
+potassium,potassium chloride,52147,15328,55
+potassium,potassium chloride crys er 20 meq po tbcr,29162,13820,29
+potassium,potassium chloride 20 meq po pack,20142,9293,27
+potassium,100 ml  -  potassium chloride 20 meq/100ml iv soln,16792,7376,12
+potassium,potassium chloride 20 meq tr tab,10285,6533,15
+potassium,klor-con,6224,3422,15
+potassium,potassium chloride 20 meq in,5733,3283,14
+potassium,potassium chloride er,5652,2265,2
+potassium,potassium chloride 40 meq/100 ml iv piggy back : 100 ml bag,5073,3015,10
+potassium,kcl 20 meq/50 ml,4785,1208,2
+potassium,potassium phosphate 3 mmol/ml15 ml inj,4037,1829,5
+potassium,50 ml  -  potassium chloride 20 meq/50ml iv soln,3788,1288,11
+potassium,potassium chloride 20 meq/100ml iv soln,3535,1560,7
+potassium,potassium chloride 10 meq/100ml iv soln,3513,2203,5
+potassium,potassium chloride 20 meq in 50 ml ivpb **locked dose,3432,1356,4
+potassium,k-dur,3334,1974,14
+potassium,potassium chloride  20 meq oral sr part/tab,3239,1539,3
+potassium,potassium chloride 20 meq ud liq,3193,2283,16
+potassium,potassium chloride 2 meq/ml iv soln,3172,1588,14
+potassium,potassium chloride sa,2987,1648,12
+potassium,potassium phosphate,2835,1359,17
+potassium,potassium chloride ivpb,2620,676,2
+potassium,kcl 10%,2577,1035,5
+potassium,potassium chloride  20 meq oral pack,2490,1559,3
+potassium,potassium chloride inj 2 meq/ml vial,2457,1079,6
+potassium,"potassium chloride er 10 meq tablet,extended release",2364,1526,5
+potassium,potassium chloride liquid 40 meq,2336,1006,5
+potassium,k-dur 20,2261,1966,6
+potassium,potassium chloride ivpb in sw,2219,620,2
+potassium,potassium chloride er tab 40 meq,2199,1245,5
+potassium,potassium chloride 40 meq/100 ml iv piggyback,2091,1511,3
+potassium,20 ml vial: potassium chloride 2 meq/ml iv soln,2056,945,6
+potassium,potassium chloride 10 meq/50ml iv soln,2055,809,3
+potassium,"potassium chloride er 20 meq tablet,extended release(part/cryst)",1988,1144,8
+potassium,potassium chloride 10 meq in 100 ml ivpb **locked dose,1923,1121,5
+potassium,15 ml cup : potassium chloride 10 % oral liqd,1830,1303,5
+potassium,"klor-con,k-tab",1760,1045,10
+potassium,potassium chloride er 10 meq po tab-cont-rel,1742,898,2
+potassium,potassium chloride 2 meq/ml iv solp,1690,915,4
+potassium,100 ml: potassium chloride 20 meq/100ml iv soln,1659,998,6
+potassium,1000 ml  -  kcl in dextrose-nacl 20-5-0.45 meq/l-%-% iv soln,1624,1277,11
+potassium,potassium chloride 10 meq i,1617,1290,16
+potassium,100 ml plas cont : potassium chloride 10 meq/100ml iv soln,1539,751,5
+potassium,potassium chloride er tab 20 meq,1518,1055,5
+potassium,potassium chloride 20 meq/100 ml iv piggy back : 100 ml bag,1509,932,11
+potassium,20 ml  -  potassium chloride 2 meq/ml iv soln,1481,1073,8
+potassium,potassium chloride 20meq/100ml sso,1470,441,1
+potassium,dext 5%-nacl 0.45%-kcl 20meq lvp,1464,1283,16
+potassium,potassium chloride in nacl 40 meq in 250 ml (premix),1435,853,6
+potassium,potassium chloride 20 meq/50ml iv soln,1397,728,4
+potassium,potassium chloride 40 meq inj,1369,940,12
+potassium,potassium chloride 20 meq/50 ml iv piggy back 50 ml bag,1357,702,5
+potassium,potassium chloride 2 meq/ml iv soln : 20 ml vial,1356,804,11
+potassium,potassium chloride 20 meq/15ml (10%) po liqd,1319,700,5
+potassium,50 ml : potassium chloride 20 meq/50ml iv soln,1311,528,5
+potassium,potassium chloride in nacl 20-0.9 meq/l-% iv soln,1272,1026,2
+potassium,kcl in dextrose-nacl 20-5-0.45 meq/l-%-% iv soln,1265,992,5
+potassium,potassium chloride tab,1254,599,1
+potassium,potassium chloride tab cr,1250,663,5
+potassium,potassium chloride 40 meq/100 ml iv piggy back 100 ml bag,1233,443,3
+potassium,potassium chloride 20 meq in 50 ml ivpb (central line),1211,725,1
+potassium,kcl 20 meq/100ml sterile water bag,1207,805,5
+potassium,potassium chloride liquid 20 meq,1206,796,5
+potassium,20 ml vial : potassium chloride 2 meq/ml iv soln,1195,743,11
+potassium,potassium chloride inj,1194,495,2
+potassium,1000 ml  -  potassium chloride in nacl 20-0.9 meq/l-% iv soln,1189,932,10
+potassium,potassium phosphate dibasic 3 mmole/ml iv : 15 ml vial,1161,675,10
+potassium,potassium chloride 40 meq/100ml iv soln,1104,541,1
+potassium,kcl 10 meq/100 ml,1008,646,2
+potassium,kcl 40 meq/100ml sterile water bag,1001,676,5
+potassium,10 ml  -  potassium chloride 2 meq/ml iv soln,1000,514,11
+steroid,prednisone,9165,4368,60
+steroid,methylprednisolone sodium succ 125 mg ij solr,5352,3175,29
+steroid,prednisone 20 mg po tabs,4796,2859,35
+steroid,solu-medrol,3884,2065,23
+steroid,dexamethasone,3821,1770,48
+steroid,methylprednisolone sodium succ 40 mg ij solr,3640,2117,29
+steroid,methylprednisolone sod succ,3545,1526,16
+steroid,prednisone 10 mg po tabs,3250,2081,35
+steroid,methylprednisolone 40 mg inj,3246,1963,15
+steroid,dexamethasone 4 mg/1ml injection,3144,2064,3
+steroid,decadron,3135,1671,28
+steroid,1 ml vial : dexamethasone sodium phosphate 4 mg/ml ij soln,3064,2307,18
+steroid,methylprednisolone,2676,1319,38
+steroid,methylprednisolone 125 mg inj,2462,1725,17
+steroid,solumedrol,2391,870,5
+steroid,methylprednisolone sod suc(pf),2330,925,9
+steroid,solu-medrol (pf),1892,837,5
+steroid,hydrocortisone na succinate pf 100 mg ij solr,1635,724,17
+steroid,prednisone 5 mg po tabs,1588,1074,34
+steroid,hydrocortisone  (pf) 100 mg inj,1559,898,13
+steroid,prednisone 20 mg tab,1541,1230,15
+steroid,hydrocortisone sod succinate,1438,668,13
+steroid,prednisone 20 mg tablet,1367,803,15
+steroid,dexamethasone 4 mg po tabs,1321,684,26
+steroid,hydrocortisone sod succinate 100 mg ij solr,1117,587,23
+steroid,prednisone 50 mg po tabs,1081,722,25

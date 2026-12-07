@@ -1,0 +1,49 @@
+class,drughiclseqno,named_rows,share_of_named_rows_matching,unnamed_rows,most_common_name
+antibiotic,4042,45576,1.0,22155,vancomycin hcl 1000 mg iv solr
+antibiotic,8738,20824,1.0,13020,piperacillin-tazobactam
+antibiotic,12383,17394,1.0,14308,levaquin
+antibiotic,3996,12705,1.0,10876,ceftriaxone
+antibiotic,10132,11206,1.0,11261,cefepime
+antibiotic,10093,11187,0.999,7109,vancomycin 1 gm in ns 250 ml ivpb
+antibiotic,3976,11147,1.0,13153,cefazolin
+antibiotic,8466,9380,1.0,4503,vancomycin hcl in dextrose 1 gm/200ml iv soln
+antibiotic,11254,6445,1.0,5198,meropenem
+antibiotic,8259,6257,1.0,6981,metronidazole 500 mg in 100ml rtu-pb
+antibiotic,32900,5866,1.0,9384,zosyn
+antibiotic,6334,5504,1.0,7881,azithromycin
+antibiotic,12384,4965,1.0,4948,levaquin
+antibiotic,26808,2941,1.0,476,cefazolin 2 gm in ns 100 ml ivpb (repackage)
+antibiotic,4157,2570,1.0,2443,metronidazole 500 mg po tabs
+antibiotic,25040,2414,1.0,5298,ancef
+antibiotic,35282,2017,1.0,135,20 ml syringe : cefazolin 2 g in sterile water 20 ml syringe iv
+antibiotic,37442,1982,1.0,1953,vancomycin 1 g mini-bag plus (vial mate)
+antibiotic,3957,1282,1.0,558,nafcillin
+antibiotic,33094,1049,1.0,5986,ceftriaxone
+antibiotic,6071,1045,1.0,2892,ciprofloxacin in d5w 400 mg/200ml iv soln
+antibiotic,4045,829,1.0,2543,clindamycin
+antibiotic,4704,255,1.0,3506,clindamycin
+antibiotic,26809,148,1.0,2065,cefazolin
+antibiotic,4044,56,1.0,745,clindamycin
+antibiotic,37021,16,1.0,1025,cefepime
+bicarbonate,523,17137,1.0,20906,sodium bicarbonate
+loop_diuretic,3660,142664,1.0,19412,furosemide
+loop_diuretic,3664,6909,1.0,6449,bumex
+magnesium,610,69929,1.0,23537,magnesium sulfate 2 gm/50 ml ivpb
+magnesium,6306,24278,1.0,7000,100 ml  -  magnesium sulfate in d5w 10-5 mg/ml-% iv soln
+magnesium,11249,6409,1.0,304,magnesium sulfate 2 g in ns premix
+potassium,549,234341,0.988,43700,potassium chloride
+potassium,14778,4140,1.0,10114,1000 ml  -  kcl in dextrose-nacl 20-5-0.45 meq/l-%-% iv soln
+potassium,14772,2711,1.0,7672,potassium chloride in nacl 40 meq in 250 ml (premix)
+potassium,17791,1650,1.0,744,potassium phosphate
+potassium,25281,1049,1.0,1766,1000 ml  -  potassium chloride in nacl 20-0.9 meq/l-% iv soln
+potassium,7844,11,1.0,765,potassium chloride
+steroid,2879,23896,0.908,8978,prednisone
+steroid,2876,19925,1.0,7546,solu-medrol
+steroid,2888,10318,1.0,7568,dexamethasone 4 mg/1ml injection
+steroid,36808,9665,1.0,4255,methylprednisolone sodium succ 125 mg ij solr
+steroid,2866,4000,1.0,5663,hydrocortisone  (pf) 100 mg inj
+steroid,2889,3281,1.0,3160,dexamethasone
+steroid,36875,1379,1.0,3817,hydrocortisone na succinate pf 100 mg ij solr
+steroid,34381,130,1.0,700,dexamethasone
+steroid,38176,25,1.0,<10,decadron
+steroid,2875,19,1.0,110,methylprednisolone

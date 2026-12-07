@@ -1,0 +1,2256 @@
+source,value_lower_trimmed,o2_support_level,rows,stays,hospitals
+nursecharting|O2 Admin Device,ventilator,3,461032,8817,102
+nursecharting|O2 Admin Device,nasal cannula,1,406764,22702,117
+respiratorycharting|O2 Device,none (room air),0,149044,5337,6
+respiratorycharting|O2 Device,nasal cannula,1,131101,4964,6
+nursecharting|O2 Admin Device,ra,0,124916,13377,58
+respiratorycharting|O2 Device,ventilator,3,121859,1995,6
+nursecharting|O2 Admin Device,bipap/cpap,2,46423,4604,83
+nursecharting|O2 Admin Device,room air,0,36983,3495,47
+nursecharting|O2 Admin Device,trach collar,1,34994,680,43
+respiratorycharting|O2 Device,high flow nasal cannula,2,33364,1172,6
+nursecharting|O2 Admin Device,nc,1,28301,2860,61
+nursecharting|O2 Admin Device,vent,3,21055,923,48
+nursecharting|O2 Admin Device,venturi mask,1,20906,2761,56
+respiratorycharting|Oxygen Delivery Method,nasal cannula,1,17072,640,1
+respiratorycharting|O2 Device,bi-pap,2,15756,997,6
+respiratorycharting|Oxygen Delivery Method,room air,0,14561,672,1
+nursecharting|O2 Admin Device,non-rebreather,1,10525,2194,62
+respiratorycharting|O2 Device,trach mask/collar,1,9559,138,4
+nursecharting|O2 Admin Device,cool aerosol mask,1,9436,1191,48
+respiratorycharting|Oxygen Delivery Method,mechanical ventilator,3,8779,223,1
+nursecharting|O2 Admin Device,bipap,2,6555,708,54
+nursecharting|O2 Admin Device,other,,6553,754,37
+nursecharting|O2 Admin Device,oxymizer,1,5915,261,10
+respiratorycharting|O2 Device,heated high flow nasal cannula,2,5076,255,6
+nursecharting|O2 Admin Device,hfnc,2,4786,802,23
+respiratorycharting|O2 Device,cpap,2,4420,454,6
+nursecharting|O2 Admin Device,cpap,2,4234,568,37
+nursecharting|O2 Admin Device,oximizer,1,3754,158,6
+nursecharting|O2 Admin Device,high flow,2,3713,176,17
+nursecharting|O2 Admin Device,r/a,0,3632,349,18
+respiratorycharting|O2 Device,non-rebreather mask,1,3122,839,6
+nursecharting|O2 Admin Device,oxymask,1,2968,193,8
+respiratorycharting|Oxygen Delivery Method,bipap,2,2780,160,1
+respiratorycharting|O2 Device,face mask,1,2227,277,6
+nursecharting|O2 Admin Device,niv,2,1873,150,2
+respiratorycharting|O2 Device,other (comment),,1854,290,6
+nursecharting|O2 Admin Device,face tent,1,1705,166,23
+nursecharting|O2 Admin Device,vented,3,1672,41,1
+nursecharting|O2 Admin Device,nch,,1406,96,1
+nursecharting|O2 Admin Device,tc,1,1327,43,9
+nursecharting|O2 Admin Device,hi flow,2,1320,82,8
+nursecharting|O2 Admin Device,hiflow,2,1301,81,7
+respiratorycharting|Oxygen Delivery Method,high flow nasal cannula,2,1105,59,1
+nursecharting|O2 Admin Device,hhfnc,2,1068,67,1
+respiratorycharting|O2 Device,aerosol mask,1,1064,168,6
+nursecharting|O2 Admin Device,vm,1,1025,144,22
+nursecharting|O2 Admin Device,misty ox,1,945,77,3
+nursecharting|O2 Admin Device,nasal canula,1,914,62,8
+respiratorycharting|O2 Device,simple mask,1,891,180,6
+nursecharting|O2 Admin Device,nchh,,864,49,1
+respiratorycharting|O2 Device,high flow mask,1,843,233,6
+respiratorycharting|O2 Device,ett,3,705,157,6
+nursecharting|O2 Admin Device,hi-flow,2,653,45,5
+nursecharting|O2 Admin Device,roomair,0,571,60,12
+nursecharting|O2 Admin Device,simple mask,1,556,197,29
+nursecharting|O2 Admin Device,cam,1,521,44,6
+nursecharting|O2 Admin Device,t-piece,1,519,107,17
+nursecharting|O2 Admin Device,2l,1,480,107,19
+nursecharting|O2 Admin Device,high flow nc,2,474,37,12
+nursecharting|O2 Admin Device,ventilator/cpap,2,469,41,13
+respiratorycharting|Oxygen Delivery Method,cpap,2,435,65,1
+respiratorycharting|O2 Device,venturi mask,1,431,101,6
+nursecharting|O2 Admin Device,vapotherm,2,421,25,8
+nursecharting|O2 Admin Device,oximask,1,408,39,5
+nursecharting|O2 Admin Device,tm,1,408,24,1
+nursecharting|O2 Admin Device,oxy mask,1,382,51,7
+nursecharting|O2 Admin Device,face mask,1,379,64,10
+respiratorycharting|Oxygen Delivery Method,trach collar,1,376,10,1
+nursecharting|O2 Admin Device,rm air,0,353,70,8
+nursecharting|O2 Admin Device,highflow,2,349,34,5
+nursecharting|O2 Admin Device,n/c,1,339,48,13
+respiratorycharting|Oxygen Delivery Method,venturi mask,1,339,39,1
+nursecharting|O2 Admin Device,tp,,328,18,2
+nursecharting|O2 Admin Device,trach tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,hf,,307,40,8
+nursecharting|O2 Admin Device,trach mask,1,299,22,3
+nursecharting|O2 Admin Device,mask,1,290,50,12
+nursecharting|O2 Admin Device,nrb,1,283,100,25
+respiratorycharting|O2 Device,ambubag,,282,133,5
+nursecharting|O2 Admin Device,oxymiser,,280,17,1
+nursecharting|O2 Admin Device,hi-flo,,279,18,5
+nursecharting|O2 Admin Device,r/air,,270,19,1
+respiratorycharting|O2 Device,t-piece,1,269,15,4
+nursecharting|O2 Admin Device,oximyzer,,268,24,4
+nursecharting|O2 Admin Device,high-flow,,266,13,3
+nursecharting|O2 Admin Device,bipap 12/5,2,263,32,6
+nursecharting|O2 Admin Device,hiflo,,259,18,5
+nursecharting|O2 Admin Device,100,,246,30,15
+nursecharting|O2 Admin Device,trache collar,,214,13,6
+nursecharting|O2 Admin Device,hi flow nasal cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,optiflow,2,206,48,10
+nursecharting|O2 Admin Device,"vent:ac22,300,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,3l,1,200,40,14
+nursecharting|O2 Admin Device,blender,,195,13,2
+nursecharting|O2 Admin Device,98,,193,38,11
+nursecharting|O2 Admin Device,nasal cannula (l/min),1,190,18,1
+nursecharting|O2 Admin Device,venti mask,1,186,33,11
+nursecharting|O2 Admin Device,bipap 15/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flo,,179,17,5
+nursecharting|O2 Admin Device,t piece,,179,49,8
+respiratorycharting|O2 Device,face tent,1,170,30,4
+nursecharting|O2 Admin Device,trach to vent,3,169,101,10
+nursecharting|O2 Admin Device,mv,,162,23,1
+nursecharting|O2 Admin Device,bipap 10/5,2,162,33,12
+respiratorycharting|Oxygen Delivery Method,non-rebreather,1,162,47,1
+nursecharting|O2 Admin Device,mask vent,1,159,16,1
+respiratorycharting|Oxygen Delivery Method,7,,155,88,1
+nursecharting|O2 Admin Device,2lnc,,154,20,5
+nursecharting|O2 Admin Device,hhf,,153,20,2
+nursecharting|O2 Admin Device,2l nc,,150,18,6
+nursecharting|O2 Admin Device,.ra,,145,19,1
+nursecharting|O2 Admin Device,ventilator/ac-20,1,<10,<10,<10
+nursecharting|O2 Admin Device,v,,142,13,1
+nursecharting|O2 Admin Device,ventilator/trach,3,141,93,11
+nursecharting|O2 Admin Device,facemask,1,139,11,5
+nursecharting|O2 Admin Device,bipap 15/5,2,135,19,6
+nursecharting|O2 Admin Device,tpiece,1,132,49,12
+nursecharting|O2 Admin Device,other-oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac/vc 18/400/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,vent simv,,<10,<10,<10
+nursecharting|O2 Admin Device,nrm,,119,18,6
+nursecharting|O2 Admin Device,94,,118,20,9
+nursecharting|O2 Admin Device,other/oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,nimv,,114,12,1
+nursecharting|O2 Admin Device,high flow nasal cannula,2,114,11,6
+nursecharting|O2 Admin Device,97,,112,29,13
+nursecharting|O2 Admin Device,ventilator-ac,1,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask/nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,trach/vent,3,103,64,14
+nursecharting|O2 Admin Device,optiflo,,<10,<10,<10
+nursecharting|O2 Admin Device,4l,1,102,24,9
+nursecharting|O2 Admin Device,ac 18/320/35/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,none,0,102,72,12
+nursecharting|O2 Admin Device,ventilator/ac-30,1,<10,<10,<10
+nursecharting|O2 Admin Device,nchf,,102,12,1
+nursecharting|O2 Admin Device,cool aerosol trach mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,vent/cpap,2,100,12,6
+nursecharting|O2 Admin Device,partial non-rebreather,1,99,10,6
+respiratorycharting|Oxygen Delivery Method,3,,99,41,1
+nursecharting|O2 Admin Device,hf nasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac,1,<10,<10,<10
+nursecharting|O2 Admin Device,high-flow nc,,<10,<10,<10
+nursecharting|O2 Admin Device,humidified air,,<10,<10,<10
+nursecharting|O2 Admin Device,oximiser,,<10,<10,<10
+nursecharting|O2 Admin Device,fm,,86,16,5
+nursecharting|O2 Admin Device,"vent:ac16,450,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,2l nc 02,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 250 40+5,,<10,<10,<10
+nursecharting|O2 Admin Device,venti,1,83,21,8
+nursecharting|O2 Admin Device,trach,,83,17,8
+nursecharting|O2 Admin Device,nrbm,,83,34,7
+nursecharting|O2 Admin Device,avaps,,82,18,3
+nursecharting|O2 Admin Device,ett oral,,81,39,1
+nursecharting|O2 Admin Device,trach/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,hf 20l,,<10,<10,<10
+nursecharting|O2 Admin Device,trach to ventilator,1,79,52,7
+nursecharting|O2 Admin Device,bipap/cpap 12/5,2,79,13,4
+nursecharting|O2 Admin Device,95,,77,30,11
+nursecharting|O2 Admin Device,high flow vaporthrem,,<10,<10,<10
+nursecharting|O2 Admin Device,oxy-mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow nc,2,73,12,8
+nursecharting|O2 Admin Device,ac 16/400/50%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,oximeizer,,<10,<10,<10
+nursecharting|O2 Admin Device,room  air,,73,18,11
+nursecharting|O2 Admin Device,"ventilator, a/c",1,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/ optimizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,21%,,71,19,4
+nursecharting|O2 Admin Device,blender mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 450, 35%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,r.a.,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 14/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar/hiflow,2,<10,<10,<10
+nursecharting|O2 Admin Device,ambu bag,,68,25,4
+nursecharting|O2 Admin Device,nchhf,,<10,<10,<10
+nursecharting|O2 Admin Device,oxyimizer,,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/vapotherm,2,<10,<10,<10
+nursecharting|O2 Admin Device,/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 30l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16/tv350/+5peep/,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal canuula,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow n/c,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap15/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,96,,64,27,7
+nursecharting|O2 Admin Device,bipap 14/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent: ac 28, 500, +10",,<10,<10,<10
+nursecharting|O2 Admin Device,40l hi flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator ac 22, tv450, peep 5, 40% oxygen",1,<10,<10,<10
+nursecharting|O2 Admin Device,t- piece,,<10,<10,<10
+nursecharting|O2 Admin Device,ett,3,59,28,2
+nursecharting|O2 Admin Device,hf 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,misti ox,,<10,<10,<10
+nursecharting|O2 Admin Device,99,,59,23,11
+nursecharting|O2 Admin Device,other/ room air,,<10,<10,<10
+nursecharting|O2 Admin Device,other/oximyzer,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flo nc,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/high flow,1,<10,<10,<10
+nursecharting|O2 Admin Device,40,,55,25,14
+nursecharting|O2 Admin Device,aero,,<10,<10,<10
+nursecharting|O2 Admin Device,"hi flow, 20l",2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula capnography,1,<10,<10,<10
+nursecharting|O2 Admin Device,"venturi mask, nc",1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-26,1,<10,<10,<10
+nursecharting|O2 Admin Device,vm +5l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,21,,53,42,13
+nursecharting|O2 Admin Device,oximizier,,<10,<10,<10
+nursecharting|O2 Admin Device,v-cpap,2,52,51,11
+nursecharting|O2 Admin Device,bipap 12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,simple face mask,1,50,12,6
+nursecharting|O2 Admin Device,oxymizier,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask+nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer pendant,1,<10,<10,<10
+nursecharting|O2 Admin Device,t-mist,,48,10,1
+nursecharting|O2 Admin Device,"vent:ac22,600,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,home cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac/vc34,430,+10",,<10,<10,<10
+nursecharting|O2 Admin Device,hf n/c,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cann,,<10,<10,<10
+nursecharting|O2 Admin Device,other/hi flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent +10, 400, 14",,<10,<10,<10
+nursecharting|O2 Admin Device,opti flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ecmo,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymiser 5liters/46%,,<10,<10,<10
+nursecharting|O2 Admin Device,highflow nc,2,<10,<10,<10
+nursecharting|O2 Admin Device,other high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,"nasal cannula, oxymizer",1,<10,<10,<10
+nursecharting|O2 Admin Device,"nasal cannula, hi flow",2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeiser,,<10,<10,<10
+nursecharting|O2 Admin Device,vrd vent,,<10,<10,<10
+nursecharting|O2 Admin Device,room,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/vm,1,<10,<10,<10
+nursecharting|O2 Admin Device,5l,1,43,12,8
+nursecharting|O2 Admin Device,2 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,hfc,,<10,<10,<10
+nursecharting|O2 Admin Device,trach colar,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 50% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator #8@23cm,1,<10,<10,<10
+nursecharting|O2 Admin Device,nasal,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-24,1,<10,<10,<10
+nursecharting|O2 Admin Device,hhf nasal,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,hfo2,,<10,<10,<10
+nursecharting|O2 Admin Device,vent/pressure support,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,,,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal  cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,simv,3,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask+5l nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,ambu,,39,23,7
+nursecharting|O2 Admin Device,ac16/350/50/5,,<10,<10,<10
+nursecharting|O2 Admin Device,nas,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac-16,450,50%+ 5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 14/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac/vent,,<10,<10,<10
+nursecharting|O2 Admin Device,partial rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 400-45-10,,<10,<10,<10
+nursecharting|O2 Admin Device,hflow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 400 35% + 5,,<10,<10,<10
+nursecharting|O2 Admin Device,4 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/12,2,<10,<10,<10
+nursecharting|O2 Admin Device,vm 50%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 400 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,trach vent,3,<10,<10,<10
+nursecharting|O2 Admin Device,other-high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 15/320/35/+8,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow nc,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,hhhf,,34,15,1
+nursecharting|O2 Admin Device,2,,34,17,12
+nursecharting|O2 Admin Device,hi-flow nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,40%,,34,13,10
+nursecharting|O2 Admin Device,bipap 20/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,none (room air),0,34,22,2
+nursecharting|O2 Admin Device,high flow 40%/30l,,<10,<10,<10
+nursecharting|O2 Admin Device,simv 8/tv 350/+5peep/+14ps,,<10,<10,<10
+nursecharting|O2 Admin Device,oxyimiser,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/400/40%/peep8,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-32,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,misty-ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,hfnc 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,rooam air,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac/20/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc w/ oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,hhnc,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac30,350,",,<10,<10,<10
+nursecharting|O2 Admin Device,vdr,,<10,<10,<10
+nursecharting|O2 Admin Device,other hi flo,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent +4, 310, 16",,<10,<10,<10
+nursecharting|O2 Admin Device,vnt,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,veni,,30,13,7
+nursecharting|O2 Admin Device,ventilator/ps,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxi mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bvm,,29,15,3
+nursecharting|O2 Admin Device,aerosal mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,hnc,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 450 50 5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap  12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ps/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,partial nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10/400/40%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bi-pap,2,<10,<10,<10
+nursecharting|O2 Admin Device,ps 5/5/40%,,<10,<10,<10
+nursecharting|O2 Admin Device,trach/ventilator,1,28,23,8
+nursecharting|O2 Admin Device,sfm 10l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-18,1,<10,<10,<10
+nursecharting|O2 Admin Device,rom air,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac-16,450,70%+ 5",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 400-50-10,,<10,<10,<10
+nursecharting|O2 Admin Device,sfm,,28,15,10
+nursecharting|O2 Admin Device,ventilator/c-pap,1,<10,<10,<10
+nursecharting|O2 Admin Device,hhfc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 12/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/ps,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar/cool aeros,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow/tm,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac,3,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (10/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,hifg flow,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,vpap,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac 16,370,+6",,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap, 20/7",2,<10,<10,<10
+nursecharting|O2 Admin Device,cont nebs,,<10,<10,<10
+nursecharting|O2 Admin Device,sm,,26,19,10
+nursecharting|O2 Admin Device,ac 10/400/40+5,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:simv10,420ps15,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 35l,,<10,<10,<10
+respiratorycharting|O2 Device,blow-by,1,26,15,3
+respiratorycharting|Oxygen Delivery Method,face tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow aerosol via tm,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac 500/8/50/32,1,<10,<10,<10
+nursecharting|O2 Admin Device,92,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent +8, 310, 15",,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 500 60 5,,<10,<10,<10
+nursecharting|O2 Admin Device,2 lpm nc,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 35l,,<10,<10,<10
+nursecharting|O2 Admin Device,vent/ac,,<10,<10,<10
+nursecharting|O2 Admin Device,a/c 14 480 50% + 10,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/optimizer,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac/30/380/+10,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap from home,2,<10,<10,<10
+nursecharting|O2 Admin Device,bennett 840,,<10,<10,<10
+nursecharting|O2 Admin Device,nc w/oximiser,1,<10,<10,<10
+nursecharting|O2 Admin Device,aerosol mask,1,24,14,6
+nursecharting|O2 Admin Device,a/c 14 480 60% + 10,,<10,<10,<10
+nursecharting|O2 Admin Device,vapor,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow cannula,1,24,19,4
+nursecharting|O2 Admin Device,hiflo/nasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flo nc,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,nrm & 5l,,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosol,1,<10,<10,<10
+nursecharting|O2 Admin Device,r.a,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac20/440/8,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-10,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier,,<10,<10,<10
+nursecharting|O2 Admin Device,nc & face tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,trach chollar,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 280, 100%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,vm 40%,,<10,<10,<10
+nursecharting|O2 Admin Device,other (room air),,<10,<10,<10
+nursecharting|O2 Admin Device,heliox,,<10,<10,<10
+nursecharting|O2 Admin Device,40%vm,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 40 l/min,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac30,350,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,other/highflow,,<10,<10,<10
+nursecharting|O2 Admin Device,hf nc,,22,19,9
+nursecharting|O2 Admin Device,hihg flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac22/400/50%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac18/450/35%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 400, 70%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"other, oxymixer",,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 450 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,50,,22,11,7
+nursecharting|O2 Admin Device,simv 8/350/ps14/40%/7,,<10,<10,<10
+respiratorycharting|O2 Device,oxyhood,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 400 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/c-pap mode,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator,cpap",2,<10,<10,<10
+nursecharting|O2 Admin Device,nim,,<10,<10,<10
+nursecharting|O2 Admin Device,higflow,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 20/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,tra,,<10,<10,<10
+nursecharting|O2 Admin Device,tmist,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 16/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 16,450,50%+ 5",,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 15l,2,<10,<10,<10
+nursecharting|O2 Admin Device,sfm 10l,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula (nc),1,20,16,4
+nursecharting|O2 Admin Device,nivm,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap  15/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula with capnography,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac/18,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymiser 6 liters/52%,,<10,<10,<10
+nursecharting|O2 Admin Device,nivv,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula-oxymiser,1,<10,<10,<10
+nursecharting|O2 Admin Device,5l nc + 50% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac12/400/40%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,simv 8,,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/355/40%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/,2,<10,<10,<10
+nursecharting|O2 Admin Device,avap,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,aerosol mask,1,20,11,1
+nursecharting|O2 Admin Device,ac 16/400/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,venti-mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap with vent,2,<10,<10,<10
+nursecharting|O2 Admin Device,.nc,,<10,<10,<10
+nursecharting|O2 Admin Device,nc & venti mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 50l,2,<10,<10,<10
+nursecharting|O2 Admin Device,nchh/nrbm,,<10,<10,<10
+nursecharting|O2 Admin Device,2 l n/c,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16-350-40%+ 5,,<10,<10,<10
+nursecharting|O2 Admin Device,bagging,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16/tv 300/pep+5/,,<10,<10,<10
+nursecharting|O2 Admin Device,volume support,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,highflow vapotherm,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow / 40 l,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/bi level,1,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap, 16/8",2,<10,<10,<10
+nursecharting|O2 Admin Device,3 l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flo,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 20l,2,<10,<10,<10
+nursecharting|O2 Admin Device,hfnc 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxyask,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,vapo 40 l/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/5/50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow/40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 15 350 100 5,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.:ac18,450,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow/nasal cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach / vent,3,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar w/ t piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-23,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap (home cpap),2,<10,<10,<10
+nursecharting|O2 Admin Device,1l,1,<10,<10,<10
+nursecharting|O2 Admin Device,c-pap,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula high flow,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap-12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac20,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 15/340/50% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm 25l  nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,3,,17,13,9
+nursecharting|O2 Admin Device,hf 50%/50l/50% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-14,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac-14, tv-350, peep-+4, fio2-40%",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/ 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap20/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/350/60%/8,,<10,<10,<10
+nursecharting|O2 Admin Device,hfhnc,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow n/c,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow/nasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask/n/c,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator simv,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc w/oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,simv8 350 40% ps14 + 7.5,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent 18, +5, 440",,<10,<10,<10
+nursecharting|O2 Admin Device,nonrebreather,1,<10,<10,<10
+nursecharting|O2 Admin Device,2l nc02,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/13/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac-22/tv-400/50%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,2 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,r a,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10/5 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,opti-flow,,<10,<10,<10
+nursecharting|O2 Admin Device,hflnc,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar with t piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 6 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator- cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeizer,,<10,<10,<10
+nursecharting|O2 Admin Device,4,,<10,<10,<10
+nursecharting|O2 Admin Device,bagged,,<10,<10,<10
+nursecharting|O2 Admin Device,nc/oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 18/5/100,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer pendant,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc/vm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/355/60%/8,,<10,<10,<10
+nursecharting|O2 Admin Device,high flo nc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 13/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/5l nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flo/nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap14/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 18/12,2,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap, 12/6",2,<10,<10,<10
+nursecharting|O2 Admin Device,hfnc 35l,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac24,360,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,"vent ac, 14, +5, 420",,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac20/peep 10,1,<10,<10,<10
+nursecharting|O2 Admin Device,romm air,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 12/5/40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/ ps 7/peep +5,2,<10,<10,<10
+nursecharting|O2 Admin Device,6l,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/350/80/10,,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosol t/c,1,<10,<10,<10
+nursecharting|O2 Admin Device,50% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,other hi-flo,,<10,<10,<10
+nursecharting|O2 Admin Device,humidified high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflonc,,15,13,8
+nursecharting|O2 Admin Device,other/ra,,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/350/80/8,,<10,<10,<10
+nursecharting|O2 Admin Device,ac-20,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 20/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,3 lpm nc,,<10,<10,<10
+nursecharting|O2 Admin Device,50 % 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/355/100%/8,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 02-80%,,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/400/100%+5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 480 80 14,,<10,<10,<10
+nursecharting|O2 Admin Device,19,,<10,<10,<10
+nursecharting|O2 Admin Device,5l nc 02,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,hf 35,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator- ac,1,<10,<10,<10
+nursecharting|O2 Admin Device,oscillator,,<10,<10,<10
+nursecharting|O2 Admin Device,pnrb,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 14/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymmizer,,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flow nc,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 25 400 100 10,,<10,<10,<10
+nursecharting|O2 Admin Device,face-mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,other vapotherm 95%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent ac 14, 420, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-25,1,<10,<10,<10
+nursecharting|O2 Admin Device,non-invasive vent,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 500 40 5,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-25/peep10,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc+nrm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20/450/ 100 /18,,<10,<10,<10
+nursecharting|O2 Admin Device,hhfm,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 410, 60%, 5",,<10,<10,<10
+nursecharting|O2 Admin Device,28%,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 40liters,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 12,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac12/450/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosol/trach,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-16,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac20 400 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask+ 5l nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,rooma air,,<10,<10,<10
+nursecharting|O2 Admin Device,nhf,,<10,<10,<10
+nursecharting|O2 Admin Device,other/face mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,50%,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow o2,,<10,<10,<10
+nursecharting|O2 Admin Device,psv,,<10,<10,<10
+nursecharting|O2 Admin Device,2l 02 nc,,<10,<10,<10
+nursecharting|O2 Admin Device,30,,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap, 15/5",2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow  30 l,2,<10,<10,<10
+nursecharting|O2 Admin Device,cafm,,<10,<10,<10
+nursecharting|O2 Admin Device,oxy,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 8/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 500, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 40 lpm,,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator +12, ac20 p16, 100%",1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-28,1,<10,<10,<10
+nursecharting|O2 Admin Device,mchh,,<10,<10,<10
+nursecharting|O2 Admin Device,none ( room air),,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 250 50+5,,<10,<10,<10
+nursecharting|O2 Admin Device,60% 20l,,<10,<10,<10
+nursecharting|O2 Admin Device,nc4l,,<10,<10,<10
+nursecharting|O2 Admin Device,oral  canula,1,<10,<10,<10
+nursecharting|O2 Admin Device,heated high flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10/8 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventimask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/16/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 400 5510,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap (home  cpap),2,<10,<10,<10
+nursecharting|O2 Admin Device,vap,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 10/5 ),2,12,12,4
+nursecharting|O2 Admin Device,ac12/320/40%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,spont,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-15,1,<10,<10,<10
+nursecharting|O2 Admin Device,ozymask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.:ac22,450,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac14,430,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac30,430,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 500 50% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap  20/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap @ home settings,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.:ac18,450,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac-16,450,50%+peep 5",,<10,<10,<10
+nursecharting|O2 Admin Device,venti mask- humidified,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:acvc26,490,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,8ltr oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 20,2,<10,<10,<10
+nursecharting|O2 Admin Device,misty-ox mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi=flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/350/70/12,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 16/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,simv 8/350/ps14/60%/7,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula (high flow),1,<10,<10,<10
+nursecharting|O2 Admin Device,2 ltr,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,10,,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm 35l,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow/30l/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymixer,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar/cool aerosol mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/vent,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15,2,<10,<10,<10
+nursecharting|O2 Admin Device,"other, vapotherm",2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/simv16/450/ps18+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac24/540/80%/+10,1,<10,<10,<10
+nursecharting|O2 Admin Device,25,,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/350/70/10,,<10,<10,<10
+nursecharting|O2 Admin Device,ambu-bag,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 15/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.:ac18,450,+10",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 300 80 +15,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent: ac10,400,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap18/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,ambubag,,<10,<10,<10
+nursecharting|O2 Admin Device,4lnc,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 16/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow n/c,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/12/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent:,,<10,<10,<10
+nursecharting|O2 Admin Device,4lnc 02,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap  15,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 16/10 rate 14,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/psv,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 15,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap ps15/peep10,2,<10,<10,<10
+nursecharting|O2 Admin Device,home ventilator,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator ps10, 5 peep, 30% oxygen",1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 410, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,ac16/450/50%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 10/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,optimizer,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap: 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxi-mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 15/5 r16,2,<10,<10,<10
+nursecharting|O2 Admin Device,highflow aerosol,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap via vent,2,<10,<10,<10
+nursecharting|O2 Admin Device,other: blender,,<10,<10,<10
+nursecharting|O2 Admin Device,bip,,<10,<10,<10
+nursecharting|O2 Admin Device,prb,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap-20/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer pend.,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac25,350,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 60%/30l,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/16,2,<10,<10,<10
+nursecharting|O2 Admin Device,other:  high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap12,2,<10,<10,<10
+nursecharting|O2 Admin Device,prbm,,<10,<10,<10
+nursecharting|O2 Admin Device,mistiox,,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flow +100%nrb,2,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm 15l  nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 60%/ 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 400 60 10,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap15/5/50,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/350/100/8,,<10,<10,<10
+nursecharting|O2 Admin Device,cont. nebs,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap14/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent/prvc,,<10,<10,<10
+nursecharting|O2 Admin Device,hf  30l,,<10,<10,<10
+nursecharting|O2 Admin Device,60,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 16/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar with tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12/tv 400/+5 pee,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cp15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent/simv,,<10,<10,<10
+nursecharting|O2 Admin Device,venti mask & nasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,other oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap16/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14/450,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16/400/40%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,misti-ox,,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap, 18/7",2,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator, cpap",2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40%   10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent, 14, +10, 400",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 13,2,<10,<10,<10
+nursecharting|O2 Admin Device,other/hfnc,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula+vm,1,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,9,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10/5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,other-vapotherm,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16/300/60/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,maskvent,1,<10,<10,<10
+nursecharting|O2 Admin Device,5l nc/50% venti,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 350, 35%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap home settings,2,<10,<10,<10
+nursecharting|O2 Admin Device,other/ sm,,<10,<10,<10
+nursecharting|O2 Admin Device,non rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/5/ 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 13/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal hf,,<10,<10,<10
+nursecharting|O2 Admin Device,mask99,1,<10,<10,<10
+nursecharting|O2 Admin Device,nsal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,12/500/50%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/9,2,<10,<10,<10
+nursecharting|O2 Admin Device,30%,,<10,<10,<10
+nursecharting|O2 Admin Device,vm/hfnc,2,<10,<10,<10
+nursecharting|O2 Admin Device,face tent/nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,mask/vent,1,<10,<10,<10
+nursecharting|O2 Admin Device,"trach collar, blender",1,<10,<10,<10
+nursecharting|O2 Admin Device,v-pap,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap-12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,other/cam,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal bipap,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/hiflow,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap15/5/,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(10/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap-14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,8 cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac32/pc30/65%/+9,,<10,<10,<10
+nursecharting|O2 Admin Device,trach stoma,,<10,<10,<10
+nursecharting|O2 Admin Device,h flow,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 5/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach to t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,hf @ 20l,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 80%,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 30%/30l,,<10,<10,<10
+nursecharting|O2 Admin Device,vent.ilator,,<10,<10,<10
+nursecharting|O2 Admin Device,9l hf,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer pendant n/c,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (14/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,"cpap +5, ps - 12",2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap20/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 280, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,hhhf nc,,<10,<10,<10
+nursecharting|O2 Admin Device,nc oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,40 % 35l,,<10,<10,<10
+nursecharting|O2 Admin Device,8l  oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow vapotherm,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxyzimer,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent,  cpap, +5, ps 10",2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeiser/4 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosol t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,4lo2nc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 15/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap15,2,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask/2lnc,1,<10,<10,<10
+nursecharting|O2 Admin Device,oximerzer,,<10,<10,<10
+nursecharting|O2 Admin Device,n/c + 40% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,other -oximask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:cpap, +5, ps 10",2,<10,<10,<10
+nursecharting|O2 Admin Device,bv,,<10,<10,<10
+nursecharting|O2 Admin Device,o2/air blender,,<10,<10,<10
+nursecharting|O2 Admin Device,6l oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,tpeice,,<10,<10,<10
+nursecharting|O2 Admin Device,ven...,,<10,<10,<10
+nursecharting|O2 Admin Device,hi nc,,<10,<10,<10
+nursecharting|O2 Admin Device,nc + oxymask,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow oxygen,,<10,<10,<10
+nursecharting|O2 Admin Device,02 2l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask 50%,1,<10,<10,<10
+nursecharting|O2 Admin Device,nrb mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac14,520,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16 500 70 5,,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask-,1,<10,<10,<10
+nursecharting|O2 Admin Device,home cpap machine,2,<10,<10,<10
+nursecharting|O2 Admin Device,hhnf,,<10,<10,<10
+nursecharting|O2 Admin Device,hf  20l,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10cm h2o,2,<10,<10,<10
+nursecharting|O2 Admin Device,other- t-peice,,<10,<10,<10
+nursecharting|O2 Admin Device,prm,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (10-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,other: misty ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,2lit,,<10,<10,<10
+nursecharting|O2 Admin Device,35,,<10,<10,<10
+nursecharting|O2 Admin Device,2nc,,<10,<10,<10
+nursecharting|O2 Admin Device,vapo 30/95%,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac14/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac22/300/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,hhf/nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,nrb/5lnc,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap (home),2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/bilevel,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flo 35l/,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (%),2,<10,<10,<10
+nursecharting|O2 Admin Device,nc + nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow casal,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow80% @40 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/cpap pressure support 14,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 8/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,4l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/400/40%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,0,,<10,<10,<10
+nursecharting|O2 Admin Device,na,,<10,<10,<10
+nursecharting|O2 Admin Device,2lnc 02,,<10,<10,<10
+nursecharting|O2 Admin Device,93,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,resuscitation bag,,<10,<10,<10
+nursecharting|O2 Admin Device,other-oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 500 50 5,,<10,<10,<10
+nursecharting|O2 Admin Device,heated hi-flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 16/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,other oxymizer 6 liters,1,<10,<10,<10
+nursecharting|O2 Admin Device,pressure support 14,,<10,<10,<10
+nursecharting|O2 Admin Device,10,,<10,<10,<10
+nursecharting|O2 Admin Device,.hiflow,2,<10,<10,<10
+nursecharting|O2 Admin Device,partial re-breather,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 18 340 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,20,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 480, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/20/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 20/12,2,<10,<10,<10
+nursecharting|O2 Admin Device,traceh collar,,<10,<10,<10
+nursecharting|O2 Admin Device,hhfc 100%,,<10,<10,<10
+nursecharting|O2 Admin Device,5l hf,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/cpap mode,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 40%/ 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask/5l nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymiser 5 liters/46%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/ 12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,40 % 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,oximixer,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 45%,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 55%/ 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,c/a,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/nc,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 45lpm,,<10,<10,<10
+nursecharting|O2 Admin Device,ambu to ett,,<10,<10,<10
+nursecharting|O2 Admin Device,partial mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipaptrach,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac16/450/100/5,,<10,<10,<10
+nursecharting|O2 Admin Device,highflow 02 nc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,pressure support,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/full face mask,2,<10,<10,<10
+nursecharting|O2 Admin Device,"simv 8, ps 14, peep7.5 , 40%",,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 50%/30l,,<10,<10,<10
+nursecharting|O2 Admin Device,home cpap 5,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap mask,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap  19/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,partial nonrebreather,1,<10,<10,<10
+nursecharting|O2 Admin Device,18,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 25 400 100 8,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 360, 30%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,trach/tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap-12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap /12,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator14/350/50%/+10,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc 5 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 400, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 15/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,partial nrm,,<10,<10,<10
+nursecharting|O2 Admin Device,"cpap 10/5, 40%",2,<10,<10,<10
+nursecharting|O2 Admin Device,vapor therm,,<10,<10,<10
+nursecharting|O2 Admin Device,r,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac18,450,+5,",,<10,<10,<10
+nursecharting|O2 Admin Device,60%,,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator simv 20+ps 15,fio2 45%, tv 500, peep 10",1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent cpap +5,+10",2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% 12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  25/20,2,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/5l,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 400, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,-paritial rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,ps 10/5/40%,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap8,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc/scoop,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow rate,,<10,<10,<10
+nursecharting|O2 Admin Device,4 lpm nc,,<10,<10,<10
+nursecharting|O2 Admin Device,pc vent,,<10,<10,<10
+nursecharting|O2 Admin Device,other hi flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent ac, +5, tv 400",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap5/5/40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow/tm,,<10,<10,<10
+nursecharting|O2 Admin Device,ps-auto,,<10,<10,<10
+nursecharting|O2 Admin Device,3l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap11,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac22/450/30%+5,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap (own from home),2,<10,<10,<10
+nursecharting|O2 Admin Device,h/f,,<10,<10,<10
+nursecharting|O2 Admin Device,other/misty ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,misty oxyimizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,see mechanical ventilation,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 8/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/8 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,hf 30l,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 6liters,,<10,<10,<10
+nursecharting|O2 Admin Device,hfn,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow nasal cann.,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac28/pc 20 80% +14,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 12/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach t piece,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10 peep,2,<10,<10,<10
+nursecharting|O2 Admin Device,bag,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap rate 18,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc/venti mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap / 5,2,<10,<10,<10
+nursecharting|O2 Admin Device,hfnc/nrb,2,<10,<10,<10
+nursecharting|O2 Admin Device,.mv,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/14/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,3l nc 02,,<10,<10,<10
+nursecharting|O2 Admin Device,ac20/450/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,aerosol,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent: cpap, ps+5, p+5",2,<10,<10,<10
+nursecharting|O2 Admin Device,other/high flow aerosol via tm,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10/300/40+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,50 %  40 l,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 45 lpm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16 350 60% +10,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14/300/100%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,vm/n/c,,<10,<10,<10
+nursecharting|O2 Admin Device,a,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/5+50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 450 60 5,,<10,<10,<10
+nursecharting|O2 Admin Device,other-highflow,,<10,<10,<10
+nursecharting|O2 Admin Device,misty o2,1,<10,<10,<10
+nursecharting|O2 Admin Device,blender+6liters nc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (20-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,other/oxymask,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxxymizer,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14tv400 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula + oxyask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/14,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac20 400 60% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (15-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap  12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,ras,,<10,<10,<10
+nursecharting|O2 Admin Device,other/ambu 100%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap17/12,2,<10,<10,<10
+nursecharting|O2 Admin Device,partialnonreb,,<10,<10,<10
+nursecharting|O2 Admin Device,trach / tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flo misty-ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/ 5l,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 14 8,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 380, 50%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,heliox 60/40,,<10,<10,<10
+nursecharting|O2 Admin Device,hfnasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 25 400 80 10,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 10/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,other home v pap,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer 4l,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 50 5 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 16/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,ven,,<10,<10,<10
+nursecharting|O2 Admin Device,50% venturi mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/400/50/8,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/20/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,8,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 30lpm,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 30%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,32,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer/nrm,1,<10,<10,<10
+nursecharting|O2 Admin Device,70%,,<10,<10,<10
+nursecharting|O2 Admin Device,other; ra,,<10,<10,<10
+nursecharting|O2 Admin Device,high-flow nasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 35 lpm,,<10,<10,<10
+nursecharting|O2 Admin Device,none(room air),,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm 30l  nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 20/15,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac28/pc 20 90% +14,,<10,<10,<10
+nursecharting|O2 Admin Device,bmv,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40 5 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,5ln/c with 50% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 500 50 5,,<10,<10,<10
+nursecharting|O2 Admin Device,ra / cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 5 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,simple facemask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 450 60+5,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow nasal cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap:15/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/5 30%,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc 4,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 350, 50%, +7",,<10,<10,<10
+nursecharting|O2 Admin Device,hiflo nc,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 50%/50l/off,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap10//5,2,<10,<10,<10
+nursecharting|O2 Admin Device,other hiflow,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula and venti mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,5l  oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc 2l,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 15/5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,o2,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 40lpm,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 40l/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac20.450,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,3lnc,,<10,<10,<10
+nursecharting|O2 Admin Device,ext vent,,<10,<10,<10
+nursecharting|O2 Admin Device,t mist,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 250 80 +5,,<10,<10,<10
+nursecharting|O2 Admin Device,40 %  30 l,,<10,<10,<10
+nursecharting|O2 Admin Device,extubated,,<10,<10,<10
+nursecharting|O2 Admin Device,venimask,1,<10,<10,<10
+nursecharting|O2 Admin Device,f.m.: non-rebreather,1,<10,<10,<10
+nursecharting|O2 Admin Device,7l hf,,<10,<10,<10
+nursecharting|O2 Admin Device,cmo,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.:ac18,500,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,part-rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 14/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,hight flow,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 410, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"cpap, +5, ps 8",2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 400, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 600 60 5,,<10,<10,<10
+nursecharting|O2 Admin Device,highflow nasal cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 19/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac34/pc28/65%/+9,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 22 300 100 18,,<10,<10,<10
+nursecharting|O2 Admin Device,vent ac 22/400/+6,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap+10,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 20/5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,50 % 50l,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 8,2,<10,<10,<10
+nursecharting|O2 Admin Device,/cpap of 12,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flo 50l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 100% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent (ac 16, 400, +5)",,<10,<10,<10
+nursecharting|O2 Admin Device,nrm 100%,,<10,<10,<10
+nursecharting|O2 Admin Device,other blender,,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap, 16/7",2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/5 30%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 380, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,ohi-flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 12/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,vapo,,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer 10 liters,1,<10,<10,<10
+nursecharting|O2 Admin Device,hhfn,,<10,<10,<10
+nursecharting|O2 Admin Device,mistyox,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow  trach mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap10,2,<10,<10,<10
+nursecharting|O2 Admin Device,6 l/min,,<10,<10,<10
+nursecharting|O2 Admin Device,non invasive,,<10,<10,<10
+nursecharting|O2 Admin Device,t-collar,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 15/5/50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,50% vm+5l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20/450/ 100 /+18,,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather & n/c,1,<10,<10,<10
+nursecharting|O2 Admin Device,rooom air,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap18/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator-cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,hfhh,,<10,<10,<10
+nursecharting|O2 Admin Device,vm/5lnc,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent: ac 28, 500, +12",,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,2,,<10,<10,<10
+nursecharting|O2 Admin Device,cool misty ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,om,,<10,<10,<10
+nursecharting|O2 Admin Device,1 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent +5, 390, 15",,<10,<10,<10
+nursecharting|O2 Admin Device,misty 02,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap12/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 380, 45%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/5/ 100%,2,<10,<10,<10
+nursecharting|O2 Admin Device,niv (bipap 13/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 15/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflo  40/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 380, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 45%/ 35l,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac/20/,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 400 60 10,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula & venti,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac16/400/35/5,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flo n/c,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 450, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nrb/5 l/nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,65%,,<10,<10,<10
+nursecharting|O2 Admin Device,s mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather (l/min),1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 18 / 350 / 50% / +5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 16/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap12/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap -12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ps 15/5/40%,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 50 +5  320,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16 500 40 5,,<10,<10,<10
+nursecharting|O2 Admin Device,48%,,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap, 14/5",2,<10,<10,<10
+nursecharting|O2 Admin Device,mask 12/5,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac 500/6/50/32,1,<10,<10,<10
+nursecharting|O2 Admin Device,f>m>: non-rebreather,1,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 250 90 +5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 500, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,other: ambu,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 60%/ 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac 24/350/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/hi flo 35%,,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask50%/n/c2l,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxmizer,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator- cpap ps 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatortrach,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 24/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,other-mask vent,1,<10,<10,<10
+nursecharting|O2 Admin Device,part rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,2liters,,<10,<10,<10
+nursecharting|O2 Admin Device,room-air,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/520/8/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator +10, ac 24, p22, 100%",1,<10,<10,<10
+nursecharting|O2 Admin Device,ac- 20,,<10,<10,<10
+nursecharting|O2 Admin Device,rmair,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 50%/ 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (20/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 5l,,<10,<10,<10
+nursecharting|O2 Admin Device,nc2l,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.ac12,500,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16/300/40/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap14,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow/30l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 26/375/40%/+10,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/14/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 80%/ 50l,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac14 100% 400 +5,,<10,<10,<10
+nursecharting|O2 Admin Device,91,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 45 l/min,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 19/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 12/5 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,50%vm,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 14/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 5liters,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorac/20/450/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,70,,<10,<10,<10
+nursecharting|O2 Admin Device,oxyimyzer,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 50%/50l/50%vm,,<10,<10,<10
+nursecharting|O2 Admin Device,other ra,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 430, 30%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,50%  15 l,,<10,<10,<10
+nursecharting|O2 Admin Device,"cpa+5,++10",,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow80,2,<10,<10,<10
+nursecharting|O2 Admin Device,95%,,<10,<10,<10
+nursecharting|O2 Admin Device,h-flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 600 100 5,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/cpap+5/psv 8,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/vento,1,<10,<10,<10
+nursecharting|O2 Admin Device,other - t piece,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 10/5 30%,2,<10,<10,<10
+nursecharting|O2 Admin Device,.35,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 50%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,16,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap20/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,portable ventilator,1,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/4c,1,<10,<10,<10
+nursecharting|O2 Admin Device,pt removed,,<10,<10,<10
+nursecharting|O2 Admin Device,40/5,,<10,<10,<10
+nursecharting|O2 Admin Device,"hiflo  40 l,100%",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 400, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap+5/ps8/450,2,<10,<10,<10
+nursecharting|O2 Admin Device,bag mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeiser/8 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac24,360,=8",,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask+ nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,oroom air,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula-hi flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator, cipap",1,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 100%/40 with 100%nrb,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula hum,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 22 300 100 5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 380 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 17/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather & high flow 15l,1,<10,<10,<10
+nursecharting|O2 Admin Device,100 nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac15, 350, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 40 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,2l/min,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap /7,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% 13/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 400, 90%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (15-8),2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 45%/ 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 50%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosol mask 100%,1,<10,<10,<10
+nursecharting|O2 Admin Device,45,,<10,<10,<10
+nursecharting|O2 Admin Device,40% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/tc,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac 500/8/70/32,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow areosol,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 700 40 10,,<10,<10,<10
+nursecharting|O2 Admin Device,"venturi mask,misty ox",1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer nasal pend.,1,<10,<10,<10
+nursecharting|O2 Admin Device,15/400/60/5,,<10,<10,<10
+nursecharting|O2 Admin Device,other hi flo 35%,,<10,<10,<10
+nursecharting|O2 Admin Device,other/hi-flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 400 50 5,,<10,<10,<10
+nursecharting|O2 Admin Device,nc 2 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 18/320/35/+8,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator-spontaneous,1,<10,<10,<10
+nursecharting|O2 Admin Device,rra,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator cpap ps10/tv400/50%/peep5,2,<10,<10,<10
+nursecharting|O2 Admin Device,35%,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  18/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16 350 70% +10,,<10,<10,<10
+nursecharting|O2 Admin Device,40% tp,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/venti,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxyxmizer,,<10,<10,<10
+nursecharting|O2 Admin Device,hgigh flow,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow100% @30 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 4liters,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap/14/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,90 % 50l,,<10,<10,<10
+nursecharting|O2 Admin Device,.niv,2,<10,<10,<10
+nursecharting|O2 Admin Device,t-piece trial w/peep valve,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc2,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/optimizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannul,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap  20/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 5/5 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 100%/40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow & 100% non rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymisier,,<10,<10,<10
+nursecharting|O2 Admin Device,misty-ox (%),1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 60%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,refused.,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/20/5 30%,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 20l,,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap,12/5",2,<10,<10,<10
+nursecharting|O2 Admin Device,other pressure support,,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather+5l n/c,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac12 430 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 45% 10/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,other hiflow 40 liters,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 12/5-12,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow venturi,1,<10,<10,<10
+nursecharting|O2 Admin Device,other - highflow nc,2,<10,<10,<10
+nursecharting|O2 Admin Device,100% nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,portable vent,,<10,<10,<10
+nursecharting|O2 Admin Device,other/oxim,,<10,<10,<10
+nursecharting|O2 Admin Device,oximzer,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/ps 10,2,<10,<10,<10
+nursecharting|O2 Admin Device,"cpap, ps 10,fio2 45%,",2,<10,<10,<10
+nursecharting|O2 Admin Device,opt,,<10,<10,<10
+nursecharting|O2 Admin Device,n/c 2 l,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ps 5,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 70% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac10/40%/300/5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 400 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 385, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/10-3l bleed-in,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzier 4 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow - 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent 24, +5, 440",,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/10/5@ 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,hight flow 80%/38l,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(12/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/ venti,1,<10,<10,<10
+nursecharting|O2 Admin Device,home bipap,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac24/450/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,scoop,,<10,<10,<10
+nursecharting|O2 Admin Device,50 % vm,,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator +10, ac20 p16, 100%",1,<10,<10,<10
+nursecharting|O2 Admin Device,facetent,1,<10,<10,<10
+nursecharting|O2 Admin Device,highflow 30l/80%,,<10,<10,<10
+nursecharting|O2 Admin Device,fm/continuous neb,,<10,<10,<10
+nursecharting|O2 Admin Device,"vm, nc",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac14/450/+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap16/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac-20 ventilator,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 400 100 8,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% 15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,n/c 4 l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac15/400/40%/8,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 15/350/40/5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap e/15; i 5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 365 40 5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/5/,2,<10,<10,<10
+nursecharting|O2 Admin Device,vm/nc,,<10,<10,<10
+nursecharting|O2 Admin Device,ac18/450/50%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 15/5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac22/50/60+7,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 13/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap with heliox 70/30,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasalcannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer/face tent 100%,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10 5,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeiser/6 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 28 350 50% 10peep,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  15/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/bipap from home,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 500 50 5,,<10,<10,<10
+nursecharting|O2 Admin Device,"other, vaportherm",,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-35,1,<10,<10,<10
+nursecharting|O2 Admin Device,cont neb,,<10,<10,<10
+nursecharting|O2 Admin Device,see bipap,2,<10,<10,<10
+nursecharting|O2 Admin Device,3l/min,,<10,<10,<10
+nursecharting|O2 Admin Device,hhflnc,,<10,<10,<10
+nursecharting|O2 Admin Device,np,,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm 10l  nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap12/5/50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,other-ps,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 700 100 10,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,11,,<10,<10,<10
+nursecharting|O2 Admin Device,79,,<10,<10,<10
+nursecharting|O2 Admin Device,nonrebreather and hi-flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,17,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% 10/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,12/5/40,,<10,<10,<10
+nursecharting|O2 Admin Device,50 % 70l,,<10,<10,<10
+nursecharting|O2 Admin Device,t piece with peep valve,,<10,<10,<10
+nursecharting|O2 Admin Device,manually ambu bagged,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 16/8 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,100% nrm,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 500, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/hf,1,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 50%/ 35l,2,<10,<10,<10
+nursecharting|O2 Admin Device,humidified,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula-oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,trache mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 50 5 10ps,2,<10,<10,<10
+nursecharting|O2 Admin Device,high fflow,,<10,<10,<10
+nursecharting|O2 Admin Device,40%tc,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 18/5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,sbt,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 12/5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,home cpap auto peep,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent/pressure control,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent (ac 12, 400, +5)",,<10,<10,<10
+nursecharting|O2 Admin Device,venti/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,full face mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturimask,1,<10,<10,<10
+nursecharting|O2 Admin Device,sr,,<10,<10,<10
+nursecharting|O2 Admin Device,rm,,<10,<10,<10
+nursecharting|O2 Admin Device,10l,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 25l,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent ac 500/10/70/32,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap- 12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,15,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/18/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,80,,<10,<10,<10
+nursecharting|O2 Admin Device,ext mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,99%,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent ac 14, 420,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,other: oxymask,1,<10,<10,<10
+nursecharting|O2 Admin Device,partial rebreather mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,8 l oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc high flow,1,<10,<10,<10
+nursecharting|O2 Admin Device,40% tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer @9 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,bip...,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/ventilator,2,<10,<10,<10
+nursecharting|O2 Admin Device,.45,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14/500/40%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,continuous nebs,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula-capnography,1,<10,<10,<10
+nursecharting|O2 Admin Device,facmask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% ps 10 520,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 20l,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent/trach,3,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatorcpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,vaotherm,,<10,<10,<10
+nursecharting|O2 Admin Device,simple  mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent,  ac  14, 420, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac15, 360, 50%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,trac,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 60%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,36,,<10,<10,<10
+nursecharting|O2 Admin Device,hi- flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventillator,1,<10,<10,<10
+nursecharting|O2 Admin Device,heated humidity,,<10,<10,<10
+nursecharting|O2 Admin Device,3lpm,1,<10,<10,<10
+nursecharting|O2 Admin Device,fio2 50%,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 70%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,heated hf,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 70 +5  320,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymas,,<10,<10,<10
+nursecharting|O2 Admin Device,aresol,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (15/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,60%  15 l,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12 5,2,<10,<10,<10
+nursecharting|O2 Admin Device,50 % vm+ nc 5l,,<10,<10,<10
+nursecharting|O2 Admin Device,40 %  40 l,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent +5, 400, 14",,<10,<10,<10
+nursecharting|O2 Admin Device,ac14 400 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,"pressure support 10, spontaneous",,<10,<10,<10
+nursecharting|O2 Admin Device,"nasal cannula, humidified",1,<10,<10,<10
+nursecharting|O2 Admin Device,cppa/6/50/,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collarw/ t piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,non,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflo 50l,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 40%,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14/400/40%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (15-7),2,<10,<10,<10
+nursecharting|O2 Admin Device,11-mechanical ventilator,1,<10,<10,<10
+nursecharting|O2 Admin Device,90,,<10,<10,<10
+nursecharting|O2 Admin Device,bag mask valve,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ambu bag, actively bagging",,<10,<10,<10
+nursecharting|O2 Admin Device,nc 3l,1,<10,<10,<10
+nursecharting|O2 Admin Device,hf n\c,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 400, 30%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,f.m.:non-rebreather,1,<10,<10,<10
+nursecharting|O2 Admin Device,vn,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow70,2,<10,<10,<10
+nursecharting|O2 Admin Device,1 liter nc,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/oxim,1,<10,<10,<10
+nursecharting|O2 Admin Device,hiflownc,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,t-piecs,,<10,<10,<10
+nursecharting|O2 Admin Device,oral canula,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi/flow,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 50% 5/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 360, 30, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 11,2,<10,<10,<10
+nursecharting|O2 Admin Device,heated high flow o2,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,"cpap +5, ps 8",2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent +5, 250, 15",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,vent (cpap),2,<10,<10,<10
+nursecharting|O2 Admin Device,v m,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 100 +5  320,,<10,<10,<10
+nursecharting|O2 Admin Device,!l,,<10,<10,<10
+nursecharting|O2 Admin Device,tc ra,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 30% 8/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 320, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/12/5/,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflo n/c,,<10,<10,<10
+nursecharting|O2 Admin Device,vent:cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/humidified,1,<10,<10,<10
+nursecharting|O2 Admin Device,80 %,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(10-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator +10, 100%, p22, ac 30",1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16,400,50%,5",,<10,<10,<10
+nursecharting|O2 Admin Device,bibap 10/ 5 50%,,<10,<10,<10
+nursecharting|O2 Admin Device,other oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,shovel mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,vm- humidified,,<10,<10,<10
+nursecharting|O2 Admin Device,room air. refused nc,,<10,<10,<10
+nursecharting|O2 Admin Device,"nchh, nrbm",,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula hf,1,<10,<10,<10
+nursecharting|O2 Admin Device,high flow90% @40 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow/nonrebreather,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 70%/ 45l,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac14/450/60%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,partial nrm+nc,,<10,<10,<10
+nursecharting|O2 Admin Device,other mv,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 30,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 100% 5,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap +10 ps/+5 peep,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac16,1,<10,<10,<10
+nursecharting|O2 Admin Device,hgh flow,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap trial,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 350, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 410, 60%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 16/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 250 100 +5,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 30l / 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16 400 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap16/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,hf 50%/50l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 500 50% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,h f nasal cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,face m ask,,<10,<10,<10
+nursecharting|O2 Admin Device,trach to t piece,,<10,<10,<10
+nursecharting|O2 Admin Device,pm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac12 480 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,"other, oximizer",1,<10,<10,<10
+nursecharting|O2 Admin Device,misty ox fm,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/cpap trial,2,<10,<10,<10
+nursecharting|O2 Admin Device,"room, air",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 25 400 60 10,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 450 100 5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac15, 300, 30%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,50 % 60l,,<10,<10,<10
+nursecharting|O2 Admin Device,60 % 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac/vc15,310,+4",,<10,<10,<10
+nursecharting|O2 Admin Device,ac28/pc 20 100% +14,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 60%/45l,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 450, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow/nrb,2,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather+5l,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 35l,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac  14 400 40 +5,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc / ra,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 400, 40%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,t.c.,,<10,<10,<10
+nursecharting|O2 Admin Device,non rebreather mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap12/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/face tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,"pressure support 14, spontaneous",,<10,<10,<10
+nursecharting|O2 Admin Device,veti mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 35% 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,cool mist mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,pnrm,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 5 cm,2,<10,<10,<10
+nursecharting|O2 Admin Device,other-ra,,<10,<10,<10
+nursecharting|O2 Admin Device,etco2,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 35%/ 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent, +5, 450",,<10,<10,<10
+nursecharting|O2 Admin Device,mechanical ventilator,3,<10,<10,<10
+nursecharting|O2 Admin Device,t-peice,,<10,<10,<10
+nursecharting|O2 Admin Device,88,,<10,<10,<10
+nursecharting|O2 Admin Device,tcm,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 15/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 20/6,2,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,blowby,1,<10,<10,<10
+nursecharting|O2 Admin Device,simp mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac-28%,1,<10,<10,<10
+nursecharting|O2 Admin Device,"nasal cannula, oxymyer",1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  20/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 400 40 5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12,400,50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,trilogy machine,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer and vm,1,<10,<10,<10
+nursecharting|O2 Admin Device,extub.   nc,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ac18,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac20 300 p12,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula hiflo,1,<10,<10,<10
+nursecharting|O2 Admin Device,t tube,,<10,<10,<10
+nursecharting|O2 Admin Device,ps 5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 500, 450%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,partial,,<10,<10,<10
+nursecharting|O2 Admin Device,cpa 10/5 40%,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar/nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,higlow,,<10,<10,<10
+nursecharting|O2 Admin Device,"bipap/cpap, 13/8",2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12/tv 500/+5 pee,,<10,<10,<10
+nursecharting|O2 Admin Device,roomn air,,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 350 p8,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 8/5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac14/320/40%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar ra,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 16,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac14 400 100% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac/6/60/6,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 20/12,2,<10,<10,<10
+nursecharting|O2 Admin Device,t-piesce,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/trac,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 14/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar/vent,1,<10,<10,<10
+nursecharting|O2 Admin Device,21ra,,<10,<10,<10
+nursecharting|O2 Admin Device,other- ra,,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/hfnc,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 600, 100%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nasal bipap-home,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 50% +5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 6,2,<10,<10,<10
+nursecharting|O2 Admin Device,simplemask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator (simv) ps-15,1,<10,<10,<10
+nursecharting|O2 Admin Device,sb,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap ps 8,2,<10,<10,<10
+nursecharting|O2 Admin Device,oximysier,,<10,<10,<10
+nursecharting|O2 Admin Device,pendant oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,omptimizer,,<10,<10,<10
+nursecharting|O2 Admin Device,other-misty ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator50,1,<10,<10,<10
+nursecharting|O2 Admin Device,parital non-rebreather,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac24,360,++8",,<10,<10,<10
+nursecharting|O2 Admin Device,simple maks,1,<10,<10,<10
+nursecharting|O2 Admin Device,hfnc to trach,2,<10,<10,<10
+nursecharting|O2 Admin Device,bagged at 100,,<10,<10,<10
+nursecharting|O2 Admin Device,trach to tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,1 liter,,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather and high flow,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap(4),2,<10,<10,<10
+nursecharting|O2 Admin Device,8l,1,<10,<10,<10
+nursecharting|O2 Admin Device,ropm air,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannual,,<10,<10,<10
+nursecharting|O2 Admin Device,t-picec,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap  8,2,<10,<10,<10
+nursecharting|O2 Admin Device,blow by o2,,<10,<10,<10
+nursecharting|O2 Admin Device,ra/trach capped,,<10,<10,<10
+nursecharting|O2 Admin Device,oxyymizer,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 400, 50% +5",,<10,<10,<10
+nursecharting|O2 Admin Device,70%/40l high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16/420/40%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,other (comment),,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/5 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,13,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap e-7,2,<10,<10,<10
+nursecharting|O2 Admin Device,n/c + 50% vm,,<10,<10,<10
+nursecharting|O2 Admin Device,ventialtor,1,<10,<10,<10
+nursecharting|O2 Admin Device,hfnp 30l,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/ambu,1,<10,<10,<10
+nursecharting|O2 Admin Device,rrom air,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40 12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 360, 3.%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap with ventilator,2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,30%tm,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator ( vc ),1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 60%400, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow aerosole,2,<10,<10,<10
+nursecharting|O2 Admin Device,trtach to vent,,<10,<10,<10
+nursecharting|O2 Admin Device,64,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar 50%/ 6l nc,1,<10,<10,<10
+nursecharting|O2 Admin Device,45l/50%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12/50,2,<10,<10,<10
+nursecharting|O2 Admin Device,8 l oxy/ nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,oximisor,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 14/8 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,trach tp,,<10,<10,<10
+nursecharting|O2 Admin Device,33,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 450, 40%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,cpa 12/5 40%,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 385, 50%,5",,<10,<10,<10
+nursecharting|O2 Admin Device,home nasal bipap,2,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer 12l,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap15/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,high- flow,,<10,<10,<10
+nursecharting|O2 Admin Device,bi pap,,<10,<10,<10
+nursecharting|O2 Admin Device,t- mist,,<10,<10,<10
+nursecharting|O2 Admin Device,7l,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 10/30,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 50%, +6",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,vm humidified,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 600 60 5,,<10,<10,<10
+nursecharting|O2 Admin Device,vn/nc,,<10,<10,<10
+nursecharting|O2 Admin Device,40%/30l,,<10,<10,<10
+nursecharting|O2 Admin Device,50/9,,<10,<10,<10
+nursecharting|O2 Admin Device,0.21,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/nasal,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 25l 60%,,<10,<10,<10
+nursecharting|O2 Admin Device,simple face,1,<10,<10,<10
+nursecharting|O2 Admin Device,non rebreaather,,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosl mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask+nc 3 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,par-rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (20/10 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,pulled off,,<10,<10,<10
+nursecharting|O2 Admin Device,t-mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (15/7),2,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 tv700 100% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,"a16, 450, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,highflow aerosole,1,<10,<10,<10
+nursecharting|O2 Admin Device,heated  high flow,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow20l,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap home,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 700 50 5,,<10,<10,<10
+nursecharting|O2 Admin Device,8 liters high flow nasal cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap016/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,high floww,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 500, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"nasal cannula, oxymyxer",1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 20/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,t-piece via trach,1,<10,<10,<10
+nursecharting|O2 Admin Device,45% 10 l,,<10,<10,<10
+nursecharting|O2 Admin Device,8 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,oyx mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 40, 60%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,vent30,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow nasal cannual,2,<10,<10,<10
+nursecharting|O2 Admin Device,40%  tp,,<10,<10,<10
+nursecharting|O2 Admin Device,traach collar,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/2,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 380",,<10,<10,<10
+nursecharting|O2 Admin Device,oambu to vent,,<10,<10,<10
+nursecharting|O2 Admin Device,nmr,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap ( 7 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,hi flo 02 35%,,<10,<10,<10
+nursecharting|O2 Admin Device,nc/hf,,<10,<10,<10
+nursecharting|O2 Admin Device,nasall canula,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 100 5,,<10,<10,<10
+nursecharting|O2 Admin Device,other hi flow 35%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 60%,+10",,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator( simv ),1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac-10, tv-350, peep-+5, fio2-40%",,<10,<10,<10
+nursecharting|O2 Admin Device,.21,,<10,<10,<10
+nursecharting|O2 Admin Device,vent/ pressure control,,<10,<10,<10
+nursecharting|O2 Admin Device,80 % 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,ac/6/50/,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 50% +5  320,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 40 5,,<10,<10,<10
+nursecharting|O2 Admin Device,80 %  40 l,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 100,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 300 p15,,<10,<10,<10
+nursecharting|O2 Admin Device,v ented,,<10,<10,<10
+nursecharting|O2 Admin Device,ozxymizer,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14 400 40% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 360 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,optilflow,,<10,<10,<10
+nursecharting|O2 Admin Device,2l/min  n/c,,<10,<10,<10
+nursecharting|O2 Admin Device,4l/min,,<10,<10,<10
+nursecharting|O2 Admin Device,room air.,,<10,<10,<10
+nursecharting|O2 Admin Device,bag valve,,<10,<10,<10
+nursecharting|O2 Admin Device,l aerosol mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10l 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,65%/25l,,<10,<10,<10
+nursecharting|O2 Admin Device,ambu to face,,<10,<10,<10
+nursecharting|O2 Admin Device,other vapotherm 80%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac15, 350, 40% +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 18, 300, 50% +12",,<10,<10,<10
+nursecharting|O2 Admin Device,heated hihumidity,,<10,<10,<10
+nursecharting|O2 Admin Device,pressure support 14 cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,hlnc,,<10,<10,<10
+nursecharting|O2 Admin Device,ventiltor,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap withheliox 70/30,2,<10,<10,<10
+nursecharting|O2 Admin Device,avap (10-5),,<10,<10,<10
+nursecharting|O2 Admin Device,trah to ventilator,1,<10,<10,<10
+nursecharting|O2 Admin Device,s face mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,cpap w/o2,2,<10,<10,<10
+nursecharting|O2 Admin Device,nrbm+hfnc,2,<10,<10,<10
+nursecharting|O2 Admin Device,resp rx,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap7.5,2,<10,<10,<10
+nursecharting|O2 Admin Device,room qir,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 80% 20l,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 80%,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannua,,<10,<10,<10
+nursecharting|O2 Admin Device,r0oom air,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 500 70% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,5lnc,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 30% 10/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,89,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 480 60 12,,<10,<10,<10
+nursecharting|O2 Admin Device,hifo2,,<10,<10,<10
+nursecharting|O2 Admin Device,roo air,,<10,<10,<10
+nursecharting|O2 Admin Device,30l/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,11,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% 11/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,2 lpm,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 360, 50%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,trach /  vent,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 400p5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12/320,/40%/+5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 40% 12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,room aior,,<10,<10,<10
+nursecharting|O2 Admin Device,simpl e mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ambu-bagged,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 9,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap-15,2,<10,<10,<10
+nursecharting|O2 Admin Device,nrbm/oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,.50,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 60%, +10",,<10,<10,<10
+nursecharting|O2 Admin Device,2lpm,1,<10,<10,<10
+nursecharting|O2 Admin Device,tpiece/ett,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 10-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap-22 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 15/8 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 480 6012,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 250 50 +5,,<10,<10,<10
+nursecharting|O2 Admin Device,trach/t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,other vapotherm 90%,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (14/6),2,<10,<10,<10
+nursecharting|O2 Admin Device,40% ac 16 380 peep 8,,<10,<10,<10
+nursecharting|O2 Admin Device,ventimask +nc 5l,1,<10,<10,<10
+nursecharting|O2 Admin Device,other//trunk mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 12/7 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 450, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 100%,+12",,<10,<10,<10
+nursecharting|O2 Admin Device,par. rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (20/12),2,<10,<10,<10
+nursecharting|O2 Admin Device,other ambu bag,,<10,<10,<10
+nursecharting|O2 Admin Device,other-simple mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap//14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,"other,vapotherm",2,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 17/12,2,<10,<10,<10
+nursecharting|O2 Admin Device,hi low,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap(10),2,<10,<10,<10
+nursecharting|O2 Admin Device,2.5,,<10,<10,<10
+nursecharting|O2 Admin Device,trach to  vent,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizert,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/oxymak,,<10,<10,<10
+nursecharting|O2 Admin Device,59,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer 12l,1,<10,<10,<10
+nursecharting|O2 Admin Device,manual,,<10,<10,<10
+nursecharting|O2 Admin Device,venti  mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent 15, 400,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,4ltr oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator cpap+5/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 20/10 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent, cpap +5,+10",2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 450, 60%, +8",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap-(5-10),2,<10,<10,<10
+nursecharting|O2 Admin Device,nc/ventimask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 16/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 50%,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,oxymier,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula-hf,1,<10,<10,<10
+nursecharting|O2 Admin Device,t  piece,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (21/14),2,<10,<10,<10
+nursecharting|O2 Admin Device,oxy mask and cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,oximeixer,,<10,<10,<10
+nursecharting|O2 Admin Device,intubated,,<10,<10,<10
+nursecharting|O2 Admin Device,vepotherm,,<10,<10,<10
+nursecharting|O2 Admin Device,traach to t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm hfnc,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 300 60 +12,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16/400/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,none( room air),,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 400 p10,,<10,<10,<10
+nursecharting|O2 Admin Device,trch,,<10,<10,<10
+nursecharting|O2 Admin Device,room air-,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 100%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,humidified tc,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizrer,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(15-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,bagging pt,,<10,<10,<10
+nursecharting|O2 Admin Device,other t-piece,1,<10,<10,<10
+nursecharting|O2 Admin Device,vm/nchf,,<10,<10,<10
+nursecharting|O2 Admin Device,autopap,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cnnula,,<10,<10,<10
+nursecharting|O2 Admin Device,ett to ambu,,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask (%),1,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer 12 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 50%+5",,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 11/5 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"nrbm, hfnc",2,<10,<10,<10
+nursecharting|O2 Admin Device,hifo02,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannulahf,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 30liters,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 12 400 35 5,,<10,<10,<10
+nursecharting|O2 Admin Device,venturi,1,<10,<10,<10
+nursecharting|O2 Admin Device,4l nc 02,,<10,<10,<10
+nursecharting|O2 Admin Device,14,,<10,<10,<10
+nursecharting|O2 Admin Device,endotracheal tube,,<10,<10,<10
+nursecharting|O2 Admin Device,heated hiflownc,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 400 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow70% 50l,2,<10,<10,<10
+nursecharting|O2 Admin Device,pt had removed o2,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/trach/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,ps 10/40+5,,<10,<10,<10
+nursecharting|O2 Admin Device,nrbm/humidified,,<10,<10,<10
+nursecharting|O2 Admin Device,ambuing,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 300 p7,,<10,<10,<10
+nursecharting|O2 Admin Device,52%,,<10,<10,<10
+nursecharting|O2 Admin Device,ra6,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow o2 via trach tube,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 11/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/ 8 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/mv,1,<10,<10,<10
+nursecharting|O2 Admin Device,8l oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/oxy mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac10, 500, 70%, +10",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 380%, 35%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,mechanical ventilation,3,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator +8,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 385, 505, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nfnc,,<10,<10,<10
+nursecharting|O2 Admin Device,3 lpm,1,<10,<10,<10
+nursecharting|O2 Admin Device,20l/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,ra.,,<10,<10,<10
+nursecharting|O2 Admin Device,other- high flow 02,,<10,<10,<10
+nursecharting|O2 Admin Device,st,,<10,<10,<10
+nursecharting|O2 Admin Device,high fglow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16/tv 300/peep +5,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula+vm 50%,1,<10,<10,<10
+nursecharting|O2 Admin Device,ropom air,,<10,<10,<10
+nursecharting|O2 Admin Device,tm/50%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap12/5/35%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"a16, 350, 50%,+10",,<10,<10,<10
+nursecharting|O2 Admin Device,ventq,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac15, 360, 60%. +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 360, 30%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,hi - flo,,<10,<10,<10
+nursecharting|O2 Admin Device,oxygen off,,<10,<10,<10
+nursecharting|O2 Admin Device,high flor nc,,<10,<10,<10
+nursecharting|O2 Admin Device,"bagging, pre intubate",,<10,<10,<10
+nursecharting|O2 Admin Device,ve4ntilator,,<10,<10,<10
+nursecharting|O2 Admin Device,oxygen to passy-muir valve,,<10,<10,<10
+nursecharting|O2 Admin Device,chr trach to vent,,<10,<10,<10
+nursecharting|O2 Admin Device,room ai r,,<10,<10,<10
+nursecharting|O2 Admin Device,vent/presure control,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap  9,2,<10,<10,<10
+nursecharting|O2 Admin Device,olximyzer,,<10,<10,<10
+nursecharting|O2 Admin Device,tmist trial,,<10,<10,<10
+nursecharting|O2 Admin Device,40l/60%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap w/ treatment,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow 25l 80%,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap (3),2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal  canula,1,<10,<10,<10
+nursecharting|O2 Admin Device,other:oximizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipa12/6,,<10,<10,<10
+nursecharting|O2 Admin Device,ac15 350 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14 350 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,hfnc/vapotherm,2,<10,<10,<10
+nursecharting|O2 Admin Device,pt being bagged,,<10,<10,<10
+nursecharting|O2 Admin Device,ea,,<10,<10,<10
+nursecharting|O2 Admin Device,trache collar 40%,,<10,<10,<10
+nursecharting|O2 Admin Device,on room air,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 50%+10",,<10,<10,<10
+nursecharting|O2 Admin Device,ps 12/5/40%,,<10,<10,<10
+nursecharting|O2 Admin Device,other/hi flo/35%,,<10,<10,<10
+nursecharting|O2 Admin Device,hifl,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,misty ox (%),1,<10,<10,<10
+nursecharting|O2 Admin Device,other (ambu),,<10,<10,<10
+nursecharting|O2 Admin Device,cpap via ventilator,2,<10,<10,<10
+nursecharting|O2 Admin Device,cool aerosol mask/misty ox,1,<10,<10,<10
+nursecharting|O2 Admin Device,mist tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,"vent,  cpap +5, ps - 8",2,<10,<10,<10
+nursecharting|O2 Admin Device,partial nonrebreather mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,rookm air,,<10,<10,<10
+nursecharting|O2 Admin Device,ac12 500 5,,<10,<10,<10
+nursecharting|O2 Admin Device,48%/ oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,0xymizer,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 30 , 70 %,peep8 350",,<10,<10,<10
+nursecharting|O2 Admin Device,trach /vent,3,<10,<10,<10
+nursecharting|O2 Admin Device,cpap +8,2,<10,<10,<10
+nursecharting|O2 Admin Device,hight flow 100%/38l,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar mist,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 450, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannla,,<10,<10,<10
+nursecharting|O2 Admin Device,other/blender,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (16/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,n,,<10,<10,<10
+nursecharting|O2 Admin Device,40l/50%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12/6 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,endotracheal tube;mechanical ventilation,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 35%%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 16/12 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,heated high-flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,"roo, air",,<10,<10,<10
+nursecharting|O2 Admin Device,hi fl;ow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 22 300 100 15,,<10,<10,<10
+nursecharting|O2 Admin Device,n/a,,<10,<10,<10
+nursecharting|O2 Admin Device,ac12 300 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/c-pap-mode,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/5 with mod. leak,2,<10,<10,<10
+nursecharting|O2 Admin Device,.30,,<10,<10,<10
+nursecharting|O2 Admin Device,12,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 20 400-60-10,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 12/8 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12-5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 400 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac15, 360, 50% +8",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 15/4 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 400, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac/vc15,330,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,vapotherm 20l  nasal canula,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap5/5 35%,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,r m air,,<10,<10,<10
+nursecharting|O2 Admin Device,trach tube,,<10,<10,<10
+nursecharting|O2 Admin Device,oxyimzer,,<10,<10,<10
+nursecharting|O2 Admin Device,trach tro vent,,<10,<10,<10
+nursecharting|O2 Admin Device,40% 30 l,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/cv-pap mode,1,<10,<10,<10
+nursecharting|O2 Admin Device,vaportherm,,<10,<10,<10
+nursecharting|O2 Admin Device,ozymizer,,<10,<10,<10
+nursecharting|O2 Admin Device,simplle mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 17/5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap  12/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 16/8 15l bleed-in,2,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather partial,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 100%+12",,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar.,1,<10,<10,<10
+nursecharting|O2 Admin Device,50l/100%,,<10,<10,<10
+nursecharting|O2 Admin Device,14 410 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,ett to abme,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap (5),2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,22,,<10,<10,<10
+nursecharting|O2 Admin Device,8 liter high flow nasal cannula,2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/vrnti,1,<10,<10,<10
+nursecharting|O2 Admin Device,simole mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,60 %  40 l,,<10,<10,<10
+nursecharting|O2 Admin Device,2 l nc,,<10,<10,<10
+nursecharting|O2 Admin Device,am,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 28,,<10,<10,<10
+nursecharting|O2 Admin Device,70 % 40l,,<10,<10,<10
+nursecharting|O2 Admin Device,n c,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (16/10),2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 12,400,35%+5",,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/n/c back up,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12-6),2,<10,<10,<10
+nursecharting|O2 Admin Device,other/misti ox,,<10,<10,<10
+nursecharting|O2 Admin Device,hig flow,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 55% 10/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,45l 60 %,,<10,<10,<10
+nursecharting|O2 Admin Device,ta,,<10,<10,<10
+nursecharting|O2 Admin Device,1,,<10,<10,<10
+nursecharting|O2 Admin Device,bilevel,,<10,<10,<10
+nursecharting|O2 Admin Device,hhf nc,,<10,<10,<10
+nursecharting|O2 Admin Device,rm  air,,<10,<10,<10
+nursecharting|O2 Admin Device,trached.,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(15/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 45%/ 30l,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap15/9,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 14/6 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,other hi-flo 35%,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow aerosol,2,<10,<10,<10
+nursecharting|O2 Admin Device,ac 26/375/40%/10,,<10,<10,<10
+nursecharting|O2 Admin Device,hi-flow 30l/40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 60%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,other/hi-flow 35%,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (15.5),2,<10,<10,<10
+nursecharting|O2 Admin Device,tpeiece,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap@10,2,<10,<10,<10
+nursecharting|O2 Admin Device,nc 2lpm,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10/ 5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilaor,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac10 600 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer 10l,1,<10,<10,<10
+nursecharting|O2 Admin Device,high-flow cannula,1,<10,<10,<10
+nursecharting|O2 Admin Device,other/bvm,,<10,<10,<10
+nursecharting|O2 Admin Device,simsple mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,hnch,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymzer,,<10,<10,<10
+nursecharting|O2 Admin Device,98%,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (22/16),2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 410, 40$, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/ac 16/tv 300/peep+5,1,<10,<10,<10
+nursecharting|O2 Admin Device,neb rx,,<10,<10,<10
+nursecharting|O2 Admin Device,optoflow,,<10,<10,<10
+nursecharting|O2 Admin Device,hhm,,<10,<10,<10
+nursecharting|O2 Admin Device,home cpap/3liters 02,2,<10,<10,<10
+nursecharting|O2 Admin Device,15/400/40/5,,<10,<10,<10
+nursecharting|O2 Admin Device,heated hiflow,2,<10,<10,<10
+nursecharting|O2 Admin Device,ooxymmizer,,<10,<10,<10
+nursecharting|O2 Admin Device,cannula to trach,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturi to trach,1,<10,<10,<10
+nursecharting|O2 Admin Device,bpap,,<10,<10,<10
+nursecharting|O2 Admin Device,4/l,,<10,<10,<10
+nursecharting|O2 Admin Device,heated hi flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,hh,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (14/8),2,<10,<10,<10
+nursecharting|O2 Admin Device,aer,,<10,<10,<10
+nursecharting|O2 Admin Device,mechanical vent,,<10,<10,<10
+nursecharting|O2 Admin Device,neb mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac18 350 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap pt's home,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 305, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,oximizer  / 100% nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 60% +10",,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 350 5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (20-6),2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (12/6),2,<10,<10,<10
+nursecharting|O2 Admin Device,t -piece,,<10,<10,<10
+nursecharting|O2 Admin Device,off vent,,<10,<10,<10
+nursecharting|O2 Admin Device,trach to ven,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 400, 50%+5",,<10,<10,<10
+nursecharting|O2 Admin Device,placed on cpap with ventilator.,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap40%/8/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap12/5,2,<10,<10,<10
+nursecharting|O2 Admin Device,ccollar,,<10,<10,<10
+nursecharting|O2 Admin Device,40 % 30l,,<10,<10,<10
+nursecharting|O2 Admin Device,r/a.,,<10,<10,<10
+nursecharting|O2 Admin Device,flow-by nc,,<10,<10,<10
+nursecharting|O2 Admin Device,avap+5,,<10,<10,<10
+nursecharting|O2 Admin Device,other-hf,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac/vc15,400,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 400, 60%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 500 40% 5peep,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(18/5),2,<10,<10,<10
+nursecharting|O2 Admin Device,nasal mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 13,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap-18/8,2,<10,<10,<10
+nursecharting|O2 Admin Device,rr/a,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 14/10,2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeizxer,,<10,<10,<10
+nursecharting|O2 Admin Device,humidified oxygen trach,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 450 p10,,<10,<10,<10
+nursecharting|O2 Admin Device,t piece to trach,,<10,<10,<10
+nursecharting|O2 Admin Device,nasal c96annula,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator+10,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 24 450 100% 15peep,,<10,<10,<10
+nursecharting|O2 Admin Device,parital rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,prs supoort,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 40% +5/+8ps,2,<10,<10,<10
+nursecharting|O2 Admin Device,oett,,<10,<10,<10
+nursecharting|O2 Admin Device,trach collar/tpasse muir on,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,oximyzer.,,<10,<10,<10
+nursecharting|O2 Admin Device,ac14 410 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,4lt,,<10,<10,<10
+nursecharting|O2 Admin Device,manual bag,,<10,<10,<10
+nursecharting|O2 Admin Device,roma air,,<10,<10,<10
+nursecharting|O2 Admin Device,face tent(hh),1,<10,<10,<10
+nursecharting|O2 Admin Device,simple mak,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10/450/40%/+5,,<10,<10,<10
+nursecharting|O2 Admin Device,bag/mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,paced,,<10,<10,<10
+nursecharting|O2 Admin Device,8 liter facemask,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 10-5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,partial non re-breather,,<10,<10,<10
+nursecharting|O2 Admin Device,100% bag,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymeiser/5 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,12 380 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,45l hi flow,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach  to vent,,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,high flow vapotherm,2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 380, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16. 650, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nasal cannula/heliox/mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,nc 5,1,<10,<10,<10
+nursecharting|O2 Admin Device,venturi mask/trach stoma,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ven ac. +5, 400, 24",,<10,<10,<10
+nursecharting|O2 Admin Device,cool aersol,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (25-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,ac12 430 5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 300 p5,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(15/7),2,<10,<10,<10
+nursecharting|O2 Admin Device,oxymize5,,<10,<10,<10
+nursecharting|O2 Admin Device,trach ventilator,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 350, 505 +7",,<10,<10,<10
+nursecharting|O2 Admin Device,trached to vent,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 14/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,6 liters,,<10,<10,<10
+nursecharting|O2 Admin Device,t piece blender w/ peep valve,,<10,<10,<10
+nursecharting|O2 Admin Device,"nasal cannula,oxymizer",1,<10,<10,<10
+nursecharting|O2 Admin Device,nivppv,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac-16,450,60%+ 5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 12, 400, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,biipap,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 385, 50% +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nc/ vm,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10/500/40%+5,,<10,<10,<10
+nursecharting|O2 Admin Device,optiplow,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer pertc,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 10 700 40 5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 480, 40%,5",,<10,<10,<10
+nursecharting|O2 Admin Device,90%,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator|trach,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap (18-12),2,<10,<10,<10
+nursecharting|O2 Admin Device,tpiece trach,1,<10,<10,<10
+nursecharting|O2 Admin Device,room ari,,<10,<10,<10
+nursecharting|O2 Admin Device,`room air,,<10,<10,<10
+nursecharting|O2 Admin Device,san/ nc 5l,,<10,<10,<10
+nursecharting|O2 Admin Device,high flow  n/c 50,,<10,<10,<10
+nursecharting|O2 Admin Device,vent.:cpap 10/6,2,<10,<10,<10
+nursecharting|O2 Admin Device,hihj flow,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 8 450 40%+5,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 16, 450, 40%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 100%, +12",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 8/5 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,partial rebrether,,<10,<10,<10
+nursecharting|O2 Admin Device,oximetry,,<10,<10,<10
+nursecharting|O2 Admin Device,other - ambu bag,,<10,<10,<10
+nursecharting|O2 Admin Device,"cipap, vent",,<10,<10,<10
+nursecharting|O2 Admin Device,nl,,<10,<10,<10
+nursecharting|O2 Admin Device,hi -flow,,<10,<10,<10
+nursecharting|O2 Admin Device,non-rebreather/6liters n/c,1,<10,<10,<10
+nursecharting|O2 Admin Device,56,,<10,<10,<10
+nursecharting|O2 Admin Device,ventilatror,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 22 260 p10,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 400, 50%+5",,<10,<10,<10
+nursecharting|O2 Admin Device,bip65ap/cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,hf02,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer (moustache),1,<10,<10,<10
+nursecharting|O2 Admin Device,5 l,1,<10,<10,<10
+nursecharting|O2 Admin Device,rroom air,,<10,<10,<10
+nursecharting|O2 Admin Device,hf 70%,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 35%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,trach/ventiator,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 380, 35%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,other: vent on cpap,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 20/8 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator/track,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow 40l,2,<10,<10,<10
+nursecharting|O2 Admin Device,/cpap10,2,<10,<10,<10
+nursecharting|O2 Admin Device,"50% ac 35 peep 10,380",,<10,<10,<10
+nursecharting|O2 Admin Device,extubated at 0600,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac14520,+5",,<10,<10,<10
+nursecharting|O2 Admin Device,oximizerr,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 20/4 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 22/16,2,<10,<10,<10
+nursecharting|O2 Admin Device,"vent:ac25,350,+10",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 485, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nfnc/nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac16 380p5,,<10,<10,<10
+nursecharting|O2 Admin Device,ac10/300/40%/5,,<10,<10,<10
+nursecharting|O2 Admin Device,off,,<10,<10,<10
+nursecharting|O2 Admin Device,xymizer,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap on vent,2,<10,<10,<10
+nursecharting|O2 Admin Device,40%tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,vemt,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 10-/5 50%,2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 18/4,2,<10,<10,<10
+nursecharting|O2 Admin Device,hf 35 l,,<10,<10,<10
+nursecharting|O2 Admin Device,100%nrb mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,40% cam,,<10,<10,<10
+nursecharting|O2 Admin Device,oxyimisier,,<10,<10,<10
+nursecharting|O2 Admin Device,cpap 5 cm h2o,2,<10,<10,<10
+nursecharting|O2 Admin Device,trah tent,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/cpap 18/7,2,<10,<10,<10
+nursecharting|O2 Admin Device,rz,,<10,<10,<10
+nursecharting|O2 Admin Device,"vent.:ac18,500,+8",,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12?5,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/bipap,2,<10,<10,<10
+nursecharting|O2 Admin Device,trach mist,,<10,<10,<10
+nursecharting|O2 Admin Device,nbipap,2,<10,<10,<10
+nursecharting|O2 Admin Device,ra0.7,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac14, 380%, 50%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,"ac 30, 50 % peep10 570",,<10,<10,<10
+nursecharting|O2 Admin Device,5,,<10,<10,<10
+nursecharting|O2 Admin Device,0.5l,1,<10,<10,<10
+nursecharting|O2 Admin Device,9,,<10,<10,<10
+nursecharting|O2 Admin Device,"ventilator, 50 % c 30 peep 8 350",1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap 12/5/40%,2,<10,<10,<10
+nursecharting|O2 Admin Device,other- high flow o2,,<10,<10,<10
+nursecharting|O2 Admin Device,ac 14 400 40% 5,,<10,<10,<10
+nursecharting|O2 Admin Device,higf flow nc,,<10,<10,<10
+nursecharting|O2 Admin Device,partial-rebreather,,<10,<10,<10
+nursecharting|O2 Admin Device,hi/flo,,<10,<10,<10
+nursecharting|O2 Admin Device,hi flo & nrb,1,<10,<10,<10
+nursecharting|O2 Admin Device,30% tm,,<10,<10,<10
+nursecharting|O2 Admin Device,nrb/hfnc,2,<10,<10,<10
+nursecharting|O2 Admin Device,cpap/ps 15,2,<10,<10,<10
+nursecharting|O2 Admin Device,"hi flow, 25l",2,<10,<10,<10
+nursecharting|O2 Admin Device,bipap(20-5),2,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350,, 355 +5",,<10,<10,<10
+nursecharting|O2 Admin Device,nc/oxymizer,1,<10,<10,<10
+nursecharting|O2 Admin Device,"ac16, 350, 60%, +10",,<10,<10,<10
+nursecharting|O2 Admin Device,hiflow90,2,<10,<10,<10
+nursecharting|O2 Admin Device,vapopern,,<10,<10,<10
+nursecharting|O2 Admin Device,extubated!,,<10,<10,<10
+nursecharting|O2 Admin Device,oxymizer 12 liters,1,<10,<10,<10
+nursecharting|O2 Admin Device,bipap/10/5@ 15l,2,<10,<10,<10
+nursecharting|O2 Admin Device,7,,<10,<10,<10
+nursecharting|O2 Admin Device,"ac12, 400, 60.%, +5",,<10,<10,<10
+nursecharting|O2 Admin Device,other: oxy-mask,1,<10,<10,<10
+nursecharting|O2 Admin Device,ac 16 450 100% +5,,<10,<10,<10
+nursecharting|O2 Admin Device,room sir,,<10,<10,<10
+nursecharting|O2 Admin Device,bipap ( 12/6 ),2,<10,<10,<10
+nursecharting|O2 Admin Device,ventilator - pressure support,1,<10,<10,<10
+nursecharting|O2 Admin Device,hi flow-40,2,<10,<10,<10
+nursecharting|O2 Admin Device,other/tpiece,1,<10,<10,<10
+nursecharting|O2 Admin Device,manual bagging,,<10,<10,<10
+nursecharting|O2 Admin Device,3 l,1,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,venti mask,1,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,ambu bag,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,12,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,8,,<10,<10,<10
+respiratorycharting|Oxygen Delivery Method,oxyhood,,<10,<10,<10

@@ -1,0 +1,154 @@
+table,itemid,label,variable,note,unit_or_fluid_category
+chartevents,220045,Heart Rate,hr,,bpm
+chartevents,220050,Arterial Blood Pressure systolic,sbp,invasive,mmHg
+chartevents,225309,ART BP Systolic,sbp,invasive,mmHg
+chartevents,220051,Arterial Blood Pressure diastolic,dbp,invasive,mmHg
+chartevents,225310,ART BP Diastolic,dbp,invasive,mmHg
+chartevents,220052,Arterial Blood Pressure mean,map,invasive,mmHg
+chartevents,225312,ART BP Mean,map,invasive,mmHg
+chartevents,220179,Non Invasive Blood Pressure systolic,sbp,noninvasive,mmHg
+chartevents,220180,Non Invasive Blood Pressure diastolic,dbp,noninvasive,mmHg
+chartevents,220181,Non Invasive Blood Pressure mean,map,noninvasive,mmHg
+chartevents,220210,Respiratory Rate,rr,,insp/min
+chartevents,224690,Respiratory Rate (Total),rr,,insp/min
+chartevents,220277,O2 saturation pulseoxymetry,spo2,,%
+chartevents,223761,Temperature Fahrenheit,temp,fahrenheit,°F
+chartevents,223762,Temperature Celsius,temp,celsius,°C
+chartevents,220739,GCS - Eye Opening,gcs_eye,,
+chartevents,223900,GCS - Verbal Response,gcs_verbal,,
+chartevents,223901,GCS - Motor Response,gcs_motor,,
+chartevents,228096,Richmond-RAS Scale,rass,,
+chartevents,225664,Glucose finger stick (range 70-100),glucose,fingerstick,None
+chartevents,223835,Inspired O2 Fraction,fio2,,None
+chartevents,220339,PEEP set,peep,,cmH2O
+chartevents,226732,O2 Delivery Device(s),o2_device,,
+chartevents,223849,Ventilator Mode,vent_mode,,
+chartevents,229314,Ventilator Mode (Hamilton),vent_mode,hamilton,
+chartevents,223834,O2 Flow,o2_flow,,L/min
+chartevents,227582,BiPap O2 Flow,o2_flow,,L/min
+chartevents,223758,Code Status,care_limit,,
+chartevents,228687,Code Status.,care_limit,,
+chartevents,226512,Admission Weight (Kg),weight_kg,kg,kg
+chartevents,226531,Admission Weight (lbs.),weight_kg,lbs,None
+chartevents,224639,Daily Weight,weight_kg,kg daily,kg
+chartevents,226730,Height (cm),height_cm,,cm
+chartevents,226499,Hemodialysis Output,rrt_on,chart active,mL
+chartevents,224154,Dialysate Rate,rrt_on,chart active,ml/hr
+chartevents,225183,Current Goal,rrt_on,chart active,mL
+chartevents,227438,Volume not removed,rrt_on,chart active,mL
+chartevents,224191,Hourly Patient Fluid Removal,rrt_on,chart active,mL
+chartevents,225806,Volume In (PD),rrt_on,chart active,mL
+chartevents,225807,Volume Out (PD),rrt_on,chart active,mL
+chartevents,228004,Citrate (ACD-A),rrt_on,chart active,ml/hr
+chartevents,228005,PBP (Prefilter) Replacement Rate,rrt_on,chart active,ml/hr
+chartevents,228006,Post Filter Replacement Rate,rrt_on,chart active,ml/hr
+chartevents,224144,Blood Flow (ml/min),rrt_on,chart active,ml/min
+chartevents,224145,Heparin Dose (per hour),rrt_on,chart active,units
+chartevents,224153,Replacement Rate,rrt_on,chart active,ml/hr
+chartevents,226457,Ultrafiltrate Output,rrt_on,chart active,mL
+chartevents,225965,Peritoneal Dialysis Catheter Status,rrt_on,value 'In use',
+outputevents,226559,Foley,urine,,mL
+outputevents,226560,Void,urine,,mL
+outputevents,226561,Condom Cath,urine,,mL
+outputevents,226584,Ileoconduit,urine,,mL
+outputevents,226563,Suprapubic,urine,,mL
+outputevents,226564,R Nephrostomy,urine,,mL
+outputevents,226565,L Nephrostomy,urine,,mL
+outputevents,226567,Straight Cath,urine,,mL
+outputevents,226557,R Ureteral Stent,urine,,mL
+outputevents,226558,L Ureteral Stent,urine,,mL
+outputevents,227488,GU Irrigant Volume In,urine_irrig,any record in an hour: urine of that hour is NULL and urine_irrig = 1,mL
+outputevents,227489,GU Irrigant/Urine Volume Out,urine_irrig,any record in an hour: urine of that hour is NULL and urine_irrig = 1,mL
+inputevents,221906,Norepinephrine,norepi,,mg
+inputevents,221289,Epinephrine,epi,,mg
+inputevents,221749,Phenylephrine,phenyl,,mg
+inputevents,229630,Phenylephrine (50/250),phenyl,,mg
+inputevents,229632,Phenylephrine (200/250),phenyl,,mg
+inputevents,221662,Dopamine,dopa,,mg
+inputevents,222315,Vasopressin,vasopressin,,units
+inputevents,221653,Dobutamine,dobutamine,,mg
+inputevents,221986,Milrinone,milrinone,,mg
+inputevents,222042,Nicardipine,antihtn,,mg
+inputevents,229624,Nicardipine 40mg/200,antihtn,,mg
+inputevents,229234,Clevidipine (Cleviprex),antihtn,,mg
+inputevents,225153,Labetalol,antihtn,,mg
+inputevents,221429,Esmolol,antihtn,,mg
+inputevents,222051,Nitroprusside,antihtn,,mg
+inputevents,222056,Nitroglycerin,antihtn,,mg
+inputevents,222168,Propofol,sedative,,mg
+inputevents,221668,Midazolam (Versed),sedative,,mg
+inputevents,221385,Lorazepam (Ativan),sedative,,mg
+inputevents,225150,Dexmedetomidine (Precedex),sedative,,mcg
+inputevents,229420,Dexmedetomidine (Precedex),sedative,,mcg
+inputevents,221712,Ketamine,sedative,,mg
+inputevents,221744,Fentanyl,opioid,,mg
+inputevents,225942,Fentanyl (Concentrate),opioid,,mg
+inputevents,225154,Morphine Sulfate,opioid,,mg
+inputevents,221833,Hydromorphone (Dilaudid),opioid,,mg
+inputevents,221555,Cisatracurium,nmb,,mg
+inputevents,229233,Rocuronium,nmb,,mg
+inputevents,222062,Vecuronium,nmb,,mg
+inputevents,223258,Insulin - Regular,insulin,,units
+inputevents,221794,Furosemide (Lasix),diuretic,any row,mg
+inputevents,228340,Furosemide (Lasix) 250/50,diuretic,any row,mg
+inputevents,229639,Bumetanide (Bumex),diuretic,any row,mg
+inputevents,225168,Packed Red Blood Cells,blood,any row,mL
+inputevents,220970,Fresh Frozen Plasma,blood,any row,mL
+inputevents,225170,Platelets,blood,any row,mL
+inputevents,225171,Cryoprecipitate,blood,any row,mL
+inputevents,225166,Potassium Chloride,k_repl,any row,mEq
+inputevents,227522,KCL (Bolus),k_repl,any row,mL
+inputevents,225834,K Phos,k_repl,any row,mmol
+inputevents,222011,Magnesium Sulfate,mg_repl,any row,grams
+inputevents,227523,Magnesium Sulfate (Bolus),mg_repl,any row,mL
+inputevents,220995,Sodium Bicarbonate 8.4%,bicarb,any row,mEq
+inputevents,227533,Sodium Bicarbonate 8.4% (Amp),bicarb,any row,mL
+inputevents,227528,ACD-A Citrate (500ml),fluid,EXCLUDED (CRRT citrate),mL
+inputevents,227529,ACD-A Citrate (1000ml),fluid,EXCLUDED (CRRT citrate),mL
+procedureevents,225792,Invasive Ventilation,vent_on,,None
+procedureevents,225441,Hemodialysis,rrt_on,,None
+procedureevents,225802,Dialysis - CRRT,rrt_on,,None
+procedureevents,225803,Dialysis - CVVHD,rrt_on,,None
+procedureevents,225805,Peritoneal Dialysis,rrt_on,,None
+procedureevents,225809,Dialysis - CVVHDF,rrt_on,,None
+procedureevents,225955,Dialysis - SCUF,rrt_on,,None
+labevents,50813,Lactate,lactate,,Blood / Blood Gas
+labevents,53154,Lactate,lactate,,Blood / Chemistry
+labevents,50912,Creatinine,creat,,Blood / Chemistry
+labevents,52546,Creatinine,creat,,Blood / Chemistry
+labevents,52024,"Creatinine, Whole Blood",creat,blood gas,Blood / Blood Gas
+labevents,51006,Urea Nitrogen,bun,,Blood / Chemistry
+labevents,52647,Urea Nitrogen,bun,,Blood / Chemistry
+labevents,50983,Sodium,na,,Blood / Chemistry
+labevents,52623,Sodium,na,,Blood / Chemistry
+labevents,50824,"Sodium, Whole Blood",na,blood gas,Blood / Blood Gas
+labevents,50971,Potassium,k,,Blood / Chemistry
+labevents,52610,Potassium,k,,Blood / Chemistry
+labevents,50822,"Potassium, Whole Blood",k,blood gas,Blood / Blood Gas
+labevents,50902,Chloride,cl,,Blood / Chemistry
+labevents,52535,Chloride,cl,,Blood / Chemistry
+labevents,50806,"Chloride, Whole Blood",cl,blood gas,Blood / Blood Gas
+labevents,50882,Bicarbonate,hco3,,Blood / Chemistry
+labevents,50803,"Calculated Bicarbonate, Whole Blood",hco3,blood gas,Blood / Blood Gas
+labevents,50931,Glucose,glucose,,Blood / Chemistry
+labevents,52569,Glucose,glucose,,Blood / Chemistry
+labevents,50809,Glucose,glucose,blood gas,Blood / Blood Gas
+labevents,51222,Hemoglobin,hgb,,Blood / Hematology
+labevents,50811,Hemoglobin,hgb,blood gas,Blood / Blood Gas
+labevents,51301,White Blood Cells,wbc,,Blood / Hematology
+labevents,51265,Platelet Count,plt,,Blood / Hematology
+labevents,51237,INR(PT),inr,,Blood / Hematology
+labevents,50885,"Bilirubin, Total",bili,,Blood / Chemistry
+labevents,50862,Albumin,alb,,Blood / Chemistry
+labevents,50960,Magnesium,mg,,Blood / Chemistry
+labevents,50970,Phosphate,phos,,Blood / Chemistry
+labevents,50878,Asparate Aminotransferase (AST),ast,,Blood / Chemistry
+labevents,50861,Alanine Aminotransferase (ALT),alt,,Blood / Chemistry
+labevents,50820,pH,ph,arterial only,Blood / Blood Gas
+labevents,50821,pO2,pao2,arterial only,Blood / Blood Gas
+labevents,50818,pCO2,paco2,arterial only,Blood / Blood Gas
+labevents,50802,Base Excess,be,arterial only,Blood / Blood Gas
+labevents,50808,Free Calcium,ica,,Blood / Blood Gas
+labevents,51624,Free Calcium,ica,,Blood / Chemistry
+labevents,52033,Specimen Type,specimen type,,Blood / Blood Gas
+labevents,50816,Oxygen,fio2,supplement to chartevents 223835,Blood / Blood Gas

@@ -1,0 +1,9 @@
+db,table,itemid,label,variable,unit,note
+mimic,chartevents,224684,Tidal Volume (set),vt_set,mL,
+mimic,chartevents,224688,Respiratory Rate (Set),rr_set,/min,
+eicu,respiratorycharting,,Tidal Volume (set),vt_set,mL,
+eicu,respiratorycharting,,"Set Vt (Servo,LTV)",vt_set,mL,
+eicu,respiratorycharting,,Set Vt (Drager),vt_set,L,mostly recorded in litres; the rule "values above 0 and below 5 are multiplied by 1000" applies to all four eICU vt_set labels
+eicu,respiratorycharting,,Adult Con Setting Set Vt,vt_set,mL,
+eicu,respiratorycharting,,Vent Rate,rr_set,/min,
+eicu,respiratorycharting,,Adult Con Setting Set RR,rr_set,/min,

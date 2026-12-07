@@ -1,0 +1,68 @@
+previous_eventtype,previous_careunit,admit_source,stays
+ED,Emergency Department,emergency,25311
+(none),,direct,7300
+transfer,PACU,operating_room,6212
+admit,Discharge Lounge,operating_room,5415
+transfer,Discharge Lounge,operating_room,1697
+admit,Medicine,ward_or_other_unit,1610
+transfer,Emergency Department Observation,emergency,1101
+admit,Medicine/Cardiology,ward_or_other_unit,1085
+transfer,Medicine,ward_or_other_unit,1077
+transfer,Medicine/Cardiology,ward_or_other_unit,608
+admit,PACU,operating_room,546
+admit,Med/Surg,ward_or_other_unit,497
+transfer,Transplant,ward_or_other_unit,486
+admit,Transplant,ward_or_other_unit,472
+transfer,Med/Surg,ward_or_other_unit,448
+admit,Hematology/Oncology,ward_or_other_unit,347
+transfer,Hematology/Oncology,ward_or_other_unit,345
+admit,Cardiac Surgery,ward_or_other_unit,341
+transfer,Neurology,ward_or_other_unit,321
+admit,Emergency Department Observation,emergency,320
+admit,Neurology,ward_or_other_unit,286
+transfer,Vascular,ward_or_other_unit,280
+admit,Med/Surg/Trauma,ward_or_other_unit,268
+admit,Vascular,ward_or_other_unit,259
+transfer,Med/Surg/Trauma,ward_or_other_unit,248
+admit,Medicine/Cardiology Intermediate,ward_or_other_unit,237
+transfer,Hematology/Oncology Intermediate,ward_or_other_unit,216
+transfer,Surgery/Trauma,ward_or_other_unit,211
+discharge,UNKNOWN,direct,210
+admit,Surgery/Trauma,ward_or_other_unit,182
+transfer,Medicine/Cardiology Intermediate,ward_or_other_unit,180
+transfer,Med/Surg/GYN,ward_or_other_unit,176
+admit,Med/Surg/GYN,ward_or_other_unit,152
+transfer,Cardiac Surgery,ward_or_other_unit,143
+transfer,Surgery,ward_or_other_unit,132
+admit,Hematology/Oncology Intermediate,ward_or_other_unit,128
+admit,Cardiology Surgery Intermediate,ward_or_other_unit,126
+admit,Surgery,ward_or_other_unit,103
+transfer,Medical/Surgical (Gynecology),ward_or_other_unit,102
+transfer,Surgery/Pancreatic/Biliary/Bariatric,ward_or_other_unit,101
+transfer,Labor & Delivery,ward_or_other_unit,83
+admit,Surgery/Pancreatic/Biliary/Bariatric,ward_or_other_unit,75
+admit,Labor & Delivery,ward_or_other_unit,69
+admit,Medical/Surgical (Gynecology),ward_or_other_unit,66
+transfer,Cardiology Surgery Intermediate,ward_or_other_unit,61
+transfer,Surgery/Vascular/Intermediate,ward_or_other_unit,57
+admit,Nursery,ward_or_other_unit,48
+admit,Observation,ward_or_other_unit,44
+admit,Surgery/Vascular/Intermediate,ward_or_other_unit,42
+admit,Cardiology,ward_or_other_unit,35
+transfer,Nursery,ward_or_other_unit,31
+transfer,Obstetrics (Postpartum & Antepartum),ward_or_other_unit,27
+admit,Thoracic Surgery,ward_or_other_unit,25
+transfer,Thoracic Surgery,ward_or_other_unit,21
+transfer,Cardiology,ward_or_other_unit,16
+transfer,Obstetrics Antepartum,ward_or_other_unit,13
+transfer,Surgical Intermediate,ward_or_other_unit,13
+admit,Surgical Intermediate,ward_or_other_unit,12
+transfer,Obstetrics Postpartum,ward_or_other_unit,11
+admit,Obstetrics (Postpartum & Antepartum),ward_or_other_unit,<10
+transfer,Observation,ward_or_other_unit,<10
+admit,Obstetrics Antepartum,ward_or_other_unit,<10
+admit,Oncology,ward_or_other_unit,<10
+admit,Unknown,ward_or_other_unit,<10
+admit,Obstetrics Postpartum,ward_or_other_unit,<10
+transfer,Oncology,ward_or_other_unit,<10
+transfer,UNKNOWN,ward_or_other_unit,<10

@@ -1,0 +1,198 @@
+treatmentstring,class,rows,stays,hospitals
+pulmonary|ventilation and oxygenation|mechanical ventilation,vent_invasive,117481,34059,188
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|nasal cannula,oxygen,33957,13926,161
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%),oxygen,30013,9049,163
+pulmonary|ventilation and oxygenation|non-invasive ventilation,niv,24903,12383,184
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%),oxygen,20197,7260,167
+renal|dialysis|hemodialysis,rrt,16916,5110,143
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%),oxygen,11963,4116,166
+pulmonary|ventilation and oxygenation|mechanical ventilation|assist controlled,vent_invasive,11265,3149,99
+pulmonary|ventilation and oxygenation|mechanical ventilation|tidal volume 6-10 ml/kg,vent_invasive,7370,1279,53
+pulmonary|ventilation and oxygenation|non-invasive ventilation|face mask,niv,6313,2671,160
+pulmonary|ventilation and oxygenation|mechanical ventilation|volume controlled,vent_invasive,6192,1889,79
+renal|dialysis|C V V H D,rrt,5563,1138,77
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|40-50%,oxygen,5370,1401,92
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|>90%,oxygen,4860,1719,129
+renal|dialysis|hemodialysis|for chronic renal failure,rrt,4526,1383,119
+cardiovascular|intravenous fluid|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,4490,1733,118
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|reduce FIO2 as tolerated,oxygen,4164,1245,80
+hematology|coagulation and platelets|blood product administration|fresh frozen plasma,transfusion,4133,1199,133
+hematology|red blood cell disorders|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,3615,1133,127
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|25-30%,oxygen,3407,1168,70
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|face mask,oxygen,3402,1394,121
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|reduce FIO2 as tolerated,oxygen,3380,1024,85
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|50-60%,oxygen,3295,892,88
+cardiovascular|intravenous fluid|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,3238,1115,107
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|30-40%,oxygen,3068,948,75
+surgery|pulmonary therapies|mechanical ventilation,vent_invasive,3063,1559,104
+renal|dialysis|hemodialysis|for acute renal failure,rrt,3034,668,104
+hematology|red blood cell disorders|blood product administration|packed red blood cells,transfusion,2941,959,126
+pulmonary|ventilation and oxygenation|mechanical ventilation|pressure controlled,vent_invasive,2754,537,62
+hematology|coagulation and platelets|blood product administration|platelet concentrate,transfusion,2517,602,104
+pulmonary|ventilation and oxygenation|mechanical ventilation|pressure support,vent_invasive,2296,499,39
+renal|dialysis|insertion of venous catheter for hemodialysis,rrt_access(not counted),2292,595,97
+cardiovascular|intravenous fluid|blood product administration|packed red blood cells,transfusion,2267,847,117
+pulmonary|ventilation and oxygenation|mechanical ventilation|synchronized intermittent,vent_invasive,2131,992,32
+hematology|coagulation and platelets|blood product administration|packed red blood cells,transfusion,2109,597,115
+cardiovascular|intravenous fluid|blood product administration|fresh frozen plasma,transfusion,2060,586,93
+pulmonary|ventilation and oxygenation|mechanical ventilation|non-invasive ventilation,niv,1948,984,85
+hematology|red blood cell disorders|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,1882,630,113
+hematology|red blood cell disorders|blood product administration,transfusion,1769,666,110
+gastrointestinal|intravenous fluid administration|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,1717,677,120
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|face mask,oxygen,1651,642,92
+hematology|coagulation and platelets|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,1639,458,89
+gastrointestinal|intravenous fluid administration|blood product administration|packed red blood cells,transfusion,1612,700,125
+gastrointestinal|intravenous fluid administration|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,1552,640,115
+renal|dialysis|C V V H,rrt,1550,330,44
+renal|dialysis|hemodialysis|emergent,rrt,1548,580,109
+hematology|red blood cell disorders|blood product administration|fresh frozen plasma,transfusion,1500,371,87
+gastrointestinal|intravenous fluid administration|blood product administration|fresh frozen plasma,transfusion,1396,458,109
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|non-rebreather mask,oxygen,1394,698,110
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|face mask,oxygen,1349,532,113
+gastrointestinal|intravenous fluid administration|blood product administration,transfusion,1335,769,118
+cardiovascular|intravenous fluid|blood product administration|platelet concentrate,transfusion,1214,320,65
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|trach collar,oxygen,1151,316,59
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|trach collar,oxygen,1150,272,55
+renal|procedures/radiology|insertion of venous catheter for hemodialysis,rrt_access(not counted),1087,288,78
+hematology|coagulation and platelets|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,1036,327,80
+cardiovascular|shock|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,980,409,71
+cardiovascular|intravenous fluid|blood product administration,transfusion,964,383,102
+hematology|coagulation and platelets|blood product administration,transfusion,912,354,83
+cardiovascular|shock|blood product administration,transfusion,873,295,76
+cardiovascular|shock|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,859,326,76
+cardiovascular|shock|blood product administration|packed red blood cells,transfusion,832,254,59
+hematology|red blood cell disorders|blood product administration|platelet concentrate,transfusion,795,193,63
+renal|dialysis|insertion of venous catheter for hemodialysis|percutaneous catheter,rrt_access(not counted),775,189,46
+cardiovascular|shock|blood product administration|fresh frozen plasma,transfusion,763,219,65
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|80-90%,oxygen,724,244,62
+surgery|pulmonary therapies|oxygen therapy (40% to 60%),oxygen,715,315,54
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|60-70%,oxygen,685,212,50
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|70-80%,oxygen,658,211,58
+renal|dialysis|peritoneal dialysis,rrt,634,199,70
+surgery|pulmonary therapies|oxygen therapy (< 40%)|nasal cannula,oxygen,631,358,64
+pulmonary|ventilation and oxygenation|mechanical ventilation|non-invasive ventilation|face mask,niv,603,302,59
+pulmonary|ventilation and oxygenation|mechanical ventilation|tidal volume < 6 ml/kg,vent_invasive,581,126,29
+renal|procedures/radiology|insertion of venous catheter for hemodialysis|percutaneous catheter,rrt_access(not counted),537,123,33
+surgery|intravenous fluids / electrolytes|blood product administration|packed red blood cells,transfusion,494,146,39
+gastrointestinal|intravenous fluid administration|blood product administration|platelet concentrate,transfusion,491,125,48
+toxicology|drug overdose|mechanical ventilation,vent_invasive,468,203,81
+pulmonary|ventilation and oxygenation|non-invasive ventilation|nasal mask,niv,458,173,61
+surgery|intravenous fluids / electrolytes|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,436,173,50
+surgery|intravenous fluids / electrolytes|blood product administration|fresh frozen plasma,transfusion,401,104,36
+surgery|intravenous fluids / electrolytes|blood product administration,transfusion,362,122,38
+cardiovascular|shock|blood product administration|platelet concentrate,transfusion,352,101,35
+hematology|coagulation and platelets|blood product administration|cryoprecipitate,transfusion,348,78,36
+renal|dialysis|peritoneal dialysis|for chronic renal failure,rrt,344,104,47
+pulmonary|ventilation and oxygenation|mechanical ventilation|permissive hypercapnea,vent_invasive,340,54,13
+surgery|intravenous fluids / electrolytes|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,280,91,33
+renal|dialysis|ultrafiltration (fluid removal only),rrt,277,86,35
+renal|electrolyte correction|treatment of hyperkalemia|dialysis,rrt,260,112,44
+surgery|pulmonary therapies|mechanical ventilation|assist controlled,vent_invasive,253,126,30
+surgery|pulmonary therapies|oxygen therapy (< 40%),oxygen,229,118,42
+surgery|intravenous fluids / electrolytes|blood product administration|platelet concentrate,transfusion,221,59,27
+burns/trauma|intravenous fluids|blood product administration|fresh frozen plasma,transfusion,206,42,22
+surgery|pulmonary therapies|oxygen therapy (> 60%),oxygen,203,75,34
+cardiovascular|intravenous fluid|blood product administration|cryoprecipitate,transfusion,190,39,20
+renal|intravenous fluid|blood product administration,transfusion,185,42,25
+renal|dialysis|insertion of venous catheter for hemodialysis|tunneled catheter,rrt_access(not counted),176,42,28
+pulmonary|ventilation and oxygenation|mechanical ventilation|volume assured,vent_invasive,162,49,14
+surgery|pulmonary therapies|non-invasive ventilation,niv,154,88,40
+renal|procedures/radiology|insertion of venous catheter for hemodialysis|tunneled catheter,rrt_access(not counted),148,30,18
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|non-rebreather mask,oxygen,145,58,32
+burns/trauma|intravenous fluids|blood product administration|packed red blood cells,transfusion,135,30,16
+hematology|coagulation and platelets|blood product administration|cryo-poor plasma,transfusion,134,20,12
+burns/trauma|intravenous fluids|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,134,42,24
+hematology|red blood cell disorders|blood product administration|cryoprecipitate,transfusion,131,32,20
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|non-rebreather mask,oxygen,121,79,42
+burns/trauma|intravenous fluids|blood product administration|platelet concentrate,transfusion,118,22,10
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|trach collar,oxygen,117,65,21
+burns/trauma|intravenous fluids|blood product administration,transfusion,113,39,21
+gastrointestinal|intravenous fluid administration|blood product administration|cryoprecipitate,transfusion,104,20,15
+renal|intravenous fluid|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,104,42,25
+burns/trauma|intravenous fluids|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,93,26,16
+cardiovascular|shock|blood product administration|cryoprecipitate,transfusion,87,29,13
+toxicology|drug overdose|mechanical ventilation|assist controlled,vent_invasive,86,31,20
+renal|intravenous fluid|blood product administration|packed red blood cells|transfusion of > 2 units prbc's,transfusion,83,30,18
+hematology|coagulation and platelets|blood product administration|coagulation factors,transfusion,82,20,10
+renal|intravenous fluid|blood product administration|packed red blood cells,transfusion,82,25,17
+renal|intravenous fluid|blood product administration|fresh frozen plasma,transfusion,78,25,17
+surgery|pulmonary therapies|mechanical ventilation|volume controlled,vent_invasive,74,55,22
+surgery|pulmonary therapies|oxygen therapy (40% to 60%)|face mask,oxygen,68,41,18
+renal|procedures/radiology|arteriovenous shunt for renal dialysis,rrt_access(not counted),64,23,18
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|heliox,oxygen,62,18,13
+toxicology|drug overdose|mechanical ventilation|tidal volume 6-10 ml/kg,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (40% to 60%)|40-50%,oxygen,59,25,15
+surgery|pulmonary therapies|mechanical ventilation|synchronized intermittent,vent_invasive,59,25,10
+cardiovascular|intravenous fluid|blood product administration|cryo-poor plasma,transfusion,55,15,9
+renal|intravenous fluid|blood product administration|platelet concentrate,transfusion,<10,<10,<10
+pulmonary|ventilation and oxygenation|oxygen therapy (< 40%)|face tent,oxygen,55,19,12
+endocrine|electrolyte correction|treatment of hyperkalemia|dialysis,rrt,52,27,23
+renal|dialysis|ultrafiltration (fluid removal only)|for acute renal failure,rrt,49,19,11
+renal|dialysis|SLED,rrt,46,12,5
+burns/trauma|intravenous fluids|blood product administration|cryoprecipitate,transfusion,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (> 60%)|>90%,oxygen,46,27,12
+pulmonary|ventilation and oxygenation|oxygen therapy (40% to 60%)|face tent,oxygen,45,24,17
+endocrine|intravenous fluid administration|blood product administration,transfusion,<10,<10,<10
+pulmonary|ventilation and oxygenation|mechanical ventilation|tidal volume > 10 ml/kg,vent_invasive,<10,<10,<10
+surgery|intravenous fluids / electrolytes|blood product administration|cryoprecipitate,transfusion,42,14,9
+gastrointestinal|intravenous fluid administration|blood product administration|cryo-poor plasma,transfusion,<10,<10,<10
+renal|dialysis|arteriovenous shunt for renal dialysis,rrt_access(not counted),37,14,13
+renal|dialysis|ultrafiltration (fluid removal only)|emergent,rrt,34,13,10
+surgery|pulmonary therapies|oxygen therapy (< 40%)|trach collar,oxygen,33,11,10
+hematology|red blood cell disorders|blood product administration|cryo-poor plasma,transfusion,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|tidal volume 6-10 ml/kg,vent_invasive,31,18,10
+pulmonary|ventilation and oxygenation|mechanical ventilation|non-invasive ventilation|nasal mask,niv,31,11,7
+renal|dialysis|ultrafiltration (fluid removal only)|for chronic renal failure,rrt,<10,<10,<10
+surgery|pulmonary therapies|non-invasive ventilation|face mask,niv,31,20,12
+surgery|pulmonary therapies|oxygen therapy (40% to 60%)|50-60%,oxygen,30,13,12
+surgery|pulmonary therapies|oxygen therapy (< 40%)|30-40%,oxygen,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|pressure support,vent_invasive,28,11,5
+surgery|intravenous fluids / electrolytes|blood product administration|cryo-poor plasma,transfusion,<10,<10,<10
+pulmonary|ventilation and oxygenation|oxygen therapy (> 60%)|face tent,oxygen,<10,<10,<10
+toxicology|drug overdose|non-invasive ventilation,niv,23,15,13
+surgery|pulmonary therapies|mechanical ventilation|tidal volume < 6 ml/kg,vent_invasive,<10,<10,<10
+cardiovascular|shock|blood product administration|cryo-poor plasma,transfusion,<10,<10,<10
+cardiovascular|intravenous fluid|blood product administration|coagulation factors,transfusion,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|permissive hypercapnea,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (< 40%)|25-30%,oxygen,<10,<10,<10
+renal|dialysis|peritoneal dialysis|emergent,rrt,<10,<10,<10
+burns/trauma|intravenous fluids|blood product administration|coagulation factors,transfusion,<10,<10,<10
+toxicology|drug overdose|mechanical ventilation|volume controlled,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (> 60%)|non-rebreather mask,oxygen,14,11,4
+cardiovascular|shock|blood product administration|coagulation factors,transfusion,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (> 60%)|face mask,oxygen,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (< 40%)|face mask,oxygen,<10,<10,<10
+cardiovascular|intravenous fluid|blood product administration|packed red blood cells|transfusion of  0 negative prbc's,transfusion,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|non-invasive ventilation,niv,<10,<10,<10
+hematology|red blood cell disorders|blood product administration|packed red blood cells|transfusion of  0 negative prbc's,transfusion,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|pressure controlled,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|non-invasive ventilation|face mask,niv,<10,<10,<10
+toxicology|drug overdose|mechanical ventilation|pressure support,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (40% to 60%)|face tent,oxygen,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|tidal volume > 10 ml/kg,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|non-invasive ventilation|nasal mask,niv,<10,<10,<10
+endocrine|intravenous fluid administration|blood product administration|platelet concentrate,transfusion,<10,<10,<10
+renal|dialysis|peritoneal dialysis|for acute renal failure,rrt,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (40% to 60%)|trach collar,oxygen,<10,<10,<10
+renal|intravenous fluid|blood product administration|coagulation factors,transfusion,<10,<10,<10
+surgery|intravenous fluids / electrolytes|blood product administration|coagulation factors,transfusion,<10,<10,<10
+gastrointestinal|intravenous fluid administration|blood product administration|packed red blood cells|transfusion of  0 negative prbc's,transfusion,<10,<10,<10
+hematology|coagulation and platelets|blood product administration|packed red blood cells|transfusion of  0 negative prbc's,transfusion,<10,<10,<10
+renal|dialysis|peritoneal dialysis|with cannula placement,rrt,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (40% to 60%)|non-rebreather mask,oxygen,<10,<10,<10
+toxicology|drug overdose|non-invasive ventilation|face mask,niv,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (< 40%)|face tent,oxygen,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (> 60%)|80-90%,oxygen,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (< 40%)|non-rebreather mask,oxygen,<10,<10,<10
+endocrine|intravenous fluid administration|blood product administration|packed red blood cells|transfusion of 1-2 units prbc's,transfusion,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (> 60%)|70-80%,oxygen,<10,<10,<10
+toxicology|drug overdose|mechanical ventilation|permissive hypercapnea,vent_invasive,<10,<10,<10
+hematology|red blood cell disorders|blood product administration|coagulation factors,transfusion,<10,<10,<10
+toxicology|drug overdose|mechanical ventilation|synchronized intermittent,vent_invasive,<10,<10,<10
+surgery|pulmonary therapies|oxygen therapy (> 60%)|60-70%,oxygen,<10,<10,<10
+endocrine|intravenous fluid administration|blood product administration|fresh frozen plasma,transfusion,<10,<10,<10
+surgery|pulmonary therapies|mechanical ventilation|non-invasive ventilation|nasal mask,niv,<10,<10,<10
+endocrine|intravenous fluid administration|blood product administration|packed red blood cells,transfusion,<10,<10,<10
+toxicology|drug overdose|mechanical ventilation|volume assured,vent_invasive,<10,<10,<10
+surgery|intravenous fluids / electrolytes|blood product administration|packed red blood cells|transfusion of  0 negative prbc's,transfusion,<10,<10,<10
+toxicology|drug overdose|mechanical ventilation|pressure controlled,vent_invasive,<10,<10,<10

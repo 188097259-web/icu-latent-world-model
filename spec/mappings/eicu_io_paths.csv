@@ -1,0 +1,376 @@
+cellpath,celllabel,class,rows,stays,hospitals,median_ml
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine,Urine,urine,3300489,145186,199,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|URINE CATHETER,URINE CATHETER,urine,406364,11578,13,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS IVF,NS IVF,fluid,392469,16022,17,60.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS ,NS ,fluid,293650,10277,23,20.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Indwelling/Continuous Ure,Urinary Catheter Output: Indwelling/Continuous Ure,urine,261045,9396,16,77.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-0.9 %  sodium chloride infusion,Volume (mL)-0.9 %  sodium chloride infusion,fluid,167973,4463,4,20.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Crystalloids,Crystalloids,fluid,154667,2266,8,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-0.9 % sodium chloride solution,Volume (mL)-0.9 % sodium chloride solution,fluid,127009,4275,6,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5NS ,D5NS ,fluid,70149,2126,18,30.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D51/2NS IVF,D51/2NS IVF,fluid,56182,3180,16,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|pRBCs,pRBCs,blood,54774,17575,134,300.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-0.45 % sodium chloride solution,Volume (mL)-0.45 % sodium chloride solution,fluid,52652,974,6,6.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.9% infusion,Volume (mL)-sodium chloride 0.9% infusion,fluid,47439,7762,12,291.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|LR ,LR ,fluid,41948,2473,20,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|1/2NS IVF,1/2NS IVF,fluid,35395,1696,16,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Voided Amount,Voided Amount,urine,34967,2200,3,300.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5W,D5W,fluid,32424,1236,18,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Dialysis (ml)|Out,Out,dialysis,29972,4794,95,277.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS b IVF,NS b IVF,fluid,29966,1711,16,10.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W ,D5W ,fluid,26428,796,17,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|LR IVF,LR IVF,fluid,23285,1801,17,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5NS IVF,D5NS IVF,fluid,22948,1201,15,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|FFP,FFP,blood,16597,5209,112,293.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5 0.45 NS ,D5 0.45 NS ,fluid,16357,777,17,66.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-lactated ringers infusion,Volume (mL)-lactated ringers infusion,fluid,16284,651,4,20.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-lactated ringers infusion,Volume (mL)-lactated ringers infusion,fluid,15953,1991,18,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-0.45 % sodium chloride infusion,Volume (mL)-0.45 % sodium chloride infusion,fluid,15020,469,4,20.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Foley cath,Foley cath,urine,14854,289,8,120.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Count,Urine Count,urine_count_or_shift_total(excluded),13250,3106,18,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|0.45 NS ,0.45 NS ,fluid,12070,737,19,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 5 %-0.45 % sodium chloride infusion,Volume (mL)-dextrose 5 %-0.45 % sodium chloride infusion,fluid,10144,438,4,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.9% NaCl infusion,Volume (mL)-dextrose 5 % and 0.9% NaCl infusion,fluid,9855,403,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D10W,D10W,fluid,8954,376,17,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Dialysis (ml)|In,In,dialysis,8865,1973,67,366.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Platelets,Platelets,blood,8571,3668,107,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % / sodium chloride 0.45% infusion,Volume (mL)-dextrose 5 % / sodium chloride 0.45% infusion,fluid,8506,1572,12,175.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.45% NaCl infusion,Volume (mL)-dextrose 5 % and 0.45% NaCl infusion,fluid,8124,386,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 5 % solution,Volume (mL)-dextrose 5 % solution,fluid,7122,170,3,50.0
+"flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|CRRT Actual Pt Fluid Removed (""C"")","CRRT Actual Pt Fluid Removed (""C"")",dialysis,7066,72,1,248.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 %-0.9 % sodium chloride infusion,Volume (mL)-dextrose 5 %-0.9 % sodium chloride infusion,fluid,6854,294,6,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 5 %-0.9 % sodium chloride infusion,Volume (mL)-dextrose 5 %-0.9 % sodium chloride infusion,fluid,6708,233,3,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter,Output (mL)-Urethral Catheter,urine,6064,311,7,175.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume-Transfuse red blood cells,Volume-Transfuse red blood cells,blood,5841,2098,12,325.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS,NS,fluid,5733,620,7,116.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % solution,Volume (mL)-dextrose 5 % solution,fluid,5352,239,6,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Occurrence,Urine Occurrence,urine_count_or_shift_total(excluded),5197,601,3,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS,NS,fluid,5149,430,11,121.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Foley,Foley,urine,5030,254,8,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex 16 Fr.,Output (mL)-Urethral Catheter Non-latex 16 Fr.,urine,4858,256,7,170.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex 14 Fr.,Output (mL)-Urethral Catheter Latex 14 Fr.,urine,4630,193,5,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 %-0.45 % sodium chloride infusion,Volume (mL)-dextrose 5 %-0.45 % sodium chloride infusion,fluid,4274,246,6,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex 16 Fr.,Output (mL)-Urethral Catheter Latex 16 Fr.,urine,3898,182,7,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Temperature probe 14 Fr.,Output (mL)-Urethral Catheter Latex;Temperature probe 14 Fr.,urine,3442,66,1,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter 16 Fr.,Output (mL)-Urethral Catheter 16 Fr.,urine,3428,182,7,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS 0.9% Volume,NS 0.9% Volume,fluid,3334,513,3,254.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS KVO,NS KVO,fluid,3226,77,8,10.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-External Urinary Catheter,Output (mL)-External Urinary Catheter,urine,3162,315,5,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5 LR ,D5 LR ,fluid,3150,162,16,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Indwelling/Continuous Sup,Urinary Catheter Output: Indwelling/Continuous Sup,urine,3002,124,13,110.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W  w/150 mEq NaHCO3 1000 ml,D5W  w/150 mEq NaHCO3 1000 ml,fluid,2924,207,12,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 10 % infusion,Volume (mL)-dextrose 10 % infusion,fluid,2924,96,3,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|0.9 NS_c,0.9 NS_c,fluid,2867,625,1,229.0
+"flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine, void:","Urine, void:",urine,2800,152,1,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|CRRT Out,CRRT Out,dialysis,2650,28,2,120.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Straight-tip 16 Fr.,Output (mL)-Urethral Catheter Straight-tip 16 Fr.,urine,2605,102,6,150.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.9 % 1,000 mL IV bolus","Volume (mL)-sodium chloride 0.9 % 1,000 mL IV bolus",fluid,2455,1027,6,1000.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe 14 Fr.,Output (mL)-Urethral Catheter Temperature probe 14 Fr.,urine,2453,76,3,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex 14 Fr.,Output (mL)-Urethral Catheter Non-latex 14 Fr.,urine,2413,108,6,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % infusion,Volume (mL)-dextrose 5 % infusion,fluid,2311,548,11,379.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe 16 Fr.,Output (mL)-Urethral Catheter Temperature probe 16 Fr.,urine,2297,74,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride (NORMAL SALINE) 0.9 % bolus 500 mL,Volume (mL)-sodium chloride (NORMAL SALINE) 0.9 % bolus 500 mL,fluid,2165,1170,12,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter 14 Fr.,Output (mL)-Urethral Catheter 14 Fr.,urine,2060,75,5,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS c IVF,NS c IVF,fluid,2054,148,12,10.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter Latex;Straight-tip 14 Fr.,urine,2045,61,4,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Mixed Urine/Stool Volume,Mixed Urine/Stool Volume,urine_like(unmapped),2018,536,3,350.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|foley,foley,urine,1974,118,8,180.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output-Foley,Urine Output-Foley,urine,1920,132,5,400.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Straight-tip 14 Fr.,Output (mL)-Urethral Catheter Straight-tip 14 Fr.,urine,1920,72,3,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume (ml)-Transfuse - Leukoreduced Packed RBCs,Volume (ml)-Transfuse - Leukoreduced Packed RBCs,blood,1835,415,6,300.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume-Transfuse plasma,Volume-Transfuse plasma,blood,1748,605,17,304.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-External Urethral Device Condom catheter,Output (mL)-External Urethral Device Condom catheter,urine,1741,179,9,275.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|CRRT - UF removed,CRRT - UF removed,dialysis,1722,28,4,168.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Straight/Intermittent Ure,Urinary Catheter Output: Straight/Intermittent Ure,urine,1720,291,15,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.9 % 500 mL IV bolus,Volume (mL)-sodium chloride 0.9 % 500 mL IV bolus,fluid,1691,801,6,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % / sodium chloride 0.9% infusion,Volume (mL)-dextrose 5 % / sodium chloride 0.9% infusion,fluid,1684,388,12,556.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 10 % infusion,Volume (mL)-dextrose 10 % infusion,fluid,1598,141,15,40.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Indwelling/Continuous Ext,Urinary Catheter Output: Indwelling/Continuous Ext,urine,1586,61,9,76.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5LR IVF,D5LR IVF,fluid,1565,83,13,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D10,D10,fluid,1560,84,12,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|CONDOM CATHETER OUTPUT,CONDOM CATHETER OUTPUT,urine,1415,145,8,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Plasmalyte ,Plasmalyte ,fluid,1402,61,2,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex,Output (mL)-Urethral Catheter Latex,urine,1391,70,6,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Straight-tip,Output (mL)-Urethral Catheter Straight-tip,urine,1388,56,4,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Condom Catheter,Condom Catheter,urine,1371,107,3,225.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-albumin human 5 % injection 12.5 g,Volume (mL)-albumin human 5 % injection 12.5 g,fluid,1337,644,8,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe 14 Fr.,Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe 14 Fr.,urine,1306,19,1,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urinary Catheter Indwelling,Output (mL)-Urinary Catheter Indwelling,urine,1303,51,11,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume-Transfuse platelet pheresis,Volume-Transfuse platelet pheresis,blood,1276,399,12,240.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex,Output (mL)-Urethral Catheter Non-latex,urine,1268,87,6,213.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe,Output (mL)-Urethral Catheter Temperature probe,urine,1259,42,4,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|SN Urine Output(ml),SN Urine Output(ml),urine_like(unmapped),1233,611,14,190.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W  w/150 mEq NaHCO3,D5W  w/150 mEq NaHCO3,fluid,1191,94,15,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 3 % solution,Volume (mL)-sodium chloride 3 % solution,fluid,1187,89,4,40.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride (hypertonic) 3 % solution,Volume (mL)-sodium chloride (hypertonic) 3 % solution,fluid,1179,28,3,60.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Albumin 5%,Albumin 5%,fluid,1149,474,4,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 25 % injection 25 g,Volume (mL)-albumin human 25 % injection 25 g,fluid,1145,331,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.45 % infusion,Volume (mL)-sodium chloride 0.45 % infusion,fluid,1107,276,11,546.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride (NORMAL SALINE) 0.9 % bolus 1,000 mL","Volume (mL)-sodium chloride (NORMAL SALINE) 0.9 % bolus 1,000 mL",fluid,1101,779,12,1000.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D10W,D10W,fluid,1070,55,11,30.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 5 % injection 12.5 g,Volume (mL)-albumin human 5 % injection 12.5 g,fluid,998,367,3,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output (mL)-Urethral Catheter,Urine Output (mL)-Urethral Catheter,urine,988,37,6,120.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|CRRT- UF removed,CRRT- UF removed,dialysis,988,14,4,156.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output-foley,Urine Output-foley,urine,953,70,5,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-albumin human (SPA) 25 % injection 12.5 g,Volume (mL)-albumin human (SPA) 25 % injection 12.5 g,fluid,907,261,12,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output (mL)-Urethral Catheter ,Urine Output (mL)-Urethral Catheter ,urine,881,13,4,84.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-albumin human (SPA) 25 % injection 25 g,Volume (mL)-albumin human (SPA) 25 % injection 25 g,fluid,867,371,12,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Straight Cath,Straight Cath,urine,857,343,5,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Crystalloid,Crystalloid,fluid,829,779,7,1200.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D51/4NS IVF,D51/4NS IVF,fluid,820,47,9,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output Amt-Urinary Catheter,Output Amt-Urinary Catheter,urine,819,41,2,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D10NS,D10NS,fluid,811,17,4,45.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-albumin human 5 % injection 25 g,Volume (mL)-albumin human 5 % injection 25 g,fluid,807,391,11,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Straight-tip 16 Fr.,Output (mL)-Urethral Catheter Latex;Straight-tip 16 Fr.,urine,803,23,4,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Coude Urethral 16 Fr.,Urinary Catheter Output: Coude Urethral 16 Fr.,urine,781,26,11,101.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-SODIUM CHLORIDE 0.9 % IV SOLN Pyxis Override,Volume (mL)-SODIUM CHLORIDE 0.9 % IV SOLN Pyxis Override,fluid,743,429,10,162.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS + ADD,NS + ADD,fluid,743,70,1,18.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urinary Catheter  Indwelling,Output (mL)-Urinary Catheter  Indwelling,urine,739,16,2,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Urethral,Urinary Catheter Output: Urethral,urine,727,56,11,94.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|1/2 NS,1/2 NS,fluid,702,72,4,21.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output Amt-Urinary Catheter ,Output Amt-Urinary Catheter ,urine,696,16,2,93.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.9 % bolus 1,000 mL","Volume (mL)-sodium chloride 0.9 % bolus 1,000 mL",fluid,687,330,3,1000.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Albumin 25%,Albumin 25%,fluid,686,180,4,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS bolus,NS bolus,fluid,642,290,13,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % in lactated ringers infusion,Volume (mL)-dextrose 5 % in lactated ringers infusion,fluid,623,36,4,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output (mL)-Urethral Catheter  ,Urine Output (mL)-Urethral Catheter  ,urine,620,12,2,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Coude Urethral 14 Fr.,Urinary Catheter Output: Coude Urethral 14 Fr.,urine,619,13,5,90.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Coude Urethral 18 Fr.,Urinary Catheter Output: Coude Urethral 18 Fr.,urine,595,15,5,102.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.9 % bolus 500 mL,Volume (mL)-sodium chloride 0.9 % bolus 500 mL,fluid,582,370,4,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Lactated Ringers Volume,Lactated Ringers Volume,fluid,574,203,3,421.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 5 % solution 250 mL,Volume (mL)-albumin human 5 % solution 250 mL,fluid,574,235,1,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|1/2 NS,1/2 NS,fluid,557,56,8,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS Bolus,NS Bolus,fluid,552,230,14,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Double-lumen 16 Fr.,Output (mL)-Urethral Catheter Double-lumen 16 Fr.,urine,552,44,4,175.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.9 % 1,000 mL infusion","Volume (mL)-sodium chloride 0.9 % 1,000 mL infusion",fluid,551,48,9,75.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.9 % 1,000 mL infusion","Volume (mL)-sodium chloride 0.9 % 1,000 mL infusion",fluid,551,10,3,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|LR,LR,fluid,548,58,10,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % / lactated ringers infusion,Volume (mL)-dextrose 5 % / lactated ringers infusion,fluid,541,124,10,608.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Urethral 16 Fr.,Urinary Catheter Output: Urethral 16 Fr.,urine,525,32,8,78.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/30 mmol (as PO4) KPO4 500 ml,NS  w/30 mmol (as PO4) KPO4 500 ml,fluid,498,64,2,83.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 5 % in lactated ringers infusion,Volume (mL)-dextrose 5 % in lactated ringers infusion,fluid,485,23,3,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter Non-latex;Temperature probe 16 Fr.,urine,480,26,2,48.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 5 % injection 25 g,Volume (mL)-albumin human 5 % injection 25 g,fluid,476,164,3,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W,D5W,fluid,471,31,8,100.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.45 % 1,000 mL infusion","Volume (mL)-sodium chloride 0.45 % 1,000 mL infusion",fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 01],Output (mL)-Urethral Catheter [name removed 01],urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume-Transfuse cryoprecipitate,Volume-Transfuse cryoprecipitate,blood,428,112,5,110.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 02] Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,Output (mL)-Urethral Catheter [name removed 02] Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5 1/2NS,D5 1/2NS,fluid,425,81,1,96.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 03] Latex;Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 03] Latex;Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 150 mEq infusion","Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 150 mEq infusion",fluid,412,73,10,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Temperature probe;Straight-tip;Triple-lumen,Output (mL)-Urethral Catheter Latex;Temperature probe;Straight-tip;Triple-lumen,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Indwelling/Continuous Per,Urinary Catheter Output: Indwelling/Continuous Per,urine,396,21,9,71.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Intermittent/Straight Cath (mL),Intermittent/Straight Cath (mL),urine,394,67,1,545.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Coude Urethral,Urinary Catheter Output: Coude Urethral,urine,389,19,7,81.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Double-lumen 14 Fr.,Output (mL)-Urethral Catheter Double-lumen 14 Fr.,urine,388,18,4,175.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Double-lumen,Output (mL)-Urethral Catheter Double-lumen,urine,387,23,5,300.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Indwelling/Continuous Nep,Urinary Catheter Output: Indwelling/Continuous Nep,urine,385,36,10,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Condom External,Urinary Catheter Output: Condom External,urine,379,35,9,130.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output-FOLEY,Urine Output-FOLEY,urine,373,25,4,350.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 100 mEq infusion","Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 100 mEq infusion",fluid,368,33,9,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D10 NS,D10 NS,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urinary Catheter Suprapubic catheter,Output (mL)-Urinary Catheter Suprapubic catheter,urine,357,12,5,225.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS + ADD,NS + ADD,fluid,354,18,4,14.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-SODIUM CHLORIDE 0.9 % IV SOLN,Volume (mL)-SODIUM CHLORIDE 0.9 % IV SOLN,fluid,351,121,5,10.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 04] Temperature probe,Output (mL)-Urethral Catheter [name removed 04] Temperature probe,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/15 mmol (as PO4) KPO4 250 ml,NS  w/15 mmol (as PO4) KPO4 250 ml,fluid,345,53,2,42.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.45% sodium chloride 1,000 mL with sodium bicarbonate 50 mEq infusion","Volume (mL)-dextrose 5 % and 0.45% sodium chloride 1,000 mL with sodium bicarbonate 50 mEq infusion",fluid,343,12,3,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-lactated ringers bolus 500 mL,Volume (mL)-lactated ringers bolus 500 mL,fluid,338,245,9,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5 NS,D5 NS,fluid,336,50,2,198.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Ultrafiltration,Ultrafiltration,dialysis,335,90,2,1000.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS+abx,NS+abx,fluid,333,40,1,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|LR bolus,LR bolus,fluid,331,122,6,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe;Triple-lumen 14 Fr.,Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe;Triple-lumen 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Number of Incontinent Voids,Number of Incontinent Voids,urine_like(unmapped),325,88,2,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5NS Volume,D5NS Volume,fluid,321,49,3,190.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W  w/ mEq NaHCO3,D5W  w/ mEq NaHCO3,fluid,314,20,10,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/30 mmol (as PO4) KPO4 250 ml,NS  w/30 mmol (as PO4) KPO4 250 ml,fluid,311,47,1,42.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 05] Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 05] Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|0.45 NS  w/75 mEq NaHCO3 1000 ml,0.45 NS  w/75 mEq NaHCO3 1000 ml,fluid,308,29,9,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 06] Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 06] Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Straight cath,Straight cath,urine,303,53,2,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5W + ADD,D5W + ADD,fluid,296,33,1,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NSS,NSS,fluid,293,51,1,211.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|straight cath,straight cath,urine,289,73,2,400.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|FOLEY,FOLEY,urine,289,21,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter 18 Fr.,Output (mL)-Urethral Catheter 18 Fr.,urine,283,17,4,275.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Blood Products,Blood Products,blood,283,79,4,300.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-albumin human 5 % injection,Volume (mL)-albumin human 5 % injection,fluid,279,163,6,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 07] Latex 14 Fr.,Output (mL)-Urethral Catheter [name removed 07] Latex 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 08] Non-latex 14 Fr.,Output (mL)-Urethral Catheter [name removed 08] Non-latex 14 Fr.,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 50 mEq infusion","Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 50 mEq infusion",fluid,260,21,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-ALBUMIN HUMAN 5 % IV SOLN Pyxis Override,Volume (mL)-ALBUMIN HUMAN 5 % IV SOLN Pyxis Override,fluid,256,193,8,275.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS @ KVO,NS @ KVO,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 09] 16 Fr.,Output (mL)-Urethral Catheter [name removed 09] 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/45 mmol (as PO4) KPO4 500 ml,NS  w/45 mmol (as PO4) KPO4 500 ml,fluid,245,25,4,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 10] Latex 16 Fr.,Output (mL)-Urethral Catheter [name removed 10] Latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 11] Latex;Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 11] Latex;Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output-Urine Output,Urine Output-Urine Output,urine,231,13,5,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 12] Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 12] Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 13] Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 13] Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 14] Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 14] Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Incontinence,Urinary Incontinence,urine_like(unmapped),227,12,1,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5 1/2 NS Volume,D5 1/2 NS Volume,fluid,225,57,3,515.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.2% sodium chloride infusion,Volume (mL)-dextrose 5 % and 0.2% sodium chloride infusion,fluid,225,11,1,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 5 % and 0.2 % NaCl infusion,Volume (mL)-dextrose 5 % and 0.2 % NaCl infusion,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride (NORMAL SALINE) 0.9 % bolus 250 mL,Volume (mL)-sodium chloride (NORMAL SALINE) 0.9 % bolus 250 mL,fluid,222,173,12,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Suprapubic Urine Output,Suprapubic Urine Output,urine,220,27,9,400.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.9 % 250 mL IV bolus,Volume (mL)-sodium chloride 0.9 % 250 mL IV bolus,fluid,218,137,5,250.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.9 % 1,000 mL with thiamine 100 mg, folic acid 1 mg, multivitamins adult 10 mL infusion","Volume (mL)-sodium chloride 0.9 % 1,000 mL with thiamine 100 mg, folic acid 1 mg, multivitamins adult 10 mL infusion",fluid,218,33,3,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Temperature probe;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter Latex;Temperature probe;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Albumin Intake,Albumin Intake,fluid,214,105,1,240.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W  w/75 mEq NaHCO3 1000 ml,D5W  w/75 mEq NaHCO3 1000 ml,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|urine count,urine count,urine_count_or_shift_total(excluded),209,41,2,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 15] Temperature probe,Output (mL)-Urethral Catheter [name removed 15] Temperature probe,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.45 % 1,000 mL with sodium bicarbonate 50 mEq infusion","Volume (mL)-sodium chloride 0.45 % 1,000 mL with sodium bicarbonate 50 mEq infusion",fluid,205,20,7,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|1/2NS + ADD,1/2NS + ADD,fluid,205,34,1,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter Non-latex;Straight-tip 14 Fr.,urine,203,17,3,150.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 16] Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 16] Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 17] Latex;Temperature probe 14 Fr.,Output (mL)-Urethral Catheter [name removed 17] Latex;Temperature probe 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS + ABX,NS + ABX,fluid,200,25,1,282.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,Output (mL)-Urethral Catheter Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Condom Urethral,Urinary Catheter Output: Condom Urethral,urine,198,14,5,121.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 18] Latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 18] Latex;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|0.45 NS  w/100 mEq NaHCO3 1000 ml,0.45 NS  w/100 mEq NaHCO3 1000 ml,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 19] 16 Fr.,Output (mL)-Urethral Catheter [name removed 19] 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5 1/2NS,D5 1/2NS,fluid,192,30,5,169.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 25 % injection 12.5 g,Volume (mL)-albumin human 25 % injection 12.5 g,fluid,192,51,4,50.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 20] Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 20] Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe;Latex 16 Fr.,Output (mL)-Urethral Catheter Temperature probe;Latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5 NS,D5 NS,fluid,189,21,5,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W  w/100 mEq NaHCO3 1000 ml,D5W  w/100 mEq NaHCO3 1000 ml,fluid,188,17,8,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Foley Cath,Foley Cath,urine,186,15,4,175.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 21] Latex 16 Fr.,Output (mL)-Urethral Catheter [name removed 21] Latex 16 Fr.,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.45 % 1,000 mL with sodium bicarbonate 100 mEq infusion","Volume (mL)-sodium chloride 0.45 % 1,000 mL with sodium bicarbonate 100 mEq infusion",fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex;Temperature probe 14 Fr.,Output (mL)-Urethral Catheter Non-latex;Temperature probe 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/45 mmol (as PO4) KPO4 1000 ml,NS  w/45 mmol (as PO4) KPO4 1000 ml,fluid,182,20,2,167.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS TKO,NS TKO,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume (ml)-Transfuse Cryoprecipitate,Volume (ml)-Transfuse Cryoprecipitate,blood,181,50,3,120.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5W  w/50 mEq NaHCO3 1000 ml,D5W  w/50 mEq NaHCO3 1000 ml,fluid,180,13,6,100.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.45 % 1,000 mL with sodium bicarbonate 75 mEq infusion","Volume (mL)-sodium chloride 0.45 % 1,000 mL with sodium bicarbonate 75 mEq infusion",fluid,179,32,7,292.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 22] Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 22] Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 23] Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,Output (mL)-Urethral Catheter [name removed 23] Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 15 % infusion,Volume (mL)-dextrose 15 % infusion,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 24] 14 Fr.,Output (mL)-Urethral Catheter [name removed 24] 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 25] Temperature probe,Output (mL)-Urethral Catheter [name removed 25] Temperature probe,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 26] Latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 26] Latex;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 27] Latex,Output (mL)-Urethral Catheter [name removed 27] Latex,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|unmeasured voids,unmeasured voids,urine_like(unmapped),170,49,1,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.225 % with sodium bicarbonate 100 mEq infusion,Volume (mL)-sodium chloride 0.225 % with sodium bicarbonate 100 mEq infusion,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NSS w/ abx,NSS w/ abx,fluid,167,25,1,256.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|HemodialysisOut,HemodialysisOut,dialysis,165,71,2,2000.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 28] Straight-tip,Output (mL)-Urethral Catheter [name removed 28] Straight-tip,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS w/ abx,NS w/ abx,fluid,164,24,1,258.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 29] Non-latex,Output (mL)-Urethral Catheter [name removed 29] Non-latex,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Cryoprecipitate,Cryoprecipitate,blood,162,88,12,110.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 30] Latex;Temperature probe,Output (mL)-Urethral Catheter [name removed 30] Latex;Temperature probe,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-sodium chloride 0.9 % 2,000 mL IV bolus","Volume (mL)-sodium chloride 0.9 % 2,000 mL IV bolus",fluid,162,93,5,1000.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5 0.45 NS  w/75 mEq NaHCO3 1000 ml,D5 0.45 NS  w/75 mEq NaHCO3 1000 ml,fluid,161,12,5,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|LR,LR,fluid,159,30,5,210.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output-RIGHT Nephrouretero Stent Urine Output,Urine Output-RIGHT Nephrouretero Stent Urine Output,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 31] Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,Output (mL)-Urethral Catheter [name removed 31] Latex;Straight-tip;Temperature probe;Triple-lumen 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|0.45 NS  w/75 mEq NaHCO3,0.45 NS  w/75 mEq NaHCO3,fluid,156,14,6,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NaCl 1.5%,NaCl 1.5%,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 32] Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 32] Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 33] Temperature probe,Output (mL)-Urethral Catheter [name removed 33] Temperature probe,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 34] Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 34] Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Nephrostomy L,Urinary Catheter Output: Nephrostomy L,urine,148,10,6,75.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 35] Temperature probe,Output (mL)-Urethral Catheter [name removed 35] Temperature probe,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Volume (ml)-Transfuse - Cryoprecipitate,Volume (ml)-Transfuse - Cryoprecipitate,blood,148,57,4,118.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 36] Latex 14 Fr.,Output (mL)-Urethral Catheter [name removed 36] Latex 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 37] Temperature probe 14 Fr.,Output (mL)-Urethral Catheter [name removed 37] Temperature probe 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 38] Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 38] Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Cryo Infused,Cryo Infused,blood,146,103,11,134.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 39] Latex;Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 39] Latex;Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex 18 Fr.,Output (mL)-Urethral Catheter Latex 18 Fr.,urine,143,13,4,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS d IVF,NS d IVF,fluid,143,15,5,25.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 40] 14 Fr.,Output (mL)-Urethral Catheter [name removed 40] 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Coude 18 Fr.,Output (mL)-Urethral Catheter Coude 18 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Non-latex 18 Fr.,Output (mL)-Urethral Catheter Non-latex 18 Fr.,urine,140,14,2,93.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Straight-tip;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter Straight-tip;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 41] Latex;Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 41] Latex;Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Nephrostomy R,Urinary Catheter Output: Nephrostomy R,urine,139,14,6,200.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Straight Catheter Output,Straight Catheter Output,urine,138,89,11,450.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|urine incontinence,urine incontinence,urine_like(unmapped),138,19,2,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 42] Latex;Straight-tip;Temperature probe 14 Fr.,Output (mL)-Urethral Catheter [name removed 42] Latex;Straight-tip;Temperature probe 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 43] Non-latex 14 Fr.,Output (mL)-Urethral Catheter [name removed 43] Non-latex 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|PRBC,PRBC,blood,135,43,13,175.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe;Latex 14 Fr.,Output (mL)-Urethral Catheter Temperature probe;Latex 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 44] Latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 44] Latex;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 45] Temperature probe 14 Fr.,Output (mL)-Urethral Catheter [name removed 45] Temperature probe 14 Fr.,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-lactated ringers 1,000 mL with thiamine 100 mg, folic acid 1 mg, magnesium sulfate 2 g infusion","Volume (mL)-lactated ringers 1,000 mL with thiamine 100 mg, folic acid 1 mg, magnesium sulfate 2 g infusion",fluid,133,29,2,125.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Blood Products (ml)|Mass Transfusion Volume,Mass Transfusion Volume,blood,133,25,5,316.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 5 % solution 12.5 g,Volume (mL)-albumin human 5 % solution 12.5 g,fluid,132,82,2,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe;Straight-tip;Latex,Output (mL)-Urethral Catheter Temperature probe;Straight-tip;Latex,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Straight-tip 18 Fr.,Output (mL)-Urethral Catheter Straight-tip 18 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 46] 16 Fr.,Output (mL)-Urethral Catheter [name removed 46] 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex;Temperature probe,Output (mL)-Urethral Catheter Latex;Temperature probe,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 5 % injection 12.5-25 g,Volume (mL)-albumin human 5 % injection 12.5-25 g,fluid,128,37,2,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe;Non-latex 16 Fr.,Output (mL)-Urethral Catheter Temperature probe;Non-latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Catheter Output: Suprapubic,Urinary Catheter Output: Suprapubic,urine,127,14,7,400.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5NS  w/150 mEq NaHCO3 1000 ml,D5NS  w/150 mEq NaHCO3 1000 ml,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5NS,D5NS,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 47] Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 47] Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 48] Non-latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 48] Non-latex;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 49] 16 Fr.,Output (mL)-Urethral Catheter [name removed 49] 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 50] Latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 50] Latex;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 51] Latex;Straight-tip;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 51] Latex;Straight-tip;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Output-Nephrostomy,Urine Output-Nephrostomy,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS 1.5%,NS 1.5%,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe 18 Fr.,Output (mL)-Urethral Catheter Temperature probe 18 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|NS e IVF,NS e IVF,fluid,124,16,7,80.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-albumin human 25 % solution 25 g,Volume (mL)-albumin human 25 % solution 25 g,fluid,124,40,3,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 52] Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 52] Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % / sodium chloride 0.45% 1,000 mL with magnesium sulfate 5 g infusion","Volume (mL)-dextrose 5 % / sodium chloride 0.45% 1,000 mL with magnesium sulfate 5 g infusion",fluid,122,85,3,484.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-sodium chloride 0.9 % bolus 250 mL,Volume (mL)-sodium chloride 0.9 % bolus 250 mL,fluid,122,94,3,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|PRBC,PRBC,blood,121,75,2,400.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Foley catheter,Foley catheter,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Latex 10 Fr.,Output (mL)-Urethral Catheter Latex 10 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 53] Non-latex 14 Fr.,Output (mL)-Urethral Catheter [name removed 53] Non-latex 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine Incontinence,Urine Incontinence,urine_like(unmapped),119,13,3,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Coude 14 Fr.,Output (mL)-Urethral Catheter Coude 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 54] Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 54] Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.2 % sodium chloride infusion,Volume (mL)-dextrose 5 % and 0.2 % sodium chloride infusion,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|IVF,IVF,fluid,116,19,6,953.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter Temperature probe;Non-latex,Output (mL)-Urethral Catheter Temperature probe;Non-latex,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 55] Temperature probe,Output (mL)-Urethral Catheter [name removed 55] Temperature probe,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-lactated ringers infusion 500 mL,Volume (mL)-lactated ringers infusion 500 mL,fluid,115,48,2,20.0
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.45% sodium chloride 1,000 mL with sodium bicarbonate 75 mEq infusion","Volume (mL)-dextrose 5 % and 0.45% sodium chloride 1,000 mL with sodium bicarbonate 75 mEq infusion",fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS + Abx,NS + Abx,fluid,115,12,1,397.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 56] 14 Fr.,Output (mL)-Urethral Catheter [name removed 56] 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-External Urethral Device ,Output (mL)-External Urethral Device ,urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 150 mEq infusion","Volume (mL)-dextrose 5 % 1,000 mL with sodium bicarbonate 150 mEq infusion",fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 57] Latex,Output (mL)-Urethral Catheter [name removed 57] Latex,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 58] Latex 16 Fr.,Output (mL)-Urethral Catheter [name removed 58] Latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 59] Latex 14 Fr.,Output (mL)-Urethral Catheter [name removed 59] Latex 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/150 mEq NaHCO3 1000 ml,NS  w/150 mEq NaHCO3 1000 ml,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS/abx,NS/abx,fluid,111,16,1,250.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urinary Incont.,Urinary Incont.,urine_like(unmapped),<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-lactated ringers bolus 1,000 mL","Volume (mL)-lactated ringers bolus 1,000 mL",fluid,109,74,10,1000.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 60] Non-latex 16 Fr.,Output (mL)-Urethral Catheter [name removed 60] Non-latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 61] Latex;Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 61] Latex;Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|urinary incontinence,urinary incontinence,urine_like(unmapped),<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Generic Intake (ml)|D5 LR Volume,D5 LR Volume,fluid,108,22,2,529.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|OR urine,OR urine,urine_like(unmapped),108,91,5,475.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 62] Latex;Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 62] Latex;Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 63] Temperature probe 16 Fr.,Output (mL)-Urethral Catheter [name removed 63] Temperature probe 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|LR Bolus,LR Bolus,fluid,106,48,3,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/30 mmol (as PO4) KPO4,NS  w/30 mmol (as PO4) KPO4,fluid,106,20,1,83.0
+"flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Urine, L neph:","Urine, L neph:",urine,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-dextrose 5 % and 0.2 % sodium chloride 1,000 mL with sodium bicarbonate 100 mEq infusion","Volume (mL)-dextrose 5 % and 0.2 % sodium chloride 1,000 mL with sodium bicarbonate 100 mEq infusion",fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS  w/15 mmol (as PO4) NaPO4 250 ml,NS  w/15 mmol (as PO4) NaPO4 250 ml,fluid,105,20,1,63.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 64] Latex 16 Fr.,Output (mL)-Urethral Catheter [name removed 64] Latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS Addits ,NS Addits ,fluid,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|D5 0.2 NS ,D5 0.2 NS ,fluid,<10,<10,<10,<10
+"flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|Volume (mL)-lactated ringers infusion 1,000 mL","Volume (mL)-lactated ringers infusion 1,000 mL",fluid,104,53,5,300.0
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|NS BOLUS,NS BOLUS,fluid,103,49,10,500.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 65] Latex;Temperature probe 14 Fr.,Output (mL)-Urethral Catheter [name removed 65] Latex;Temperature probe 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 66],Output (mL)-Urethral Catheter [name removed 66],urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 67] Latex 16 Fr.,Output (mL)-Urethral Catheter [name removed 67] Latex 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Intake (ml)|Crystalloids (ml)|albumin,albumin,fluid,102,26,7,100.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 68] Straight-tip 16 Fr.,Output (mL)-Urethral Catheter [name removed 68] Straight-tip 16 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 69] Latex;Temperature probe;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 69] Latex;Temperature probe;Straight-tip 14 Fr.,urine,<10,<10,<10,<10
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|incontinent urine,incontinent urine,urine,100,13,7,1.0
+flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|Output (mL)-Urethral Catheter [name removed 70] Latex;Straight-tip 14 Fr.,Output (mL)-Urethral Catheter [name removed 70] Latex;Straight-tip 14 Fr.,urine,<10,<10,<10,<10

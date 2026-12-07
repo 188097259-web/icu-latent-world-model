@@ -1,0 +1,107 @@
+label,value_name,value,score_or_flag,rows,stays,hospitals
+Best Eye Response,Value,4-->(E4) spontaneous,4,183867,7154,20
+Best Eye Response,Value,4,4,75374,2758,6
+Best Eye Response,Value,3-->(E3) to speech,3,32961,3542,20
+Best Eye Response,Value,3,3,25816,1608,6
+Best Eye Response,Value,1-->(E1) none,1,21791,1636,19
+Best Eye Response,Value,2-->(E2) to pain,2,12500,1627,20
+Best Eye Response,Value,1,1,7915,616,6
+Best Eye Response,Value,2,2,6329,632,5
+Best Motor Response,Value,6-->(M6) obeys commands,6,189797,7043,20
+Best Motor Response,Value,6,6,118594,4822,11
+Best Motor Response,Value,5-->(M5) localizes pain,5,24659,2171,20
+Best Motor Response,Value,4-->(M4) withdraws from pain,4,18529,1616,20
+Best Motor Response,Value,5,5,14027,1235,11
+Best Motor Response,Value,Obeys simple commands,6,13491,2147,4
+Best Motor Response,Value,1-->(M1) none,1,13289,1195,20
+Best Motor Response,Value,4,4,10823,1069,11
+Best Motor Response,Value,1,1,5561,731,11
+Best Motor Response,Value,2-->(M2) extension to pain,2,2374,161,18
+Best Motor Response,Value,3-->(M3) flexion to pain,3,2354,313,19
+Best Motor Response,Value,2,2,1706,132,9
+Best Motor Response,Value,Localizes to noxious stimuli,5,1537,326,4
+Best Motor Response,Value,3,3,1187,191,10
+Best Motor Response,Value,Withdraws,4,1098,212,4
+Best Motor Response,Value,Flaccid,1,958,173,4
+Best Motor Response,Value,Abnormal extension,2,73,14,4
+Best Motor Response,Value,Abnormal flexion,3,62,21,4
+Best Verbal Response,Value,5-->(V5) oriented,5,129251,6397,20
+Best Verbal Response,Value,1-->(V1) none,1,70253,2543,20
+Best Verbal Response,Value,5,5,68905,4230,11
+Best Verbal Response,Value,1,1,47327,1847,11
+Best Verbal Response,Value,4-->(V4) confused,4,42470,2903,20
+Best Verbal Response,Value,4,4,27804,1907,11
+Best Verbal Response,Value,Oriented,5,9603,1934,4
+Best Verbal Response,Value,2-->(V2) incomprehensible speech,2,6331,866,20
+Best Verbal Response,Value,2,2,5313,610,11
+Best Verbal Response,Value,Trached or intubated,flag:gcs_verbal_untestable,3443,431,4
+Best Verbal Response,Value,3,3,2590,353,10
+Best Verbal Response,Value,3-->(V3) inappropriate words,3,2385,435,20
+Best Verbal Response,Value,Confused,4,1644,390,4
+Best Verbal Response,Value,None,1,806,160,4
+Best Verbal Response,Value,Orientation/ability to communicate questionable,5,575,112,4
+Best Verbal Response,Value,Incomprehensible sounds,2,346,83,4
+Best Verbal Response,Value,Clearly oriented/can indicate needs,5,342,91,4
+Best Verbal Response,Value,Clearly unresponsive,1,334,61,4
+Best Verbal Response,Value,Inappropriate words,3,112,47,4
+Eye Opening,Value,4,4,187783,12775,17
+Eye Opening,Value,3,3,36912,5124,17
+Eye Opening,Value,1,1,14819,1758,17
+Eye Opening,Value,2,2,10563,1738,17
+Glasgow coma score,Eyes,4,4,1930816,115336,199
+Glasgow coma score,Eyes,3,3,402951,45272,183
+Glasgow coma score,Eyes,1,1,200493,19074,165
+Glasgow coma score,Eyes,2,2,130575,17837,166
+Glasgow coma score,Eyes,,,88274,4292,30
+Glasgow coma score,GCS Total,15,15,1605568,123059,200
+Glasgow coma score,GCS Total,14,14,420590,51702,187
+Glasgow coma score,GCS Total,11,11,202060,23543,174
+Glasgow coma score,GCS Total,10,10,190673,24100,180
+Glasgow coma score,GCS Total,13,13,150129,23421,180
+Glasgow coma score,GCS Total,9,9,115414,16705,174
+Glasgow coma score,GCS Total,8,8,99905,14961,165
+Glasgow coma score,GCS Total,3,3,95766,13728,165
+Glasgow coma score,GCS Total,7,7,90771,12939,161
+Glasgow coma score,GCS Total,12,12,82116,13854,173
+Glasgow coma score,GCS Total,Unable to score due to medication,flag:gcs_unable,78564,3182,72
+Glasgow coma score,GCS Total,6,6,73538,9680,161
+Glasgow coma score,GCS Total,4,4,22495,3336,140
+Glasgow coma score,GCS Total,5,5,20703,3442,144
+Glasgow coma score,GCS Total,,,529,135,15
+Glasgow coma score,Motor,6,6,2085006,115176,199
+Glasgow coma score,Motor,5,5,267813,25501,174
+Glasgow coma score,Motor,4,4,157808,16263,166
+Glasgow coma score,Motor,1,1,109875,13541,163
+Glasgow coma score,Motor,,,88156,4276,30
+Glasgow coma score,Motor,3,3,24208,2955,128
+Glasgow coma score,Motor,2,2,17520,1790,114
+Glasgow coma score,Verbal,5,5,1426717,104819,197
+Glasgow coma score,Verbal,1,1,677110,32629,178
+Glasgow coma score,Verbal,4,4,359106,35186,180
+Glasgow coma score,Verbal,3,3,113866,10824,164
+Glasgow coma score,Verbal,,,107082,5490,34
+Glasgow coma score,Verbal,2,2,61538,9128,155
+Motor Response,Value,6,6,178940,10637,12
+Motor Response,Value,4,4,15586,1610,12
+Motor Response,Value,5,5,9996,1367,12
+Motor Response,Value,1,1,7831,1064,12
+Motor Response,Value,3,3,533,102,9
+Motor Response,Value,2,2,439,52,8
+Score (Glasgow Coma Scale),Value,15,15,121401,6323,22
+Score (Glasgow Coma Scale),Value,14,14,37774,3552,21
+Score (Glasgow Coma Scale),Value,11,11,15352,1537,21
+Score (Glasgow Coma Scale),Value,10,10,13351,1542,20
+Score (Glasgow Coma Scale),Value,3,3,10279,1055,21
+Score (Glasgow Coma Scale),Value,9,9,9966,1221,20
+Score (Glasgow Coma Scale),Value,13,13,9596,1594,20
+Score (Glasgow Coma Scale),Value,7,7,8449,1031,21
+Score (Glasgow Coma Scale),Value,8,8,7861,1133,21
+Score (Glasgow Coma Scale),Value,6,6,7629,869,20
+Score (Glasgow Coma Scale),Value,12,12,5142,942,21
+Score (Glasgow Coma Scale),Value,5,5,1881,299,18
+Score (Glasgow Coma Scale),Value,4,4,1879,270,22
+Verbal Response,Value,5,5,132747,9935,12
+Verbal Response,Value,1,1,48207,2716,12
+Verbal Response,Value,4,4,24852,2688,12
+Verbal Response,Value,2,2,5182,834,12
+Verbal Response,Value,3,3,2305,468,12

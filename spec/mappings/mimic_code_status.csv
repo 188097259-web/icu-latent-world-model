@@ -1,0 +1,19 @@
+source,value,care_limit_level,note,rows,stays_or_admissions
+poe New,Resuscitate (Full code),0,,97742,75328
+poe New,Full code  (attempt resuscitation),0,,90994,69181
+chartevents 223758,Full code,0,,73258,37477
+poe New,Do not resuscitate (DNR/DNI),1,,32872,25150
+poe New,DNAR (DO NOT attempt resuscitation for cardiac arrest) ,1,,17212,12815
+poe Change,DNAR (DO NOT attempt resuscitation for cardiac arrest) ,1,,13009,8929
+poe Change,Do not resuscitate (DNR/DNI),1,,11275,8458
+poe Change,Full code  (attempt resuscitation),0,,5444,5084
+chartevents 223758,DNR / DNI,1,,5116,2951
+chartevents 228687,Full code,0,,3806,1271
+poe Change,Resuscitate (Full code),0,,3260,2967
+chartevents 223758,DNR (do not resuscitate),1,,2888,1728
+chartevents 223758,Comfort measures only,2,,1085,896
+chartevents 228687,DNAR (Do Not Attempt Resuscitation) [DNR] / DNI,1,,270,113
+chartevents 228687,DNAR (Do Not Attempt Resuscitation)  [DNR],1,,256,82
+chartevents 223758,DNI (do not intubate),1,,150,83
+chartevents 228687,Comfort measures only,2,,<10,<10
+chartevents 228687,DNI (do not intubate),1,,<10,<10

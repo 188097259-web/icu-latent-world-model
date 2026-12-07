@@ -1,0 +1,51 @@
+itemid,label,d_items_category,is_antibiotic,rows,stays
+220949,Dextrose 5%,Fluids/Intake,0,453573,49463
+225158,NaCl 0.9%,Fluids/Intake,0,138444,15633
+225798,Vancomycin,Antibiotics,1,130483,30710
+225851,Cefepime,Antibiotics,1,74821,13560
+225893,Piperacillin/Tazobactam (Zosyn),Antibiotics,1,69363,9595
+225884,Metronidazole,Antibiotics,1,63516,8926
+225883,Meropenem,Antibiotics,1,45642,4538
+225850,Cefazolin,Antibiotics,1,45552,13598
+225855,Ceftriaxone,Antibiotics,1,22154,9445
+225859,Ciprofloxacin,Antibiotics,1,16998,3984
+225853,Ceftazidime,Antibiotics,1,12870,2549
+225888,Nafcillin,Antibiotics,1,12561,696
+225842,Ampicillin,Antibiotics,1,12180,1728
+225892,Piperacillin,Antibiotics,1,11375,3225
+225837,Acyclovir,Antibiotics,1,10186,1628
+225843,Ampicillin/Sulbactam (Unasyn),Antibiotics,1,9262,1570
+225881,Linezolid,Antibiotics,1,7540,1226
+225860,Clindamycin,Antibiotics,1,6533,1243
+225885,Micafungin,Antibiotics,1,5620,1345
+225879,Levofloxacin,Antibiotics,1,5309,2368
+225869,Fluconazole,Antibiotics,1,4978,1267
+225845,Azithromycin,Antibiotics,1,4593,2124
+225943,Solution,Fluids/Intake,0,4024,893
+225899,Bactrim (SMX/TMP),Antibiotics,1,3588,490
+225847,Aztreonam,Antibiotics,1,3173,524
+225863,Daptomycin,Antibiotics,1,2772,903
+225875,Gentamicin,Antibiotics,1,2535,927
+225890,Penicillin G potassium,Antibiotics,1,1916,147
+225902,Tobramycin,Antibiotics,1,1843,752
+225865,Doxycycline,Antibiotics,1,1751,433
+225876,Imipenem/Cilastatin,Antibiotics,1,1682,179
+225905,Voriconazole,Antibiotics,1,1539,231
+225944,Sterile Water,Fluids/Intake,0,1160,540
+225838,Ambisome,Antibiotics,1,969,216
+225873,Gancyclovir,Antibiotics,1,768,120
+225866,Erythromycin,Antibiotics,1,740,237
+229064,Tigecycline,Antibiotics,1,480,60
+225840,Amikacin,Antibiotics,1,407,123
+229587,Ceftaroline,Antibiotics,1,359,54
+225898,Rifampin,Antibiotics,1,340,56
+225848,Caspofungin,Antibiotics,1,336,70
+225862,Colistin,Antibiotics,1,332,35
+225871,Foscarnet,Antibiotics,1,120,14
+229061,Ertapenem sodium (Invanz),Antibiotics,1,39,21
+226089,Piggyback,Fluids/Intake,0,<10,<10
+225886,Moxifloxacin,Antibiotics,1,<10,<10
+225159,NaCl 0.45%,Fluids/Intake,0,<10,<10
+225825,D5NS,Fluids/Intake,0,<10,<10
+228341,NaCl 23.4%,Fluids/Intake,0,<10,<10
+225827,D5LR,Fluids/Intake,0,<10,<10

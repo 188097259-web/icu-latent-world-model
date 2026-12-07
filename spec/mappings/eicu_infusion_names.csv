@@ -1,0 +1,909 @@
+drugname,drug_class,unit_class,premix_amount,premix_unit,premix_ml,rows,stays,hospitals,numeric_rate_pct,has_concentration_pct
+Fentanyl (ml/hr),opioid,ml/hr,,,,289006,4704,50,100.0,0.1
+Propofol (ml/hr),sedative,ml/hr,,,,281157,8616,54,100.0,0.0
+Norepinephrine (ml/hr),norepi,ml/hr,,,,272157,9027,55,100.0,0.0
+Fentanyl (mcg/hr),opioid,mcg/hr,,,,258901,4439,56,100.0,90.8
+Insulin (units/hr),insulin,units/hr,,,,252838,6241,68,100.0,92.9
+Propofol (mcg/kg/min),sedative,mcg/kg/min,,,,207890,6286,59,100.0,81.6
+Norepinephrine (mcg/min),norepi,mcg/min,,,,192059,6736,91,100.0,85.0
+Midazolam (mg/hr),sedative,mg/hr,,,,143511,2412,55,100.0,94.4
+Midazolam (ml/hr),sedative,ml/hr,,,,134168,2765,46,100.0,0.1
+Dexmedetomidine (ml/hr),sedative,ml/hr,,,,133340,4602,38,100.0,0.1
+Insulin (ml/hr),insulin,ml/hr,,,,128016,6414,51,100.0,0.0
+Dexmedetomidine (mcg/kg/hr),sedative,mcg/kg/hr,,,,69986,2811,55,100.0,85.3
+Norepinephrine (mcg/kg/min),norepi,mcg/kg/min,,,,68921,1660,35,100.0,95.7
+Vasopressin (ml/hr),vasopressin,ml/hr,,,,65562,2218,43,100.0,0.0
+Vasopressin (units/min),vasopressin,units/min,,,,61213,1939,73,100.0,92.8
+Phenylephrine (ml/hr),phenyl,ml/hr,,,,60465,3068,41,100.0,0.0
+Dopamine (ml/hr),dopa,ml/hr,,,,56077,2225,48,100.0,0.1
+Nicardipine (ml/hr),antihtn,ml/hr,,,,54862,3006,48,100.0,0.0
+Milrinone (ml/hr),milrinone,ml/hr,,,,53978,1128,30,100.0,0.0
+Nicardipine (mg/hr),antihtn,mg/hr,,,,52568,2335,57,100.0,84.6
+Phenylephrine (mcg/min),phenyl,mcg/min,,,,48318,1722,61,100.0,85.9
+Propofol (),sedative,empty (),,,,46224,2097,26,100.0,0.0
+Dobutamine (ml/hr),dobutamine,ml/hr,,,,35607,1206,39,100.0,0.0
+Epinephrine (ml/hr),epi,ml/hr,,,,33272,1728,38,100.0,0.0
+Fentanyl (),opioid,empty (),,,,32012,1111,25,100.0,0.0
+Dopamine (mcg/kg/min),dopa,mcg/kg/min,,,,29144,1538,69,100.0,88.2
+Nitroglycerin (ml/hr),antihtn,ml/hr,,,,26094,2113,28,100.0,0.0
+Sodium Bicarb IVF Infused (ml/hr),bicarb,ml/hr,,,,25468,989,13,100.0,0.0
+Norepinephrine (),norepi,empty (),,,,24793,1339,27,100.0,0.1
+Furosemide (ml/hr),diuretic,ml/hr,,,,24006,701,39,100.0,0.0
+Dobutamine (mcg/kg/min),dobutamine,mcg/kg/min,,,,23197,1113,63,100.0,90.0
+Nitroglycerin (mcg/min),antihtn,mcg/min,,,,22668,2062,63,100.0,84.8
+Furosemide (mg/hr),diuretic,mg/hr,,,,19293,542,45,100.0,97.3
+Phenylephrine (mcg/kg/min),phenyl,mcg/kg/min,,,,16711,646,20,100.0,99.3
+Milrinone (mcg/kg/min),milrinone,mcg/kg/min,,,,15940,385,38,100.0,93.2
+Epinephrine (mcg/min),epi,mcg/min,,,,14662,813,49,100.0,94.4
+Insulin (),insulin,empty (),,,,14139,1160,23,100.0,0.0
+norepinephrine Volume (ml) (ml/hr),norepi,ml/hr,,,,13636,368,1,100.0,0.0
+Insulin 250 Units Sodium Chloride 0.9% 250 ml (units/hr),insulin,units/hr,250,units,250,12810,408,2,100.0,0.0
+NitroGLYCERIN IVF Infused (ml/hr),antihtn,ml/hr,,,,12737,948,15,100.0,0.0
+Bumetanide (ml/hr),diuretic,ml/hr,,,,11374,462,27,100.0,0.4
+Nitroprusside (ml/hr),antihtn,ml/hr,,,,9299,802,30,100.0,0.0
+Hydromorphone IVF Infused (ml/hr),opioid,ml/hr,,,,7764,158,13,100.0,0.0
+Vasopressin (),vasopressin,empty (),,,,7327,334,19,100.0,0.0
+Esmolol (mcg/kg/min),antihtn,mcg/kg/min,,,,6892,305,38,100.0,90.0
+Phenylephrine (),phenyl,empty (),,,,6756,319,13,100.0,0.0
+Nicardipine (),antihtn,empty (),,,,6732,303,19,100.0,0.0
+Fentanyl (mcg/kg/hr),opioid,mcg/kg/hr,,,,6574,543,28,100.0,99.8
+Morphine (mg/hr),opioid,mg/hr,,,,6461,756,41,100.0,95.3
+Nimbex (mcg/kg/min),nmb,mcg/kg/min,,,,6064,98,17,100.0,100.0
+Esmolol (ml/hr),antihtn,ml/hr,,,,5985,260,28,100.0,0.0
+Volume (ml) Phenylephrine (),phenyl,empty (),,,,5758,354,17,100.0,0.0
+Lorazepam (mg/hr),sedative,mg/hr,,,,5551,201,36,100.0,90.7
+Bumetanide (mg/hr),diuretic,mg/hr,,,,5544,262,33,100.0,59.6
+Propofol (Diprivan) 1000 mg  100 ml  Premix (mcg/kg/min),sedative,mcg/kg/min,1000,mg,100,5426,510,2,100.0,0.0
+Dopamine (),dopa,empty (),,,,5020,358,21,100.0,0.1
+Lorazepam (ml/hr),sedative,ml/hr,,,,4962,140,26,100.0,0.0
+Nitroglycerin (),antihtn,empty (),,,,4544,500,22,100.0,0.0
+Dobutamine (),dobutamine,empty (),,,,4419,189,19,100.0,0.1
+Fentanyl (mcg/kg/min),opioid,mcg/kg/min,,,,4261,114,5,100.0,99.1
+Cisatracurium IVF Infused (ml/hr),nmb,ml/hr,,,,4201,132,11,100.0,0.0
+Furosemide (),diuretic,empty (),,,,4155,177,18,100.0,0.0
+Morphine (ml/hr),opioid,ml/hr,,,,4059,272,30,100.0,0.0
+FentaNYL (Sublimaze) 2500 mcg Sodium Chloride 0.9% 250 ml  Premix (mcg/hr),opioid,mcg/hr,2500,mcg,250,3953,380,2,100.0,0.0
+Propofol (mg/kg/min),sedative,mg/kg/min,,,,3760,319,31,100.0,99.4
+Epinephrine (mcg/kg/min),epi,mcg/kg/min,,,,3101,175,23,100.0,89.0
+Norepinephrine STD 4 mg Dextrose 5% 250 ml (mcg/min),norepi,mcg/min,4,mg,250,3013,293,2,100.0,0.0
+Ketamine (mg/hr),sedative,mg/hr,,,,2953,47,3,100.0,100.0
+Norepinephrine MAX 32 mg Dextrose 5% 250 ml (mcg/min),norepi,mcg/min,32,mg,250,2585,118,2,100.0,0.0
+Nitroprusside (mcg/kg/min),antihtn,mcg/kg/min,,,,2540,273,34,100.0,82.7
+Labetalol (ml/hr),antihtn,ml/hr,,,,2426,120,24,100.0,0.0
+Labetalol (mg/min),antihtn,mg/min,,,,2250,155,38,100.0,87.3
+Dexmedetomidine (mcg/kg/hr) (mcg/kg/hr),sedative,mcg/kg/hr,,,,2202,158,1,99.9,6.9
+Milrinone (),milrinone,empty (),,,,2042,167,12,100.0,0.0
+Dexmedetomidine(Precedex) 400 mcg Sodium Chloride 0.9% 100 ml (mcg/kg/hr),sedative,mcg/kg/hr,400,mcg,100,2016,231,2,100.0,0.0
+Epinephrine (),epi,empty (),,,,1879,167,17,100.0,0.0
+cisatracurium (mcg/kg/min),nmb,mcg/kg/min,,,,1769,60,13,100.0,18.3
+Cisatracurium (mcg/kg/min),nmb,mcg/kg/min,,,,1665,31,13,100.0,100.0
+Norepinephrine,norepi,none,,,,1654,1054,70,0.0,0.0
+Lorazepam (),sedative,empty (),,,,1651,92,15,100.0,0.0
+Morphine (),opioid,empty (),,,,1627,288,19,100.0,0.0
+Fentanyl,opioid,none,,,,1591,980,55,0.0,0.0
+Propofol,sedative,none,,,,1547,1000,63,0.0,0.0
+NIMBEX (mcg/kg/min),nmb,mcg/kg/min,,,,1529,17,9,100.0,100.0
+nimbex (mcg/kg/min),nmb,mcg/kg/min,,,,1516,28,10,100.0,100.0
+ketamine (mg/hr),sedative,mg/hr,,,,1452,26,3,100.0,100.0
+Insulin,insulin,none,,,,1346,911,58,0.0,0.0
+cisatracurium Volume (ml) (ml/hr),nmb,ml/hr,,,,1235,30,1,100.0,0.0
+Phenylephrine  STD 20 mg Sodium Chloride 0.9% 250 ml (mcg/min),phenyl,mcg/min,20,mg,250,1218,170,2,100.0,0.0
+Levophed (mcg/min),norepi,mcg/min,,,,1123,11,4,100.0,100.0
+Phenylephrine  MAX 100 mg Sodium Chloride 0.9% 250 ml (mcg/min),phenyl,mcg/min,100,mg,250,1052,62,2,100.0,0.0
+Nitroglycerin (mcg/kg/min),antihtn,mcg/kg/min,,,,1009,77,10,100.0,94.3
+Vasopressin (units/hr),vasopressin,units/hr,,,,989,144,18,100.0,99.5
+Insulin Scale A (units/hr),insulin,units/hr,,,,927,42,1,100.0,100.0
+Midazolam (Versed) 100 mg Sodium Chloride 0.9% 100 ml (mg/hr),sedative,mg/hr,100,mg,100,892,83,2,100.0,0.0
+Bicarb (ml/hr),bicarb,ml/hr,,,,834,128,19,100.0,0.0
+Cisatracurium (mg/hr),nmb,mg/hr,,,,817,13,1,100.0,100.0
+Insulin (units/kg/hr),insulin,units/kg/hr,,,,817,80,10,100.0,8.8
+Vecuronium (mcg/kg/min),nmb,mcg/kg/min,,,,768,20,10,100.0,100.0
+Dilaudid (mg/hr),opioid,mg/hr,,,,726,28,13,100.0,100.0
+Nimbex (mg/hr),nmb,mg/hr,,,,658,12,1,100.0,100.0
+Dexmedetomidine,sedative,none,,,,655,428,31,0.0,0.0
+Esmolol (),antihtn,empty (),,,,649,71,9,100.0,0.0
+hydromorphone (mg/hr),opioid,mg/hr,,,,636,13,7,100.0,100.0
+Phenylephrine,phenyl,none,,,,602,411,47,0.0,0.0
+Midazolam,sedative,none,,,,598,419,39,0.0,0.0
+Dexmetetomidine (Precedex) (mcg/kg/hr),sedative,mcg/kg/hr,,,,584,13,1,100.0,0.9
+Hydromorphone (mg/hr),opioid,mg/hr,,,,575,17,8,100.0,100.0
+NiCARDipine (premix) 20 mg Sodium Chloride 0.9% 200 ml (mg/hr),antihtn,mg/hr,20,mg,200,557,102,2,100.0,0.0
+DOPamine STD 400 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),dopa,mcg/kg/min,400,mg,250,544,88,2,100.0,0.0
+Nitroprusside (),antihtn,empty (),,,,511,51,5,100.0,0.0
+HYDROmorphone (Dilaudid) 50 mg Sodium Chloride 0.9% 250 ml  Premix (mg/hr),opioid,mg/hr,50,mg,250,488,35,2,100.0,0.0
+cisatracurium (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+bicarb (ml/hr),bicarb,ml/hr,,,,475,75,16,100.0,0.0
+Nitroglycerin(25mg/250ml) 25 mg Dextrose 5% 250 ml  Premix (glass bottle) (mcg/min),antihtn,mcg/min,25,mg,250,468,105,2,100.0,0.0
+NiCARDipine (std) 50 mg Sodium Chloride 0.9% 500 ml (mg/hr),antihtn,mg/hr,50,mg,500,454,82,2,100.0,0.0
+Rocuronium (mcg/kg/min),nmb,mcg/kg/min,,,,452,14,5,100.0,100.0
+NIMBEX  (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Sodium Bicarb (ml/hr),bicarb,ml/hr,,,,425,36,10,100.0,0.0
+Nicardipine,antihtn,none,,,,416,232,35,0.0,0.0
+Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (units/min),vasopressin,units/min,40,units,100,415,134,2,100.0,0.0
+DOBUTamine STD 500 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),dobutamine,mcg/kg/min,500,mg,250,409,74,2,100.0,0.0
+Dexmedetomidine Inj 400 Mcg in Sodium Chloride 0.9% 100 ml (mcg/kg/hr),sedative,mcg/kg/hr,400,mcg,100,407,29,1,100.0,0.0
+epidural (ml/hr),epidural(excluded),ml/hr,,,,402,18,8,100.0,0.0
+Insulin Scale B (units/hr),insulin,units/hr,,,,394,14,1,100.0,100.0
+Dopamine,dopa,none,,,,383,259,41,0.0,0.0
+Epidural (ml/hr),epidural(excluded),ml/hr,,,,381,26,10,100.0,0.0
+Morphine 250 mg Sodium Chloride 0.9% 250 ml  Premix (mg/hr),opioid,mg/hr,250,mg,250,370,88,2,100.0,0.0
+NImbex (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+EPINEPHrine(Adrenalin)STD 4 mg Sodium Chloride 0.9% 250 ml (mcg/min),epi,mcg/min,4,mg,250,347,73,2,100.0,0.0
+levophed (mcg/min),norepi,mcg/min,,,,<10,<10,<10,<10,<10
+Dilaudid PCA (mg/hr),opioid,mg/hr,,,,341,44,13,100.0,100.0
+Epinephrine (mg/kg/min),epi,mg/kg/min,,,,341,61,3,100.0,96.5
+BICARB (ml/hr),bicarb,ml/hr,,,,339,58,17,100.0,0.0
+Ketamine (mg/kg/hr),sedative,mg/kg/hr,,,,323,12,2,100.0,100.0
+Precedex (mcg/kg/hr),sedative,mcg/kg/hr,,,,319,15,5,100.0,100.0
+Midazolam (),sedative,empty (),,,,316,55,7,100.0,0.0
+atracurium (mcg/kg/min),nmb,mcg/kg/min,,,,307,19,3,100.0,100.0
+Vecuronium IVF Infused (ml/hr),nmb,ml/hr,,,,306,10,5,100.0,0.0
+Bicarb gtt (ml/hr),bicarb,ml/hr,,,,303,12,5,100.0,0.0
+Vasopressin,vasopressin,none,,,,302,216,37,0.0,0.0
+Dilaudid PCA -Infusion (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+vasopressin (units/min),vasopressin,units/min,,,,<10,<10,<10,<10,<10
+Insulin- Scale A (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+LORazepam (Ativan) 100 mg Sodium Chloride 0.9% 100 ml  Premix (mg/hr),sedative,mg/hr,100,mg,100,282,27,1,100.0,0.0
+Esmolol (Brevibloc) 2500 mg Sodium Chloride 0.9% 250 ml (mcg/kg/min),antihtn,mcg/kg/min,2500,mg,250,281,15,1,100.0,0.0
+Atracurium (mcg/kg/min),nmb,mcg/kg/min,,,,281,22,5,100.0,100.0
+precedex (mcg/kg/hr),sedative,mcg/kg/hr,,,,258,10,7,100.0,100.0
+nimbex (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+LASIX (ml/hr),diuretic,ml/hr,,,,<10,<10,<10,<10,<10
+Nitroglycerin,antihtn,none,,,,250,205,34,0.0,0.0
+Sodium Bicarbonate mL/hr (ml/hr),bicarb,ml/hr,,,,246,58,1,100.0,0.0
+Labetalol (mg/hr),antihtn,mg/hr,,,,244,32,2,100.0,88.9
+propofol (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Epinephrine,epi,none,,,,234,153,29,0.0,0.0
+insulin (units/hr),insulin,units/hr,,,,227,10,7,100.0,100.0
+Sodium Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl PCA (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+EPINEPHrine(Adrenalin)MAX 30 mg Sodium Chloride 0.9% 250 ml (mcg/min),epi,mcg/min,30,mg,250,223,26,1,100.0,0.0
+Cisatracurium (Nimbex)STD 200 mg Sodium Chloride 0.9% 1000 ml (mcg/kg/min),nmb,mcg/kg/min,200,mg,1000,222,22,2,100.0,0.0
+bicarb gtt (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl (mg/hr),opioid,mg/hr,,,,212,15,8,100.0,92.0
+CISATRACURIUM (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Neosynephrine (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+fentanyl (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+cardene (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+Milrinone,milrinone,none,,,,195,155,20,0.0,0.0
+Propofol (mcg/kg/hr),sedative,mcg/kg/hr,,,,195,17,8,100.0,75.9
+Furosemide,diuretic,none,,,,194,131,24,0.0,0.0
+sodium bicarb (ml/hr),bicarb,ml/hr,,,,189,13,8,100.0,0.0
+Nimbex  (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Rocuronium IVF Infused (ml/hr),nmb,ml/hr,,,,<10,<10,<10,<10,<10
+Precedex (mg/kg/hr),sedative,mg/kg/hr,,,,<10,<10,<10,<10,<10
+Dobutamine,dobutamine,none,,,,176,124,35,0.0,0.0
+vecuronium (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+DILAUDID (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Versed (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+NiCARDipine (max) 100 mg Sodium Chloride 0.9% 250 ml (mg/hr),antihtn,mg/hr,100,mg,250,168,20,2,100.0,0.0
+NIMBEX (mcg/kg/hr),nmb,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+ketamine (mg/kg/hr),sedative,mg/kg/hr,,,,<10,<10,<10,<10,<10
+CISATRACURIUM  (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+DOBUTamine MAX 1000 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),dobutamine,mcg/kg/min,1000,mg,250,156,19,2,100.0,0.0
+Dexmedetomidine Inj 400 Mcg in Dextrose 5% 100 ml (mcg/kg/hr),sedative,mcg/kg/hr,400,mcg,100,<10,<10,<10,<10,<10
+DOPamine MAX 800 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),dopa,mcg/kg/min,800,mg,250,151,17,1,100.0,0.0
+Levophed (ml/hr),norepi,ml/hr,,,,<10,<10,<10,<10,<10
+dilaudid (mg/hr),opioid,mg/hr,,,,145,14,6,100.0,100.0
+Dexmedetomidine (mcg/min),sedative,mcg/min,,,,<10,<10,<10,<10,<10
+Midazolam (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+NaBicarb (ml/hr),bicarb,ml/hr,,,,138,16,9,100.0,0.0
+BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (mg/hr),insulin,mg/hr,,,,<10,<10,<10,<10,<10
+Fentanyl (Unknown),opioid,unknown,,,,131,13,2,0.0,0.0
+EPIDURAL (ml/hr),epidural(excluded),ml/hr,,,,131,23,5,100.0,0.0
+Dexmedetomidine (mcg/hr),sedative,mcg/hr,,,,<10,<10,<10,<10,<10
+Nitroglycerin (Unknown),antihtn,unknown,,,,130,12,2,0.0,0.0
+Midazolam (mg/kg/hr),sedative,mg/kg/hr,,,,129,17,6,100.0,60.5
+Na Bicarb (ml/hr),bicarb,ml/hr,,,,129,19,8,100.0,0.0
+KETAMINE (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+Vecuronium (mcg/kg/hr),nmb,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+PCA Dilaudid (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARB. GTT (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Cisatracurium (Nimbex)MAX 200 mg Sodium Chloride 0.9% 500 ml (mcg/kg/min),nmb,mcg/kg/min,200,mg,500,123,13,2,100.0,0.0
+Sodium bicarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Phenylephrine (mcg/hr),phenyl,mcg/hr,,,,<10,<10,<10,<10,<10
+Insulin (Scale A) (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+PRECEDEX (mcg/kg/hr),sedative,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Epidural: 0.1% Bupivicaine/ 40mcg/ml Duramorph (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+1/2 NS w/ 2 amp bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+VAsopressin (units/min),vasopressin,units/min,,,,<10,<10,<10,<10,<10
+Versed (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl/Bupivi Epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+d5 w/ 3 amps bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Cardene (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+Cisatracurium (mg/kg/min),nmb,mg/kg/min,,,,<10,<10,<10,<10,<10
+Phenylephrine (mcg/min) (mcg/min),phenyl,mcg/min,,,,100,12,1,100.0,4.0
+Volume (mL) Vecuronium  (ml/hr),nmb,ml/hr,,,,<10,<10,<10,<10,<10
+norepinephrine Volume (ml),norepi,none,,,,95,60,1,0.0,0.0
+sod bicarb-75 meqs (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Milrinone (Primacor) 40 mg Dextrose 5% 200 ml (mcg/kg/min),milrinone,mcg/kg/min,40,mg,200,93,22,2,100.0,0.0
+NSS w/ precedex/fent (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+dobutrex (mcg/kg/min),dobutamine,mcg/kg/min,,,,<10,<10,<10,<10,<10
+dilaudid PCA (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Vecuronium (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+rocuronium (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+NA BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+vecuronium (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NTG (mcg/min) (mcg/min),antihtn,mcg/min,,,,81,25,1,100.0,7.4
+Sterile Water with Amp Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+epidural; fentanyl/lido/duramorph (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+neo-synephrine (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+Bupivicaine Epidural infusion (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+TPN w/insulin (ml/hr),insulin,ml/hr,,,,<10,<10,<10,<10,<10
+D5/SodiumBicarbonate  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+versed (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+cardene (ml/hr),antihtn,ml/hr,,,,<10,<10,<10,<10,<10
+BICARB DRIP (ml/hr),bicarb,ml/hr,,,,76,10,7,100.0,0.0
+D5 w/ 150 mEq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (Scale B) (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+D5W + 3 AMPs Sodium Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+.45 NS BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Morphine,opioid,none,,,,75,43,17,0.0,0.0
+Dexmedetomidine (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Lasix (mg/hr),diuretic,mg/hr,,,,<10,<10,<10,<10,<10
+Bupivacaine 0.5%/fentanyl 1000mcg (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+PCA Dilaudid (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl/bupivicaine (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/150 meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Hydromorphone (mcg/hr) (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+Nitroprusside,antihtn,none,,,,62,46,15,0.0,0.0
+Nitroprusside(Nipride)MAX 100 mg Dextrose 5% 250 ml (mcg/kg/min),antihtn,mcg/kg/min,100,mg,250,<10,<10,<10,<10,<10
+morphine pca (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+D5/ 150 MeQ Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Epidural-Bupivicaine/Fentanyl (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl625 mcg/Bupivicaine 312.5 mg (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5 & 150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine (mcg/kg/hr),norepi,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+1/2NSS w/75meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W 150meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine (mg/hr),norepi,mg/hr,,,,<10,<10,<10,<10,<10
+bicarb 3amps (ml/hr),bicarb,ml/hr,,,,56,11,6,100.0,0.0
+DILAUDID PCA (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Vasopressin (mg/min),vasopressin,mg/min,,,,<10,<10,<10,<10,<10
+NSS w/ versed/fent (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+D5W 3 amp bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5+150 mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+insulin (ml/hr),insulin,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (scaleB) (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+Esmolol,antihtn,none,,,,52,31,15,0.0,0.0
+PCA Morphine (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Morphine PCA (mg/hr),opioid,mg/hr,,,,52,24,10,100.0,100.0
+D5 with 150 meq BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ns w/ 3 amp bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl/bupivacaine (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+dobutrex (mg/kg/min),dobutamine,mg/kg/min,,,,<10,<10,<10,<10,<10
+Sod Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nimbex (mg/kg/hr),nmb,mg/kg/hr,,,,<10,<10,<10,<10,<10
+D5 w/150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bupivicaine Epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Ketamine500mg/250ccNS (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+Ativan (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+levophed  (mcg/min),norepi,mcg/min,,,,<10,<10,<10,<10,<10
+Sodium Bicarb w/ 0.45% NaCl (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insuline Scale B (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+PCA Dilaudid cont dose (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Ativan  (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+D5 w/ 150meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl (mcg/min),opioid,mcg/min,,,,45,15,9,100.0,88.9
+clevidipine (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+Volume (ml) Phenylephrine,phenyl,none,,,,44,29,11,0.0,0.0
+BICARB GTT (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+PROPOFOL (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Epidural  (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+epidural :fentanyl/duramorph/bupivicaine (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl/Bupivacaine/Dilaudid (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl (mcg/kg/min),opioid,mcg/kg/min,,,,<10,<10,<10,<10,<10
+levophed (ml/hr),norepi,ml/hr,,,,<10,<10,<10,<10,<10
+Nimbex (mcg/kg/hr),nmb,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Propofol (mcg/min),sedative,mcg/min,,,,40,11,7,100.0,65.0
+FENTANYL PCA (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+Sodim Bicarb in D5W (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Cisatracurium (Nimbex)STD 200 mg Sodium Chloride 0.9% 500 ml (mcg/kg/min),nmb,mcg/kg/min,200,mg,500,<10,<10,<10,<10,<10
+D5 w 150 mEq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 150mEqBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Lorazepam,sedative,none,,,,37,30,16,0.0,0.0
+Sodium Bicarb drip (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Labetalol STD 500 mg Sodium Chloride 0.9% 500 ml (mg/min),antihtn,mg/min,500,mg,500,<10,<10,<10,<10,<10
+Bicarb IVF (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vecuronium (mcg/kg/min) (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5 150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Na Bicarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine (mg/kg/hr),sedative,mg/kg/hr,,,,<10,<10,<10,<10,<10
+NSS carrier lasix (ml/hr),diuretic,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb drip (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ketamine (mg/kg/min),sedative,mg/kg/min,,,,<10,<10,<10,<10,<10
+Sterile Water w/75meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Lorazepam (mg/kg/hr),sedative,mg/kg/hr,,,,<10,<10,<10,<10,<10
+CLEVIDIPINE (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+Nitroprusside(Nipride)STD 50 mg Dextrose 5% 250 ml (mcg/kg/min),antihtn,mcg/kg/min,50,mg,250,<10,<10,<10,<10,<10
+Fent/Bupi Epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+sodium bicarbonate 2 AMPS (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NSS with LEVO (ml/hr),norepi,ml/hr,,,,<10,<10,<10,<10,<10
+D5W/Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Propofol (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARBONATE / 0.45%NS (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+morphine (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Clevidipine (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+0.45 NSS/Sodium Bicarbonate 150meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Zemuron (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5 c 150 mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5w/150MEQ sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w NA Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+d10 +bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NaBicarb Gtt (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Ketamine (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5 + 150 Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Neo Synephrine (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+Bicarb 250 mEq/250 mls (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+neosynephrine (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+diprivan (mcg/min),sedative,mcg/min,,,,<10,<10,<10,<10,<10
+D5 1/2NSS w/75meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bumetanide,diuretic,none,,,,28,18,8,0.0,0.0
+Sterile Water & 150meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+primacore (mcg/kg/min),milrinone,mcg/kg/min,,,,<10,<10,<10,<10,<10
+d5 150meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sod. Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5%Na Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Phenylephrine (mcg/kg/min) (mcg/kg/min),phenyl,mcg/kg/min,,,,<10,<10,<10,<10,<10
+water w/ 150 bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 Bicarb 150 (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Propofol (Unknown),sedative,unknown,,,,<10,<10,<10,<10,<10
+D5W w/ 100 meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 with 2 amps bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Precedex (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+BREVIBLOC (mcg/kg/min),antihtn,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Insulin Scale A  (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+Morphine-PCA  (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Ativan (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+bumex (ml/hr),diuretic,ml/hr,,,,<10,<10,<10,<10,<10
+D5W with bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Labetalol,antihtn,none,,,,26,23,12,0.0,0.0
+Insulin- Scale B (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+D5W w/ BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/ 3amps bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45%NS w/150 NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Levophed (mg/hr),norepi,mg/hr,,,,<10,<10,<10,<10,<10
+IVF sterile water+ bicarbs+40K (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile Water + 3 amps bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Hydromorphone (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+REGULAR INSULIN (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+STERILE H2O 3/bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/3amps Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile Water w/ 3 AMPs BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2 NS w/ 2 amps bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 with bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5/Sodium Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/ 150 bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+.45NS w/75mEq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/ 75 meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45 NS + 75 MEQ SODIUM BICARBONATE (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 NaBicarb150 (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Scale A Insulin (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+Neo-Synephrine (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+Normal Saline with Sodium Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Ketamine  (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+D5W 150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w.3 amps of bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (Regular) (ml/hr),insulin,ml/hr,,,,<10,<10,<10,<10,<10
+Sodium Bicarb. (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+CisAtracurium (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5 with 150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Zemuron (mcg/kg/hr),nmb,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Nicardipine (mcg/kg/min),antihtn,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5w/bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5w+150meq  sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nicardipine (mcg/hr),antihtn,mcg/hr,,,,<10,<10,<10,<10,<10
+Ketamine (mg/min),sedative,mg/min,,,,<10,<10,<10,<10,<10
+D5 w/ 150mEq BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Propofol (mcg/hr),sedative,mcg/hr,,,,<10,<10,<10,<10,<10
+ NS 1000 ml + 2 amp bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+dopamine (mcg/kg/min),dopa,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Nimbex (mg/kg/min),nmb,mg/kg/min,,,,<10,<10,<10,<10,<10
+CISATRACURIUM (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine (mcg/hr),norepi,mcg/hr,,,,<10,<10,<10,<10,<10
+Insulin Regular (ml/hr),insulin,ml/hr,,,,<10,<10,<10,<10,<10
+dilaudid (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/ Bicarb 150meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Na Bicarb 150meq sterile water (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/NSBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2 NSS with75meq sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+"EPIDURAL, FENT/BUPIV (ml/hr)",epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+ketamine (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+cardene (),antihtn,empty (),,,,<10,<10,<10,<10,<10
+0.45% NS + 75 meq sodium bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 150 bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 100meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+.45NS w/75mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+H20 w/150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+cardene gtt (ml/hr),antihtn,ml/hr,,,,<10,<10,<10,<10,<10
+d5ns+2amps sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/ 150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NA bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+esmolol (mcg/kg/min),antihtn,mcg/kg/min,,,,<10,<10,<10,<10,<10
+SODIUM BICARB DRIP (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W150BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin (Unknown),vasopressin,unknown,,,,<10,<10,<10,<10,<10
+Sterile Water w/ 150mEq Sod Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nitroprusside(Nipride)STD 100 mg Dextrose 5% 250 ml (mcg/kg/min),antihtn,mcg/kg/min,100,mg,250,<10,<10,<10,<10,<10
+1L Sterile Water w/150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb 2amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45NS/ Bicarb 150 mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2 nss w/ bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45% NS with 75 meql BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (Unknown),insulin,unknown,,,,<10,<10,<10,<10,<10
+0.45 NSS Bicarb 150 MEQ (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+morphine (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+nicardipine (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+PCA dilaudid (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+DILAUDID (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Rocuronium (ml/hr),nmb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/150 NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+precedex (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+BICARB IN D5W (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NeoSynephrine (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+D5 + 150 meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Cisatrcurium/Nimbex(mcg/kg/min) (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Nitroglycerin(50mg/500ml) 50 mg Dextrose 5% 500 ml  Premix (glass bottle) (mcg/min),antihtn,mcg/min,50,mg,500,<10,<10,<10,<10,<10
+Nitroglycerin (mcg/kg/hr),antihtn,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+D5W w/ bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl/Bupivicaine PCEA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+IV w/ Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nimbex (ml/hr),nmb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin scale A (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+D5 NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/ 75 meq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sodium bicarbonate with Sterile Water (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+cisatracurium (ml/hr),nmb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 Sodium Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+SterileWater/150Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2 NSS + 75 meq Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Rocuronium (mcg/kg/hr),nmb,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+1/2nss+sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 + Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vecuronium  (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Norepinephrine MAX 32 mg Dextrose 5% 500 ml (mcg/min),norepi,mcg/min,32,mg,500,<10,<10,<10,<10,<10
+Precedex (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+D5/150mEq Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+BICARBONATE (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 150meq of bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+sodium bicarb 150 MEQ/D5 (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5+Bicarb 150meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarb drip (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Humulin R Insulin (ml/hr),insulin,ml/hr,,,,<10,<10,<10,<10,<10
+Hydromorphine (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Sodium Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Vecuronium (Norcuron) 100 mg Sodium Chloride 0.9% 100 ml (mcg/kg/min),nmb,mcg/kg/min,100,mg,100,<10,<10,<10,<10,<10
+"1000cc ,45 w. 75neq sodium bicarb (ml/hr)",bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile H2O w/ bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+d5W/.45%NSS + 150mEq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine STD 8 mg Dextrose 5% 500 ml (mcg/min),norepi,mcg/min,8,mg,500,<10,<10,<10,<10,<10
+0.45 NSS w/ bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Midazolam (mcg/hr),sedative,mcg/hr,,,,<10,<10,<10,<10,<10
+Bicarb 150 meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Sodium Chloride 0.9% 100 ml (ml/hr),sedative,ml/hr,400,mcg,100,<10,<10,<10,<10,<10
+Sterile Water + 75mEQ NA Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W/3amps Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5% with 3 amps of bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5/150mEq NAa Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NSS w/ levo/vaso (ml/hr),combination(unmapped),ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin (mcg/min),vasopressin,mcg/min,,,,<10,<10,<10,<10,<10
+ NA BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin gtt (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+fent epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+D5 75meq Sodium Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarb 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarb gtt 3 amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+EPI (mcg/min),epi,mcg/min,,,,<10,<10,<10,<10,<10
+Midazolam (Versed) 100 mg Sodium Chloride 0.9% 350 ml (mg/hr),sedative,mg/hr,100,mg,350,<10,<10,<10,<10,<10
+D5 1/2 NSS w/ 75mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+75 MEQ Sodium Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+HYDROMORPHONE (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+Cisatracurium,nmb,none,,,,<10,<10,<10,<10,<10
+Dilaudid PCA pump (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+0.45%NS w Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sodium Bicarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5/SOD BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2NS w/50MEQ NaBicarb. (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile water & 75mEq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Hydromorphone (),opioid,empty (),,,,<10,<10,<10,<10,<10
+Ativan (mg/hr) (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+bicarb 3amp (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/ 100 mEq Sodium Bicarbonate  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid  (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+sodium bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+d5w na bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/ 150 meq sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb3amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin B (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+d5W/ Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Na Bicarb 3 amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (units/hr),vasopressin,units/hr,40,units,100,<10,<10,<10,<10,<10
+Other Med 500 mg Sodium Chloride 0.9% 250 ml Ketamine HCl (mcg/kg/min),sedative,mcg/kg/min,500,mg,250,<10,<10,<10,<10,<10
+Dopamine (Unknown),dopa,unknown,,,,<10,<10,<10,<10,<10
+Nimbex,nmb,none,,,,<10,<10,<10,<10,<10
+D5 1/2 NS + 150 MEQ BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Midazolam (mcg/kg/hr),sedative,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Sodium Chloride 0.9% 100 ml (),sedative,empty (),400,mcg,100,<10,<10,<10,<10,<10
+NiCARDipine (std) 50 mg  500 ml  Sodium Chloride 0.45% (mg/hr),antihtn,mg/hr,50,mg,500,<10,<10,<10,<10,<10
+D5/NaBicarb 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+FentaNYL (Sublimaze) 2500 mcg Sodium Chloride 0.9% 500 ml  Premix (mcg/hr),opioid,mcg/hr,2500,mcg,500,<10,<10,<10,<10,<10
+bicarb 2 amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb 1amp (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+na bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Rocuronium (mg/kg/min),nmb,mg/kg/min,,,,<10,<10,<10,<10,<10
+Phenylephrine  STD 20 mg Sodium Chloride 0.9% 500 ml (mcg/min),phenyl,mcg/min,20,mg,500,<10,<10,<10,<10,<10
+D5 with 150 Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine (mg/kg/min),norepi,mg/kg/min,,,,<10,<10,<10,<10,<10
+D5 75 mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Precedex  (mcg/kg/hr),sedative,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+KETAMINE (mg/kg/hr),sedative,mg/kg/hr,,,,<10,<10,<10,<10,<10
+D5W sodium bicarb 150meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine (mg/kg/min),sedative,mg/kg/min,,,,<10,<10,<10,<10,<10
+Sterile Water w/150Meq NaBicarb. (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb1.5amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fent/Bupiv Epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Epinephrine (mg/hr),epi,mg/hr,,,,<10,<10,<10,<10,<10
+1/2NS w/ 100mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2NSS w/ 100meq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1L D5W w/150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45%ns with 75 meq sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dopamine (mcg/hr),dopa,mcg/hr,,,,<10,<10,<10,<10,<10
+NiCARDipine (premix) 50 mg Sodium Chloride 0.9% 500 ml (mg/hr),antihtn,mg/hr,50,mg,500,<10,<10,<10,<10,<10
+D5W c Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid PCA (),opioid,empty (),,,,<10,<10,<10,<10,<10
+Norepinephrine (mg/min),norepi,mg/min,,,,<10,<10,<10,<10,<10
+NA Bicarb/ NSS (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine STD 8 mg Dextrose 5% 250 ml (mcg/min),norepi,mcg/min,8,mg,250,<10,<10,<10,<10,<10
+D5W + NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Milrinone (mcg/kg/hr),milrinone,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Morphine 250 mg Sodium Chloride 0.9% 500 ml  Premix (mg/hr),opioid,mg/hr,250,mg,500,<10,<10,<10,<10,<10
+NS w/ propofol (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+0.45% NS + 100 MEQ SODIUM BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sodium Bicarbonate 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Morphine PCA (mg/min),opioid,mg/min,,,,<10,<10,<10,<10,<10
+bicarb 3 amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Furosemide (Lasix) STD 250 mg Sodium Chloride 0.9% 250 ml (mg/hr),diuretic,mg/hr,250,mg,250,<10,<10,<10,<10,<10
+Ketamine,sedative,none,,,,<10,<10,<10,<10,<10
+0.45NSS bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Morphine PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin Regular (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+Propofol (Diprivan) 1000 mg  130 ml  Premix (mcg/kg/min),sedative,mcg/kg/min,1000,mg,130,<10,<10,<10,<10,<10
+CARDENE (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+sterile water+150meq na bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W 150 meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine STD 4 mg Dextrose 5% 500 ml (mcg/min),norepi,mcg/min,4,mg,500,<10,<10,<10,<10,<10
+bicarb 75meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nimbex (40mg/80ml) (mg/hr),nmb,mg/hr,40,mg,80,<10,<10,<10,<10,<10
+Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (units/kg/hr),vasopressin,units/kg/hr,40,units,100,<10,<10,<10,<10,<10
+D5 Sodium Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+D5 1/2NS w/ 75mEq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile H2O with 3amp Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Bicarb.   (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W 150bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vecuronium Inj 40 mg in Sodium Chloride 0.9% 100 ml (mcg/kg/min),nmb,mcg/kg/min,40,mg,100,<10,<10,<10,<10,<10
+5% Dextrose w/ 150 mEq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+hydromorphone (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+rocuronium (mg/kg/min),nmb,mg/kg/min,,,,<10,<10,<10,<10,<10
+Epidural (mg/hr),epidural(excluded),mg/hr,,,,<10,<10,<10,<10,<10
+Rocuronium,nmb,none,,,,<10,<10,<10,<10,<10
+D5W with 3amps Na bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb iv (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl/Bup Epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+nimbex/cisatracurium (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5 w/ BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (Scale A),insulin,none,,,,<10,<10,<10,<10,<10
+sterile water with 150 MEQ NA bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+dilaudid (),opioid,empty (),,,,<10,<10,<10,<10,<10
+D5 BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb GTT 8.4% with 75 meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb GTT 8.4% with 75 meq,bicarb,none,,,,<10,<10,<10,<10,<10
+versed (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+SodiumBicarb/d5w@150 (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Hydromorphone PCA (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+D5 150meq bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+BICARB 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+200 meq sodium bicarb/sterile water (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+neosynsprine (mcg/kg/hr),phenyl,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Labetalol (),antihtn,empty (),,,,<10,<10,<10,<10,<10
+Clevidipine (ml/hr),antihtn,ml/hr,,,,<10,<10,<10,<10,<10
+dilaudid (mg/min),opioid,mg/min,,,,<10,<10,<10,<10,<10
+fent/bupiv epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Bumex (mg/hr) (mg/hr),diuretic,mg/hr,,,,<10,<10,<10,<10,<10
+Bolus Insulin (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+D5 150 Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl  (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+Lorazepam (mcg/kg/hr),sedative,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Insulin Scale A,insulin,none,,,,<10,<10,<10,<10,<10
+D5 +150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45% NaCl + Sodium Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarb 8.4% (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+BICARB 2AMP/D5W (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARB  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.45%NS w/ 75meq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 & 150meq Sodium Bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1/2 NS /SOD BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin 20 Units Sodium Chloride 0.9% 100 ml (units/hr),vasopressin,units/hr,20,units,100,<10,<10,<10,<10,<10
+Dilaudid PCA,opioid,none,,,,<10,<10,<10,<10,<10
+D5/NA bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/ 150mEq NaBicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile water c 500 meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Epidural Fentanyl (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine (Unknown),norepi,unknown,,,,<10,<10,<10,<10,<10
+D5w Na Bicarb 150meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ D5 W/100meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+IV w/ Bicarb 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+IVF w/ Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+morphine PCA (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+nimbex,nmb,none,,,,<10,<10,<10,<10,<10
+bicarb 1 amp (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Atracurium (),nmb,empty (),,,,<10,<10,<10,<10,<10
+nimbex (ml/hr),nmb,ml/hr,,,,<10,<10,<10,<10,<10
+Propofol IV Emulsion 100 ml (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+Sodium bicarb 150meg/1 liter (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/250meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+CLEVIPREX (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine STD 32 mg Dextrose 5% 500 ml (mcg/min),norepi,mcg/min,32,mg,500,<10,<10,<10,<10,<10
+Sodium Bicarbonate (mEq/hr) (Unknown),bicarb,unknown,,,,<10,<10,<10,<10,<10
+bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Sod. bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarbonate 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ bicarb 2amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl epi (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5W with sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb drip x 3 amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARB 150 MEQ (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+"ivf w k, bicarb 3amps (ml/hr)",bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 NA Bicarb 150meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Phenylephrine (mg/kg/min),phenyl,mg/kg/min,,,,<10,<10,<10,<10,<10
+Rocuronium (mg/hr),nmb,mg/hr,,,,<10,<10,<10,<10,<10
+cardene,antihtn,none,,,,<10,<10,<10,<10,<10
+D5W w/Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ROCURONIUM (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Clevidipine (mcg/min),antihtn,mcg/min,,,,<10,<10,<10,<10,<10
+D5-150meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (Unknown),vasopressin,unknown,40,units,100,<10,<10,<10,<10,<10
+NS Bicarb 150meq,bicarb,none,,,,<10,<10,<10,<10,<10
+bupivacaine epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARB 1mEq/ml INJ 150 Meq in Dextrose 5% 850 ml (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NS w/ 250meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl/epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+EPINEPHrine(Adrenalin)STD 7 mg Sodium Chloride 0.9% 250 ml (mcg/min),epi,mcg/min,7,mg,250,<10,<10,<10,<10,<10
+IV with BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+insulin drip (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+Dopamine (mcg/kg/hr),dopa,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+clevidipine (ml/hr),antihtn,ml/hr,,,,<10,<10,<10,<10,<10
+bolus insulin (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+d5w+3amps na bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W + 3amp bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Norepinephrine STD 32 mg Dextrose 5% 282 ml (mcg/min),norepi,mcg/min,32,mg,282,<10,<10,<10,<10,<10
+D5 w/3 amps Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/200 meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+1L Sterile Water w/150 mEq Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+HYDROmorphone (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+sodium bicarb 150 meq in 1 L D5W (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+VECURONIUM (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Insulin (Scale B),insulin,none,,,,<10,<10,<10,<10,<10
+D5 1/2 c 150 mEq Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+D5/ 0.45% NS/ 75 MEQ sodium bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Albumin w/ Bumex (ml/hr),diuretic,ml/hr,,,,<10,<10,<10,<10,<10
+ATRACURIUM (mg/kg/min),nmb,mg/kg/min,,,,<10,<10,<10,<10,<10
+bicarb 150 meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+0.5NSS w 150mEq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin (mcg/kg/min),vasopressin,mcg/kg/min,,,,<10,<10,<10,<10,<10
+morphine PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Bumetanide (mg/min),diuretic,mg/min,,,,<10,<10,<10,<10,<10
+NS/2 amps bicarb MIV  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+NEO-SYNEPHRINE (mcg/min),phenyl,mcg/min,,,,<10,<10,<10,<10,<10
+precedex  (mcg/kg/hr),sedative,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+epidural  (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Epidural ropivacaine (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+NS + BICARB,bicarb,none,,,,<10,<10,<10,<10,<10
+Bicarbonate 150mEq,bicarb,none,,,,<10,<10,<10,<10,<10
+Fent/Bup Epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+NSS w bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+ketamine,sedative,none,,,,<10,<10,<10,<10,<10
+D5W/3 Amp BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5/Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+PCA Dilaudid (),opioid,empty (),,,,<10,<10,<10,<10,<10
+PCA/Dilaudid (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb 3amps + k (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+epidural,epidural(excluded),none,,,,<10,<10,<10,<10,<10
+Phenylephrine (mg/hr),phenyl,mg/hr,,,,<10,<10,<10,<10,<10
+Propofol (mg/kg/hr),sedative,mg/kg/hr,,,,<10,<10,<10,<10,<10
+Nitroprusside (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+0.45% NSS with 75 mEq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid/PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5W 1 amp Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+NABICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+.45%NS + 150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D30W/85 meq KCL/60 units insulin (ml/hr),insulin,ml/hr,,,,<10,<10,<10,<10,<10
+Furosemide (Lasix) MAX 500 mg Sodium Chloride 0.9% 100 ml (mg/hr),diuretic,mg/hr,500,mg,100,<10,<10,<10,<10,<10
+Fentanyl epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+0.45 NS/Sodium Bicarbonate 5meq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ALBUMIN/BUMEX (ml/hr),diuretic,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid-PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w 100meq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+EPINEPHrine(Adrenalin)STD 4 mg Sodium Chloride 0.9% 500 ml (mcg/min),epi,mcg/min,4,mg,500,<10,<10,<10,<10,<10
+Esmolol (Unknown),antihtn,unknown,,,,<10,<10,<10,<10,<10
+SODIUM BICARBONATE 150 MEQ,bicarb,none,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Dextrose 5% 100 ml (),sedative,empty (),400,mcg,100,<10,<10,<10,<10,<10
+Epinepherine (mcg/min),epi,mcg/min,,,,<10,<10,<10,<10,<10
+Bicarb (3-amps ) (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W with 150 mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+nimbex (mg/kg/hr),nmb,mg/kg/hr,,,,<10,<10,<10,<10,<10
+ketamine (),sedative,empty (),,,,<10,<10,<10,<10,<10
+sod bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+sodiu bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ativan (mg/hr),sedative,mg/hr,,,,<10,<10,<10,<10,<10
+Dopamine (mcg/min),dopa,mcg/min,,,,<10,<10,<10,<10,<10
+propofol (ml/hr),sedative,ml/hr,,,,<10,<10,<10,<10,<10
+BiCarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+IV Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+sterile water with bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vecuronium,nmb,none,,,,<10,<10,<10,<10,<10
+D5W/150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Epidural fent/bup (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+d5ns+2amps sodium bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Epinephrine (mcg/hr),epi,mcg/hr,,,,<10,<10,<10,<10,<10
+D5W w/150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+d5.45 with bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/ 150mEq sodium bicarbonate  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+HYDROMORPHONE (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+50meq sodium bicarb D5W (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+bicarb (units/hr),bicarb,units/hr,,,,<10,<10,<10,<10,<10
+Propofol (mg/min),sedative,mg/min,,,,<10,<10,<10,<10,<10
+Insulin Scale B,insulin,none,,,,<10,<10,<10,<10,<10
+BUMEX/ALBUMIN (ml/hr),diuretic,ml/hr,,,,<10,<10,<10,<10,<10
+D5W 3 AMP SOD. BICARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+fentanyl PCA (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+IV w/ 75mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+SODIUM BICARBONATE / 0.45%NS,bicarb,none,,,,<10,<10,<10,<10,<10
+sterile H2O w/150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5+Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Epidural,epidural(excluded),none,,,,<10,<10,<10,<10,<10
+Bumetanide (Bumex) 10 mg Sodium Chloride 0.9% 100 ml (mg/hr),diuretic,mg/hr,10,mg,100,<10,<10,<10,<10,<10
+DOPamine STD 400 mg Dextrose 5% 500 ml  Premix (mcg/kg/min),dopa,mcg/kg/min,400,mg,500,<10,<10,<10,<10,<10
+Morphine pca mode (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+0.45 NSS w/ bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+D5 1/2NS 150meq bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+epidural; fentanyl/lido/duramorph,epidural(excluded),none,,,,<10,<10,<10,<10,<10
+D5 w/ 150mEq BiCarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Vasopressin 20 Units Sodium Chloride 0.9% 250 ml (units/hr),vasopressin,units/hr,20,units,250,<10,<10,<10,<10,<10
+Norepinephrine (units/min),norepi,units/min,,,,<10,<10,<10,<10,<10
+Insulin (mcg/min),insulin,mcg/min,,,,<10,<10,<10,<10,<10
+Epidural Fent/Bupiv (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+DOPamine STD 15 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),dopa,mcg/kg/min,15,mg,250,<10,<10,<10,<10,<10
+cisatracurium Volume (ml),nmb,none,,,,<10,<10,<10,<10,<10
+Bicarb IV (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ATRACURIUM (mcg/kg/min),nmb,mcg/kg/min,,,,<10,<10,<10,<10,<10
+bicarb 1.5amps (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl PCA,opioid,none,,,,<10,<10,<10,<10,<10
+Bolus insulin (units/hr),insulin,units/hr,,,,<10,<10,<10,<10,<10
+nabicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W w/150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+propofol (mcg/min),sedative,mcg/min,,,,<10,<10,<10,<10,<10
+HYDROMORPHONE (mcg/hr),opioid,mcg/hr,,,,<10,<10,<10,<10,<10
+Bicarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ivf with bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 with 150bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dilaudid,opioid,none,,,,<10,<10,<10,<10,<10
+Ketamine (mg/kg/min),sedative,mg/kg/min,,,,<10,<10,<10,<10,<10
+Sodium Bicarb 150meg /1Liter D5W (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Levophed (mcg/kg/min),norepi,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Nitroglycerin (mcg/hr),antihtn,mcg/hr,,,,<10,<10,<10,<10,<10
+morphine pca (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Dopamine (mg/hr),dopa,mg/hr,,,,<10,<10,<10,<10,<10
+NS w/ 150mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nitroglycerine (mcg/kg/min) (mcg/kg/min),antihtn,mcg/kg/min,,,,<10,<10,<10,<10,<10
+Versed,sedative,none,,,,<10,<10,<10,<10,<10
+MORPHINE PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+Nitroglycerin (mg/min),antihtn,mg/min,,,,<10,<10,<10,<10,<10
+Nitroglycerin (mg/hr),antihtn,mg/hr,,,,<10,<10,<10,<10,<10
+D5 w/150mEq Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Vasopressin 40 Units Sodium Chloride 0.9% 200 ml (units/min),vasopressin,units/min,40,units,200,<10,<10,<10,<10,<10
+Nicardipine (Unknown),antihtn,unknown,,,,<10,<10,<10,<10,<10
+1/2 NSS w/ 75mEq Sodium Bicarbonate  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+BICARB 100mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl/Bupivi Epidural,epidural(excluded),none,,,,<10,<10,<10,<10,<10
+Ativan ,sedative,none,,,,<10,<10,<10,<10,<10
+PCA Dilaudid,opioid,none,,,,<10,<10,<10,<10,<10
+cisatracurium,nmb,none,,,,<10,<10,<10,<10,<10
+Bicarb (3 amps) (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Nicardipine (mg/min),antihtn,mg/min,,,,<10,<10,<10,<10,<10
+Nitroprusside (mcg/min),antihtn,mcg/min,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Dextrose 5% 100 ml (ml/hr),sedative,ml/hr,400,mcg,100,<10,<10,<10,<10,<10
+fentaNYL PCA 100 ml (),opioid,empty (),,,,<10,<10,<10,<10,<10
+CISATRACURIUM,nmb,none,,,,<10,<10,<10,<10,<10
+Ativan,sedative,none,,,,<10,<10,<10,<10,<10
+D5/ 150 meQ Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+dilaudid PCA (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/250meq bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+CISATRACURIUM ,nmb,none,,,,<10,<10,<10,<10,<10
+Soldium Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 w/150meq bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Sodium bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vecuronium ,nmb,none,,,,<10,<10,<10,<10,<10
+D5 150meq of bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+NIMBEX,nmb,none,,,,<10,<10,<10,<10,<10
+precedex,sedative,none,,,,<10,<10,<10,<10,<10
+1L Sterile Water w/150 mEq Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+EPIDURAL  (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Milronone (mcg/kg/min),milrinone,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5 with Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine (units/min),sedative,units/min,,,,<10,<10,<10,<10,<10
+Dobutamine (units/min),dobutamine,units/min,,,,<10,<10,<10,<10,<10
+Nitroprusside (mg/kg/min),antihtn,mg/kg/min,,,,<10,<10,<10,<10,<10
+D5W w/ 150 Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (mcg/kg/hr),insulin,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+bicarb 150mEq (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fent. epidural (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+D5/NA bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+D5W 1 amp Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+ D5 W/100meq Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+NA Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+LASIX,diuretic,none,,,,<10,<10,<10,<10,<10
+D5W w/ 75 meq NaBicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Sodium Bicarbonate mL/hr,bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5W/40KCL/BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Insulin (mg/min),insulin,mg/min,,,,<10,<10,<10,<10,<10
+vasopressin (ml/hr),vasopressin,ml/hr,,,,<10,<10,<10,<10,<10
+Dobutamine (mcg/kg/hr),dobutamine,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Dextrose 5% 100 ml (mcg/min),sedative,mcg/min,400,mcg,100,<10,<10,<10,<10,<10
+Dobutamine (mcg/min),dobutamine,mcg/min,,,,<10,<10,<10,<10,<10
+Propofol (Diprivan) 1000 mg Sterile Water (SWFI) 100 ml  Premix (mcg/kg/min),sedative,mcg/kg/min,,,,<10,<10,<10,<10,<10
+D5W w/3amps Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+D5W/KCL/BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+HYDROmorphone,opioid,none,,,,<10,<10,<10,<10,<10
+0.45NS 150 bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile Water 150meq sodium bicarbonate (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Hydromorphone,opioid,none,,,,<10,<10,<10,<10,<10
+IV + Bicarb  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+PCA Dilaudid cont dose,opioid,none,,,,<10,<10,<10,<10,<10
+Volume (mL) Vecuronium ,nmb,none,,,,<10,<10,<10,<10,<10
+D51/2NS 75bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+dobutrex,dobutamine,none,,,,<10,<10,<10,<10,<10
+.45NS w/75mEq Bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+IV w/ BiCARB (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Dexmedetomidine (mcg/kg/hr) (),sedative,mcg/kg/hr,,,,<10,<10,<10,<10,<10
+Neosynephrine (ml/hr),phenyl,ml/hr,,,,<10,<10,<10,<10,<10
+D5-3 Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+BiCarb,bicarb,none,,,,<10,<10,<10,<10,<10
+Precedex,sedative,none,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Sodium Chloride 0.9% 100 ml (mcg/kg/min),sedative,mcg/kg/min,400,mcg,100,<10,<10,<10,<10,<10
+Dopamine (nanograms/kg/min),dopa,nanograms/kg/min,,,,<10,<10,<10,<10,<10
+D!) w bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Sterile H2O/BiCarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+versed,sedative,none,,,,<10,<10,<10,<10,<10
+Vecuronium (mg/kg/hr),nmb,mg/kg/hr,,,,<10,<10,<10,<10,<10
+Dilaudid PCA -Infusion,opioid,none,,,,<10,<10,<10,<10,<10
+1L sterile H2O/NaBicarb 150 meq  (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+D5 W/3 amps bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Epidural/fentanyl (ml/hr),epidural(excluded),ml/hr,,,,<10,<10,<10,<10,<10
+Esmolol 2500 mg/Ns 250 ml (),antihtn,empty (),2500,mg,250,<10,<10,<10,<10,<10
+neosynsprine,phenyl,none,,,,<10,<10,<10,<10,<10
+Vasopressin (mg/hr),vasopressin,mg/hr,,,,<10,<10,<10,<10,<10
+na bicarb,bicarb,none,,,,<10,<10,<10,<10,<10
+NiCARDipine (std) 20 mg Sodium Chloride 0.9% 200 ml (mg/hr),antihtn,mg/hr,20,mg,200,<10,<10,<10,<10,<10
+NSS w bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Vasopressin (units/kg/min),vasopressin,none,,,,<10,<10,<10,<10,<10
+Dexmedetomidine Inj 400 Mcg in Sodium Chloride 0.9% 100 ml (mcg/min),sedative,mcg/min,400,mcg,100,<10,<10,<10,<10,<10
+HYDROMORPHONE PCA (mg/hr),opioid,mg/hr,,,,<10,<10,<10,<10,<10
+D5% w/ 150meq Na Bicarb (ml/hr),bicarb,ml/hr,,,,<10,<10,<10,<10,<10
+Fentanyl PCA (cont) (ml/hr),opioid,ml/hr,,,,<10,<10,<10,<10,<10
+PCA dilaudid,opioid,none,,,,<10,<10,<10,<10,<10
